@@ -26,9 +26,11 @@ export default function Hero() {
         </h1>
         
         <p className="text-lg md:text-2xl text-gray-200 mb-10 max-w-3xl leading-relaxed drop-shadow-md">
-          شركة عزل وكشف تسربات في الخرج متخصصة، تقدم حلولاً احترافية بمعايير سعودية عالية الجودة.
+          شركة عزل أسطح وكشف تسربات المياه بالخرج متخصصة و معتمدة، بدون تكسير أو تكلفة عالية نقدم حلولاً احترافية بجودة سعودية عالية .
         </p>
-
+        <p className="text-lg md:text-2xl text-gray-200 mb-10 max-w-3xl leading-relaxed drop-shadow-md">
+              الشركة الأولى فى الخرج فى تسليك المواسير بالنيتروجين و استخدام أحدث الأجهزة الألكترونية و استخدام جهاز  الكاميرا الحرارية لكشف التسربات المياه
+        </p>
         <div className="flex flex-col sm:flex-row items-center gap-5 w-full sm:w-auto">
           
           <Link

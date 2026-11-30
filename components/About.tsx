@@ -11,13 +11,13 @@ export default function About() {
             
             <div className="inline-flex items-center gap-3">
               <span className="w-12 h-1 rounded-full bg-[#00BFFF]"></span>
-              <span className="text-[#00BFFF] font-bold text-lg tracking-wider">من نحن</span>
+              <h2 className="text-[#00BFFF] font-bold text-lg tracking-wider">من نحن</h2>
             </div>
             
-            <h2 className="text-3xl md:text-5xl font-extrabold text-white leading-tight">
+            <h3 className="text-3xl md:text-5xl font-extrabold text-white leading-tight">
               <span className="text-[#D4AF37]">أساس الأمن الخليجي</span> <br />
               الدرع الواقي لعقارك
-            </h2>
+            </h3>
             
             <p className="text-gray-300 text-lg md:text-xl leading-relaxed">
               نحن لا نقدم مجرد خدمات صيانة، بل نصنع حلولاً هندسية مبتكرة ومستدامة لحماية بنيتك التحتية. بخبرات متراكمة واعتمادنا على أحدث التقنيات العالمية، نضمن لك التخلص النهائي من مشاكل التسربات وتقديم عزل متكامل يطيل من عمر عقارك، كل ذلك بمعايير سعودية معتمدة.
@@ -30,8 +30,8 @@ export default function About() {
                   <Crosshair className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-xl mb-1">دقة بدون تكسير</h3>
-                  <p className="text-gray-400 text-base">استخدام أحدث الأجهزة الصوتية والحرارية لتحديد موقع الخلل بدقة متناهية.</p>
+                  <h4 className="text-white font-bold text-xl mb-1">دقة بدون تكسير</h4>
+                  <p className="text-gray-400 text-base">استخدام أحدث الأجهزة الصوتية وجهاز الكاميرا الحرارية لتحديد موقع الخلل بدقة متناهية.</p>
                 </div>
               </div>
               
@@ -40,8 +40,8 @@ export default function About() {
                   <ShieldCheck className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-xl mb-1">ضمان ذهبي شامل</h3>
-                  <p className="text-gray-400 text-base">مواد عزل أصلية وخدمات صيانة موثقة بضمان فعلي يحمي حقوقك.</p>
+                  <h4 className="text-white font-bold text-xl mb-1">ضمان ذهبي شامل</h4>
+                  <p className="text-gray-400 text-base">مواد عزل أصلية وخدمات صيانة موثقة بضمان فعلي 10 سنين يحمي حقوقك .</p>
                 </div>
               </div>
               
@@ -50,8 +50,8 @@ export default function About() {
                   <Clock className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-white font-bold text-xl mb-1">سرعة الاستجابة</h3>
-                  <p className="text-gray-400 text-base">فريق طوارئ متكامل مستعد لتلبية طلباتك والتدخل السريع في أي وقت.</p>
+                  <h4 className="text-white font-bold text-xl mb-1">سرعة الاستجابة</h4>
+                  <p className="text-gray-400 text-base">فريق طوارئ متكامل (وايت) مستعد لتلبية طلباتك والتدخل السريع في أي وقت.</p>
                 </div>
               </div>
 

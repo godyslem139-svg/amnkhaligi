@@ -7,7 +7,7 @@ const features = [
   { 
     id: "01", 
     title: "أحدث أجهزة الكشف", 
-    desc: "نستخدم أجهزة حديثة تعمل بالموجات الصوتية والحرارية لتحديد مكان التسرب بدقة متناهية دون تكسير الجدران أو الأرضيات.",
+    desc: "نستخدم أجهزة حديثة تعمل بالموجات الصوتية والكاميرا الحرارية لتحديد مكان التسرب بدقة متناهية بدون تكسير الجدران أو الأرضيات.",
     icon: <Zap className="w-8 h-8" />
   },
   { 
@@ -24,14 +24,20 @@ const features = [
   },
   { 
     id: "04", 
-    title: "عزل مائي وحراري", 
+    title: "جودة العزل المائي والحراري", 
     desc: "نستخدم أفضل مواد العزل العالمية التي تحمي سطح منزلك من تسربات مياه الأمطار وتقلل من تسرب الحرارة.",
     icon: <Droplet className="w-8 h-8" />
   },
   { 
     id: "05", 
     title: "سرعة الاستجابة والإنجاز", 
-    desc: "نوفر فريق طوارئ جاهز للتدخل السريع والوصول إليك في أسرع وقت داخل الخرج لمعالجة المشكلة قبل تفاقمها.",
+    desc: "نوفر فريق ووايت طوارئ جاهز للتدخل السريع والوصول إليك في أسرع وقت داخل الخرج لمعالجة المشكلة قبل تفاقمها.",
+    icon: <Wrench className="w-8 h-8" />
+  },
+ { 
+    id: "06", 
+    title: "أسعار تنافسية", 
+    desc: "أسعارنا تنافسية أقل سعر شركة كشف تسربات في الخرج",
     icon: <Wrench className="w-8 h-8" />
   },
 ];
@@ -62,8 +68,11 @@ export default function Features() {
         
         <div className="text-center mb-16 relative z-10">
           <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-4 drop-shadow-md">
-            لماذا تختار <span className="text-[#D4AF37]">أساس الأمن</span>؟
+            لماذا تختار <span className="text-[#D4AF37]">أساس الأمن الخليجي</span>؟
           </h2>
+          <p className="text-3xl md:text-5xl font-extrabold text-white mb-4 drop-shadow-md">
+            فى خدمة عملائنا  <span className="text-[#D4AF37]"> ما الذى يميزنا</span>؟
+          </p>
           <div className="w-24 h-1 bg-[#00BFFF] mx-auto rounded-full"></div>
         </div>
 
