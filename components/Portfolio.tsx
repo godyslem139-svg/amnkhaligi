@@ -35,13 +35,13 @@ export default function Portfolio() {
             سجل إنجازاتنا وثقة <span className="text-[#00BFFF]">عملائنا</span>
           </h2>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            نعمل باحترافية لنترك بصمة في كل مشروع، ونعتبر رضا عملائنا هو المعيار الحقيقي لنجاحنا وجودة خدماتنا.
+            بخبرة 15 عام نعمل باحترافية لنترك بصمة في كل مشروع، ونعتبر رضا عملائنا هو المعيار الحقيقي لنجاحنا وجودة خدماتنا.
           </p>
         </div>
 
         <div className="mb-8 flex items-center">
           <div className="w-1.5 h-8 bg-[#D4AF37] rounded-full ml-3"></div>
-          <h3 className="text-2xl font-bold text-white">نموذج من مشاريعنا المنفذة</h3>
+          <h3 className="text-2xl font-bold text-white">نموذج من مشاريعنا السابقة المنفذة</h3>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
