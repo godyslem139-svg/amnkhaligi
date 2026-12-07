@@ -385,7 +385,7 @@ const PIPE_CLEANING_STAGES: PipeCleaningStage[] = [
 const SEWAGE_SERVICE_DIVISIONS: SewageServiceDivision[] = [
   {
     id: "indoor-networks",
-    title: "تسليك شبكات المطابخ والحمامات والصفايات الداخلية",
+    title: "تسليك مجاري المطبخ والحمام والصفايات الداخلية",
     subtitle: "حلول فورية ونظيفة داخل الشقق والفلل دون فوضى أو تكسير للسيراميك",
     badge: "تدخل منزلي نظيف",
     description:
@@ -1828,7 +1828,7 @@ export default function SewageClearingPage() {
 
               <p className="text-gray-300 text-lg sm:text-xl mb-10 leading-relaxed">
                 اتصل الآن بمركز الطوارئ في{" "}
-                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> بالخرج، وسنتوجه إليك فوراً بأحدث ماكينات الضغط والنيتروجين لفتح السدد وغسيل الشبكة بالكامل بدون أي تكسير.
+                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> بالخرج،تسليك مجاري المطبخ وسنتوجه إليك فوراً بأحدث ماكينات الضغط والنيتروجين لفتح السدد وغسيل الشبكة بالكامل بدون أي تكسير.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-5">

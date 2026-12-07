@@ -14,8 +14,8 @@ export default function Header() {
     { name: "المقالات", slug: "/blog", title: "مقالات ومدونة شركة أساس الأمن الخليجي" },
     { name: "من نحن", slug: "/about", title: "من نحن - تعرف على شركة أساس الأمن الخليجي" },
     { name: "تواصل معنا", slug: "/contact", title: "تواصل مع شركة أساس الأمن الخليجي بالخرج" },
-    { name: "الجمعة البيضاء ", slug: "/offers", title: "عروض  شركة أساس الأمن الخليجي بالخرج" },
     { name: "تعانى من ضعف المياه", slug: "/water-pressure-and-pipes", title: "علاج ضعف المياه من مواسير الخزان" },
+    { name: "رقم سباك قريب منك", slug: "/plumber-number-near-my-location", title: "رقم سباك قريب من موقعك في الخرج" },
   ];
 
   const servicesLinks = [
@@ -76,8 +76,8 @@ export default function Header() {
               <Link href="/blog" title="مقالات ومدونة شركة أساس الأمن الخليجي" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">المقالات</Link>
               <Link href="/about" title="من نحن - تعرف على شركة أساس الأمن الخليجي" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">من نحن</Link>
               <Link href="/contact" title="تواصل مع شركة أساس الأمن الخليجي بالخرج" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">تواصل معنا</Link>
-              <Link href="/offers" title="عروض شركة أساس الأمن الخليجي بالخرج" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">الجمعة البيضاء</Link>
-              <Link href="/water-pressure-and-pipes" title="علاج انسداد مواسير حاد واختبار السريان" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">معالجة ضعف دفع مياه الخزان وتنظيف الخطوط</Link>
+              <Link href="/water-pressure-and-pipes" title="علاج انسداد مواسير حاد واختبار السريان" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">معالجة ضعف دفع مياه الخزان</Link>
+              <Link href="/plumber-number-near-my-location" title="رقم سباك قريب من موقعك بالخرج للتدخل الفوري" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">رقم سباك قريب من موقعك</Link>
             </nav>
           </div>
 
