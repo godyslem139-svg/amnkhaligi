@@ -77,7 +77,7 @@ export default function Header() {
               <Link href="/about" title="من نحن - تعرف على شركة أساس الأمن الخليجي" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">من نحن</Link>
               <Link href="/contact" title="تواصل مع شركة أساس الأمن الخليجي بالخرج" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">تواصل معنا</Link>
               <Link href="/water-pressure-and-pipes" title="علاج انسداد مواسير حاد واختبار السريان" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">معالجة ضعف دفع مياه الخزان</Link>
-              <Link href="/plumber-number-near-my-location" title="رقم سباك قريب من موقعك بالخرج للتدخل الفوري" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">رقم سباك قريب من موقعك</Link>
+              <Link href="/plumber-number-near-my-location بالخرج للتدخل الفوري" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">رقم سباك قريب من موقعك</Link>
             </nav>
           </div>
 
