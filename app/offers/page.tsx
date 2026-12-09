@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://www.amnkhaligi.com/offers" },
   title: "عروض البلاك فرايداي خصم 50% كشف تسربات المياه وعزل أسطح بالخرج",
   description: "استفد الآن من خصومات البلاك فرايداي في الخرج. خصم 50% على كشف تسربات المياه والفحص وعزل الأسطح، الخزانات. ضمان معتمد وفحص بأحدث الأجهزة.",
   keywords: [

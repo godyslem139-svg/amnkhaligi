@@ -64,7 +64,7 @@ export default function Services() {
         >
           <Image
             src={service.img}
-            alt={isDuplicate ? "" : service.title}
+            alt={`${service.title} في الخرج - أساس الأمن الخليجي`}
             title={service.title}
             fill
             className="object-cover transform group-hover:scale-110 transition-transform duration-700"

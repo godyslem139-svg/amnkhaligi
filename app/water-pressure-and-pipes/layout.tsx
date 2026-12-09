@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     "نقدم حل ضعف مواسير مياه الخزان وعلاج انسداد المواسير وضعف شبكة التغذية بالخرج بأحدث الأجهزة وضغط النيتروجين مع توفير وايت طوارئ واستجابة فورية داخل الخرج.",
   alternates: {
-    canonical: "https://amnkhaligi.com/water-pressure-and-pipes",
+    canonical: "https://www.amnkhaligi.com/water-pressure-and-pipes",
   },
   openGraph: {
     title: "حل ضعف ضغط المياه وانسداد المواسير بالخرج | أساس الأمن",
     description:
       "نقدم حل ضعف مواسير مياه الخزان وعلاج انسداد المواسير وضعف شبكة التغذية بالخرج بأحدث الأجهزة وضغط النيتروجين مع توفير وايت طوارئ واستجابة فورية داخل الخرج.",
-    url: "https://amnkhaligi.com/water-pressure-and-pipes",
+    url: "https://www.amnkhaligi.com/water-pressure-and-pipes",
     type: "website",
     locale: "ar_SA",
   },

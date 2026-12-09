@@ -1,4 +1,5 @@
 import React, { Suspense } from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -40,6 +41,38 @@ async function getPostBySlug(slug: string) {
     }
   }`;
   return await client.fetch(query, { slug });
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const post = await getPostBySlug(slug);
+  if (!post) return {};
+
+  const title = post.seoTitle || post.title;
+  const description = post.seoDescription || post.excerpt;
+  const url = `${siteUrl}/blog/${post.slug}`;
+  const image = post.mainImage
+    ? urlFor(post.mainImage).width(1200).height(630).url()
+    : undefined;
+
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      title,
+      description,
+      url,
+      type: "article",
+      locale: "ar_SA",
+      publishedTime: post.publishedAt,
+      images: image ? [{ url: image, width: 1200, height: 630 }] : undefined,
+    },
+  };
 }
 
 // مكونات تنسيق المحتوى الغني

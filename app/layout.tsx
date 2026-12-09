@@ -30,6 +30,12 @@ export const metadata: Metadata = {
       follow: true,
     },
   },
+  verification: {
+    google: [
+      "N8G70FJVov5wafugVvSDCi0v8tizSYWmEiEtqOdXbJE",
+      "UBcsOSzRmw07Rpou5Gjj71VbTWuSmJPFrN5Lx9dFVDo",
+    ],
+  },
 };
 
 export default function RootLayout({

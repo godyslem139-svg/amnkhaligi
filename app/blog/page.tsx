@@ -3,6 +3,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { client, urlFor } from "@/sanity/lib/client";
 import { Calendar, Clock, ArrowLeft, Sparkles, BookOpen } from "lucide-react";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "مدونة أساس الأمن الخليجي | نصائح كشف التسربات والعزل في الخرج",
+  description:
+    "مقالات ونصائح عملية عن كشف تسربات المياه، عزل الأسطح والخزانات، تسليك المجاري ورش المبيدات في الخرج من فريق أساس الأمن الخليجي.",
+  alternates: { canonical: "https://www.amnkhaligi.com/blog" },
+};
 
 async function getPosts() {
   const query = `*[_type == "post"] | order(publishedAt desc) {

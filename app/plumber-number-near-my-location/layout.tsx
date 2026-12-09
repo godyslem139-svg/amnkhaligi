@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     "تبغى رقم سباك بالخرج يصلك سريع؟ اتصل أو راسلنا واتساب لتحديد موقعك وحل الأعطال وكشف التسريب وعزل الأسطح والخزانات فوراً مع أساس الأمن الخليجي.",
   alternates: {
-    canonical: "https://amnkhaligi.com/plumber-number-near-my-location",
+    canonical: "https://www.amnkhaligi.com/plumber-number-near-my-location",
   },
   openGraph: {
     title: "تبغى رقم سباك قريب من موقعك بالخرج؟ اتصل الآن | أساس الأمن",
     description:
       "تبغى رقم سباك بالخرج يصلك سريع؟ اتصل أو راسلنا واتساب لتحديد موقعك وحل الأعطال وكشف التسريب وعزل الأسطح والخزانات فوراً مع أساس الأمن الخليجي.",
-    url: "https://amnkhaligi.com/plumber-number-near-my-location",
+    url: "https://www.amnkhaligi.com/plumber-number-near-my-location",
     type: "website",
     locale: "ar_SA",
   },
