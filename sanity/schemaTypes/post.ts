@@ -219,7 +219,41 @@ export const postType = defineType({
             { name: "content", type: "text", rows: 3, title: "المحتوى" },
           ],
         },
+      ],// الأسئلة الشائعة (لتوليد سكيما FAQPage)
+    defineField({
+      name: "faqItems",
+      title: "الأسئلة الشائعة (FAQ Schema)",
+      type: "array",
+      group: "content",
+      of: [
+        {
+          type: "object",
+          name: "faqItem",
+          title: "سؤال وجواب",
+          fields: [
+            {
+              name: "question",
+              type: "string",
+              title: "السؤال",
+              validation: (Rule) => Rule.required().error("يرجى كتابة السؤال"),
+            },
+            {
+              name: "answer",
+              type: "text",
+              rows: 3,
+              title: "الإجابة",
+              validation: (Rule) => Rule.required().error("يرجى كتابة الإجابة"),
+            },
+          ],
+          preview: {
+            select: {
+              title: "question",
+              subtitle: "answer",
+            },
+          },
+        },
       ],
+    }),
     }),
 
     // حقول السيو مع التحقق التلقائي
