@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  // Always put metadata in <head> (no streaming), so every crawler and SEO tool sees it.
+  htmlLimitedBots: /.*/,
   partialPrefetching: true,
   turbopack: {
     rules: {
