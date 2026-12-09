@@ -63,7 +63,8 @@ export const postType = defineType({
       title: "مكتبة روابط صور الـ HTML",
       type: "array",
       group: "content",
-      description: "ارفع الصور هنا، وبعد نشر المقال اضغط بزر الفأرة الأيمن على الصورة واختار نسخ عنوان الصورة (Copy image address) لاستخدامها في كود الـ HTML.",
+      description:
+        "ارفع الصور هنا، وبعد نشر المقال اضغط بزر الفأرة الأيمن على الصورة واختار نسخ عنوان الصورة (Copy image address) لاستخدامها في كود الـ HTML.",
       of: [
         {
           type: "image",
@@ -137,7 +138,8 @@ export const postType = defineType({
       type: "text",
       rows: 15,
       group: "content",
-      description: "إذا كنت تريد كتابة المقال بلغة HTML مباشرة، اكتب الكود هنا واستخدم روابط الصور المنسوخة من المكتبة بالأعلى.",
+      description:
+        "إذا كنت تريد كتابة المقال بلغة HTML مباشرة، اكتب الكود هنا واستخدم روابط الصور المنسوخة من المكتبة بالأعلى.",
     }),
 
     // محرر المقال الغني التقليدي
@@ -184,7 +186,12 @@ export const postType = defineType({
           title: "صورة داخل المقال",
           options: { hotspot: true },
           fields: [
-            { name: "alt", type: "string", title: "النص البديل (Alt)", validation: (Rule) => Rule.required() },
+            {
+              name: "alt",
+              type: "string",
+              title: "النص البديل (Alt)",
+              validation: (Rule) => Rule.required(),
+            },
             { name: "caption", type: "string", title: "تعليق تحت الصورة" },
           ],
         },
@@ -203,10 +210,25 @@ export const postType = defineType({
           name: "ctaBlock",
           title: "صندوق دعوة للتواصل (CTA)",
           fields: [
-            { name: "heading", type: "string", title: "العنوان", initialValue: "هل تعاني من هذه المشكلة في عقارك بالخرج؟" },
+            {
+              name: "heading",
+              type: "string",
+              title: "العنوان",
+              initialValue: "هل تعاني من هذه المشكلة في عقارك بالخرج؟",
+            },
             { name: "subtext", type: "text", rows: 2, title: "النص التشجيعي" },
-            { name: "buttonText", type: "string", title: "نص الزر", initialValue: "اطلب المعاينة الفورية عبر واتساب" },
-            { name: "customLink", type: "string", title: "رابط مخصص", initialValue: "https://wa.me/966501206816" },
+            {
+              name: "buttonText",
+              type: "string",
+              title: "نص الزر",
+              initialValue: "اطلب المعاينة الفورية عبر واتساب",
+            },
+            {
+              name: "customLink",
+              type: "string",
+              title: "رابط مخصص",
+              initialValue: "https://wa.me/966501206816",
+            },
           ],
         },
         {
@@ -214,12 +236,26 @@ export const postType = defineType({
           name: "calloutBox",
           title: "صندوق نصيحة / تحذير",
           fields: [
-            { name: "boxType", type: "string", title: "النوع", options: { list: ["tip", "warning"] }, initialValue: "tip" },
-            { name: "title", type: "string", title: "العنوان", initialValue: "نصيحة مهندس أساس الأمن الخليجي:" },
+            {
+              name: "boxType",
+              type: "string",
+              title: "النوع",
+              options: { list: ["tip", "warning"] },
+              initialValue: "tip",
+            },
+            {
+              name: "title",
+              type: "string",
+              title: "العنوان",
+              initialValue: "نصيحة مهندس أساس الأمن الخليجي:",
+            },
             { name: "content", type: "text", rows: 3, title: "المحتوى" },
           ],
         },
-      ],// الأسئلة الشائعة (لتوليد سكيما FAQPage)
+      ],
+    }),
+
+    // الأسئلة الشائعة (لتوليد سكيما FAQPage) - حقل مستقل داخل fields
     defineField({
       name: "faqItems",
       title: "الأسئلة الشائعة (FAQ Schema)",
@@ -254,7 +290,6 @@ export const postType = defineType({
         },
       ],
     }),
-    }),
 
     // حقول السيو مع التحقق التلقائي
     defineField({
@@ -267,8 +302,10 @@ export const postType = defineType({
         Rule.custom((value) => {
           if (!value) return true;
           const length = value.length;
-          if (length > 60) return `⚠️ العنوان طويل (${length} حرف). يفضل ألا يتجاوز 60 حرفاً.`;
-          if (length < 40) return `ℹ️ العنوان قصير نسبياً (${length} حرف). يفضل جعله بين 50 و 60 حرفاً.`;
+          if (length > 60)
+            return `⚠️ العنوان طويل (${length} حرف). يفضل ألا يتجاوز 60 حرفاً.`;
+          if (length < 40)
+            return `ℹ️ العنوان قصير نسبياً (${length} حرف). يفضل جعله بين 50 و 60 حرفاً.`;
           return true;
         }),
     }),
@@ -283,8 +320,10 @@ export const postType = defineType({
         Rule.custom((value) => {
           if (!value) return true;
           const length = value.length;
-          if (length < 120) return `⚠️ الوصف قصير جداً (${length} حرف). يفضل أن يكون بين 120 و 160 حرفاً.`;
-          if (length > 160) return `⚠️ الوصف طويل جداً (${length} حرف). سيتم قصه في نتائج البحث.`;
+          if (length < 120)
+            return `⚠️ الوصف قصير جداً (${length} حرف). يفضل أن يكون بين 120 و 160 حرفاً.`;
+          if (length > 160)
+            return `⚠️ الوصف طويل جداً (${length} حرف). سيتم قصه في نتائج البحث.`;
           return true;
         }),
     }),
