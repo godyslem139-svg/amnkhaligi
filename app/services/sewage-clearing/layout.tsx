@@ -4,10 +4,9 @@ import JsonLd from "@/components/JsonLd";
 import { serviceJsonLdBySlug } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title:
-    "شركة تسليك مجاري بالخرج | فتح البالوعات بالضغط وسحب البيارات 24 ساعة",
+  title: "شركة تسليك مجاري بالخرج | فتح البالوعات بالضغط وسحب البيارات",
   description:
-    "تبي شركة تسليك مجاري بالخرج بأجهزة الضغط (النيتروجين والكمبروسر) دون تكسير. فتح انسداد بالوعات المطبخ والحمامات، سحب وتنظيف البيارات، وإزالة الروائح الكريهة بخدمة طوارئ 24 ساعة. اتصل الآن!",
+    "شركة تسليك مجاري بالخرج بالضغط بدون تكسير لفتح البالوعات وسحب البيارات وتنظيف الصرف الصحي طوارئ 24 ساعة. اتصل بنا الآن.",
   keywords: [
     "شركة تسليك مجاري بالخرج",
     "تسليك مجاري بالضغط بالخرج",
@@ -36,7 +35,11 @@ export const metadata: Metadata = {
   },
 };
 
-export default function SewageClearingLayout({ children }: { children: ReactNode }) {
+export default function SewageClearingLayout({
+  children,
+}: {
+  children: ReactNode;
+}) {
   return (
     <>
       <JsonLd data={serviceJsonLdBySlug["sewage-clearing"]} />
