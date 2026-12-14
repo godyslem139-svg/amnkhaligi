@@ -22,11 +22,7 @@ import {
 const WHATSAPP_NUMBER = "966501206816";
 const PHONE_NUMBER = "+966501206816";
 
-type RequestType =
-  | "tank-weak"
-  | "pipe-clog"
-  | "feed-weak"
-  | "emergency-tanker";
+type RequestType = "tank-weak" | "pipe-clog" | "feed-weak" | "emergency-tanker";
 
 interface IssueItem {
   id: Exclude<RequestType, "emergency-tanker">;
@@ -57,8 +53,7 @@ const ISSUES: IssueItem[] = [
     title: "انسداد مواسير المياه والصرف",
     symptoms:
       "بطء تصريف المياه، ارتجاع الروائح، أو توقف تدفق المياه في بعض الخطوط.",
-    causes:
-      "تراكم الرواسب والدهون والأملاح أو انحناءات ومواسير قديمة متهالكة.",
+    causes: "تراكم الرواسب والدهون والأملاح أو انحناءات ومواسير قديمة متهالكة.",
     solution:
       "تسليك ومعالجة الانسداد بأدوات متخصصة بدون تكسير عشوائي مع اختبار سريان المياه.",
     ctaLabel: "اطلب علاج الانسداد الآن",
@@ -197,10 +192,9 @@ export default function WaterPipesLandingPage() {
             </div>
 
             <h1 className="mb-5 text-3xl font-extrabold leading-tight sm:text-4xl md:text-5xl">
-              حل{" "}
-              <span className="text-[#00BFFF]">ضعف مواسير مياه الخزان</span>{" "}
-              وعلاج <span className="text-[#D4AF37]">انسداد المواسير</span>{" "}
-              وضعف شبكة التغذية في الخرج
+              حل <span className="text-[#00BFFF]">ضعف مواسير الخزان</span> وعلاج{" "}
+              <span className="text-[#D4AF37]">انسدادها</span> وتقوية التغذية
+              بالخرج
             </h1>
 
             <p className="mx-auto mb-8 max-w-2xl text-base leading-relaxed text-slate-300 md:text-lg">
@@ -212,7 +206,7 @@ export default function WaterPipesLandingPage() {
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
                 href={buildWhatsAppUrl(
-                  "السلام عليكم، أريد طلب فحص ومعالجة لمشكلة في المواسير أو الخزان في الخرج."
+                  "السلام عليكم، أريد طلب فحص ومعالجة لمشكلة في المواسير أو الخزان في الخرج.",
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -314,7 +308,7 @@ export default function WaterPipesLandingPage() {
                   <div className="mt-6 border-t border-white/10 pt-4">
                     <a
                       href={buildWhatsAppUrl(
-                        `السلام عليكم، أستفسر عن خدمة (${issue.title}) في الخرج.`
+                        `السلام عليكم، أستفسر عن خدمة (${issue.title}) في الخرج.`,
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -341,13 +335,13 @@ export default function WaterPipesLandingPage() {
               <span>لماذا تتكرر المشكلة في الخرج؟</span>
             </div>
             <h2 className="mb-3 text-2xl font-extrabold md:text-4xl">
-              تأثير <span className="text-[#00BFFF]">المياه المالحة</span>{" "}
-              و<span className="text-[#D4AF37]">حرارة الجو</span> على المواسير
+              تأثير <span className="text-[#00BFFF]">المياه المالحة</span> و
+              <span className="text-[#D4AF37]">حرارة الجو</span> على المواسير
             </h2>
             <p className="mx-auto max-w-2xl text-slate-300">
-              ملوحة المياه مع حرارة الجو العالية تسبب ترسبات وتكلسات داخل
-              الخطوط وتؤثر على كفاءة الضخ، مما يجعل الفحص والمعالجة الدورية
-              ضرورة لحماية الشبكة.
+              ملوحة المياه مع حرارة الجو العالية تسبب ترسبات وتكلسات داخل الخطوط
+              وتؤثر على كفاءة الضخ، مما يجعل الفحص والمعالجة الدورية ضرورة
+              لحماية الشبكة.
             </p>
           </div>
 
@@ -379,13 +373,12 @@ export default function WaterPipesLandingPage() {
             </div>
             <h2 className="mb-3 text-2xl font-extrabold md:text-4xl">
               كيف نعالج المشكلة{" "}
-              <span className="text-[#00BFFF]">بالأجهزة والنيتروجين</span>{" "}
-              و<span className="text-[#D4AF37]">تحديث المعدات</span>؟
+              <span className="text-[#00BFFF]">بالأجهزة والنيتروجين</span> و
+              <span className="text-[#D4AF37]">تحديث المعدات</span>؟
             </h2>
             <p className="mx-auto max-w-2xl text-slate-300">
-              نجمع بين الفحص بالأجهزة المتخصصة والضغط بالنيتروجين وتحديث
-              المعدات للوصول إلى تشخيص دقيق ومعالجة فعالة تحافظ على سلامة
-              المواسير.
+              نجمع بين الفحص بالأجهزة المتخصصة والضغط بالنيتروجين وتحديث المعدات
+              للوصول إلى تشخيص دقيق ومعالجة فعالة تحافظ على سلامة المواسير.
             </p>
           </div>
 
@@ -487,7 +480,9 @@ export default function WaterPipesLandingPage() {
                         />
                       ))}
                     </div>
-                    <span className="text-xs text-[#00BFFF]">{item.service}</span>
+                    <span className="text-xs text-[#00BFFF]">
+                      {item.service}
+                    </span>
                   </div>
 
                   <p className="mb-5 text-sm leading-relaxed text-slate-200">
@@ -527,7 +522,7 @@ export default function WaterPipesLandingPage() {
             <div className="flex w-full shrink-0 flex-col gap-2.5 sm:w-auto">
               <a
                 href={buildWhatsAppUrl(
-                  "السلام عليكم، أحتاج طلب وايت طوارئ في الخرج."
+                  "السلام عليكم، أحتاج طلب وايت طوارئ في الخرج.",
                 )}
                 target="_blank"
                 rel="noopener noreferrer"

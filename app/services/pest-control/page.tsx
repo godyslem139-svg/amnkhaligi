@@ -59,7 +59,11 @@ interface PestSpeciesProfile {
   id: string;
   name: string;
   scientificClassification: string;
-  threatCategory: "خطر هيكلي مدمر" | "خطر صحي وبائي" | "إزعاج ولدغات مؤلمة" | "تلف ممتلكات وأسلاك";
+  threatCategory:
+    | "خطر هيكلي مدمر"
+    | "خطر صحي وبائي"
+    | "إزعاج ولدغات مؤلمة"
+    | "تلف ممتلكات وأسلاك";
   threatBadgeColor: string;
   activeChemicalIngredient: string;
   applicationMethod: string;
@@ -148,8 +152,10 @@ const PEST_SPECIES_DATABASE: PestSpeciesProfile[] = [
     scientificClassification: "Subterranean Termites (Isoptera)",
     threatCategory: "خطر هيكلي مدمر",
     threatBadgeColor: "text-red-500 border-red-500/50 bg-red-500/10",
-    activeChemicalIngredient: "Fipronil 5% SC / Imidacloprid (باير ألمانيا / باسف)",
-    applicationMethod: "التخريم الميكانيكي الدقيق (Drilling) والحقن الهيدروليكي تحت البلاط والأساسات",
+    activeChemicalIngredient:
+      "Fipronil 5% SC / Imidacloprid (باير ألمانيا / باسف)",
+    applicationMethod:
+      "التخريم الميكانيكي الدقيق (Drilling) والحقن الهيدروليكي تحت البلاط والأساسات",
     leaveHomeRequired: "لا يتطلب إخلاء المنزل (بدون رائحة تماماً)",
     infestationSigns: [
       "ظهور أنابيب ومسارات طينية رفيعة على الجدران، خلف الأبواب الخشبية، أو في زوايا الغرف.",
@@ -176,8 +182,10 @@ const PEST_SPECIES_DATABASE: PestSpeciesProfile[] = [
     scientificClassification: "Blattella germanica & Periplaneta americana",
     threatCategory: "خطر صحي وبائي",
     threatBadgeColor: "text-[#D4AF37] border-[#D4AF37]/50 bg-[#D4AF37]/10",
-    activeChemicalIngredient: "Indoxacarb Gel (Advion) + Lambda-Cyhalothrin Micro-Cap",
-    applicationMethod: "حقن الجل الأمريكي والألماني في المطبخ + الرش الميكروي الكبسولي للمناهل",
+    activeChemicalIngredient:
+      "Indoxacarb Gel (Advion) + Lambda-Cyhalothrin Micro-Cap",
+    applicationMethod:
+      "حقن الجل الأمريكي والألماني في المطبخ + الرش الميكروي الكبسولي للمناهل",
     leaveHomeRequired: "لا حاجة لإخلاء المنزل أو تفريغ أواني المطبخ نهائياً",
     infestationSigns: [
       "انتشار الصراصير الصغيرة الشقراء داخل مفاصل دواليب المطبخ، خلف الثلاجة، والفرن، والميكروويف.",
@@ -204,7 +212,8 @@ const PEST_SPECIES_DATABASE: PestSpeciesProfile[] = [
     threatCategory: "إزعاج ولدغات مؤلمة",
     threatBadgeColor: "text-red-400 border-red-400/50 bg-red-400/10",
     activeChemicalIngredient: "Chlorfenapyr + Pyrethroids + IGR (منظمات النمو)",
-    applicationMethod: "التبخير والرش الميكروي الدقيق (ULV) لاختراق ثنايا المراتب والأخشاب",
+    applicationMethod:
+      "التبخير والرش الميكروي الدقيق (ULV) لاختراق ثنايا المراتب والأخشاب",
     leaveHomeRequired: "تهوية الغرف المعالجة لمدة 3 إلى 4 ساعات فقط",
     infestationSigns: [
       "الاستيقاظ صباحاً مع وجود لدغات حمراء متجاورة على الجلد تسبب حكة شديدة ومستمرة.",
@@ -230,9 +239,11 @@ const PEST_SPECIES_DATABASE: PestSpeciesProfile[] = [
     scientificClassification: "Rodentia, Scorpiones & Hemidactylus (Geckos)",
     threatCategory: "تلف ممتلكات وأسلاك",
     threatBadgeColor: "text-[#00BFFF] border-[#00BFFF]/50 bg-[#00BFFF]/10",
-    activeChemicalIngredient: "Brodifacoum Bait Stations + Cypermethrin Barrier",
+    activeChemicalIngredient:
+      "Brodifacoum Bait Stations + Cypermethrin Barrier",
     applicationMethod: "محطات طعوم آمنة ومغلقة + حزام رش محيطي طارد وقاتل",
-    leaveHomeRequired: "لا يتطلب إخلاء المنزل (آمن تماماً للأطفال والحيوانات الأليفة)",
+    leaveHomeRequired:
+      "لا يتطلب إخلاء المنزل (آمن تماماً للأطفال والحيوانات الأليفة)",
     infestationSigns: [
       "سماع أصوات حركة وخربشة فوق الأسقف المستعارة (الجبس بورد) أو في المستودعات والحوش ليلاً.",
       "قرض وتلف في أسلاك الكهرباء، خراطيم الغسالات، أو أكياس المواد الغذائية.",
@@ -270,8 +281,13 @@ const PESTICIDE_TECHNOLOGIES_DB: PesticideTechnology[] = [
       "المادة الفعالة (Indoxacarb) لا تقتل الحشرة في نفس الثانية، بل تمنحها ساعتين للعودة إلى داخل العش المخفي.",
       "بمجرد موت الحشرة داخل الجحر، تتغذى عليها باقي الصراصير والحوريات الصغيرة فتموت المستعمرة بالكامل بنسبة 100%.",
     ],
-    targetZones: ["خزائن ودواليب المطابخ", "خلف الثلاجات والأفران وغسالات الصحون", "غرف النوم والمكاتب"],
-    safetyProfile: "آمن كلياً على الأطفال، الرضع، كبار السن، ومرضى الربو والحساسية",
+    targetZones: [
+      "خزائن ودواليب المطابخ",
+      "خلف الثلاجات والأفران وغسالات الصحون",
+      "غرف النوم والمكاتب",
+    ],
+    safetyProfile:
+      "آمن كلياً على الأطفال، الرضع، كبار السن، ومرضى الربو والحساسية",
   },
   {
     id: "ulv-micro-fogging",
@@ -289,8 +305,13 @@ const PESTICIDE_TECHNOLOGIES_DB: PesticideTechnology[] = [
       "اختراق كامل لكافة الزوايا، الشقوق الشعرية في الجدران، وخلف الوزرات الخشبية.",
       "ترسب الكبسولات الدقيقة (CS) على الأسطح، والتي تنفجر بمجرد مرور الحشرة فوقها وتلتصق بأرجلها.",
     ],
-    targetZones: ["الغرف والمجالس والصالات", "معالجة بق الفراش والبراغيث", "الأسقف المستعارة والمستودعات"],
-    safetyProfile: "لا يترك أي بقع أو أثر دهني على الأثاث أو السجاد أو الدهانات الفاخرة",
+    targetZones: [
+      "الغرف والمجالس والصالات",
+      "معالجة بق الفراش والبراغيث",
+      "الأسقف المستعارة والمستودعات",
+    ],
+    safetyProfile:
+      "لا يترك أي بقع أو أثر دهني على الأثاث أو السجاد أو الدهانات الفاخرة",
   },
   {
     id: "termite-soil-injection",
@@ -308,14 +329,20 @@ const PESTICIDE_TECHNOLOGIES_DB: PesticideTechnology[] = [
       "في المباني تحت الإنشاء: رش خنادق القواعد والميدات والدفان الرملي بالكامل قبل فرش المشمع وصب الخرسانة.",
       "تكوين درع كيميائي متصل يمنع صعود النمل الأبيض من باطن الأرض ويقضي على أي مستعمرة تقترب من المبنى.",
     ],
-    targetZones: ["الدفان تحت البلاط والسيراميك", "أساسات وقواعد المباني الجديدة", "محيط الأبواب الخشبية والحدائق"],
-    safetyProfile: "مادة ترتبط كيميائياً بجزيئات التربة ولا تتبخر داخل هواء الغرف نهائياً",
+    targetZones: [
+      "الدفان تحت البلاط والسيراميك",
+      "أساسات وقواعد المباني الجديدة",
+      "محيط الأبواب الخشبية والحدائق",
+    ],
+    safetyProfile:
+      "مادة ترتبط كيميائياً بجزيئات التربة ولا تتبخر داخل هواء الغرف نهائياً",
   },
   {
     id: "thermal-outdoor-fogging",
     title: "التضبيب الحراري والرش المحيطي للأحواش والمزارع والاستراحات",
     codeName: "Thermal Fogger & High-Pressure Perimeter Spray",
-    techType: "مكافحة شاملة للحشرات الطائرة والزاحفة والعقارب في المساحات المفتوحة",
+    techType:
+      "مكافحة شاملة للحشرات الطائرة والزاحفة والعقارب في المساحات المفتوحة",
     odorStatus: "مخصص للمناطق الخارجية، الحدائق، والمناهل",
     dropletOrDoseSize: "سحابة دخانية كثيفة تخترق الأشجار والمناهل",
     residualEffectMonths: "قضاء فوري + وقاية موسمية",
@@ -327,8 +354,13 @@ const PESTICIDE_TECHNOLOGIES_DB: PesticideTechnology[] = [
       "رش الأشجار، المسطحات الخضراء، والزوايا الخارجية بمبيدات بايرثرويدية آمنة على النباتات.",
       "تطبيق حزام بودرة وسائل micro-cap حول سور المبنى الخارجي لمنع تسلل العقارب والحشرات الزاحفة.",
     ],
-    targetZones: ["أحواش وحدائق الفلل", "الاستراحات والمزارع بالخرج", "غرف التفتيش والمستودعات الكبرى"],
-    safetyProfile: "إبادة فورية شاملة للحشرات الطائرة والزاحفة في الفناء الخارجي",
+    targetZones: [
+      "أحواش وحدائق الفلل",
+      "الاستراحات والمزارع بالخرج",
+      "غرف التفتيش والمستودعات الكبرى",
+    ],
+    safetyProfile:
+      "إبادة فورية شاملة للحشرات الطائرة والزاحفة في الفناء الخارجي",
   },
 ];
 
@@ -339,7 +371,8 @@ const ERADICATION_LIFECYCLE_STAGES: EradicationLifecycleStage[] = [
     timeFrame: "من الدقيقة 15 حتى 60 دقيقة",
     colonySurvivalRate: 30,
     protectionShieldRate: 100,
-    biologicalMechanism: "تأثير الصعق الفوري (Knockdown Effect) عبر ملامسة الجهاز العصبي للحشرة.",
+    biologicalMechanism:
+      "تأثير الصعق الفوري (Knockdown Effect) عبر ملامسة الجهاز العصبي للحشرة.",
     technicalDetails:
       "بمجرد انتهاء الفني من الرش الميكروي وتطبيق الجل، تبدأ الحشرات البالغة والظاهرة بالخروج من مخابئها والموت الفوري خلال الدقائق الأولى دون أي قدرة على الهروب.",
     statusTag: "قضاء فوري على الحشرات الظاهرة",
@@ -347,11 +380,13 @@ const ERADICATION_LIFECYCLE_STAGES: EradicationLifecycleStage[] = [
   },
   {
     stageOrder: 2,
-    title: "اليوم الأول إلى الثالث: انتقال العدوى القاتلة لقلب المستعمرة المخفية",
+    title:
+      "اليوم الأول إلى الثالث: انتقال العدوى القاتلة لقلب المستعمرة المخفية",
     timeFrame: "24 إلى 72 ساعة",
     colonySurvivalRate: 5,
     protectionShieldRate: 100,
-    biologicalMechanism: "تأثير الدومينو (Domino / Trojan Horse Effect) داخل الشقوق والجحور.",
+    biologicalMechanism:
+      "تأثير الدومينو (Domino / Trojan Horse Effect) داخل الشقوق والجحور.",
     technicalDetails:
       "الحشرات التي تناولت طعم الجل أو لامست الكبسولات الدقيقة تعود إلى أعماق الجحور خلف الدواليب وتحت البلاط، فتنقل المادة الفعالة للملكات والحوريات المختبئة وتقضي عليها.",
     statusTag: "تدمير الأعشاش والجحور",
@@ -375,7 +410,8 @@ const ERADICATION_LIFECYCLE_STAGES: EradicationLifecycleStage[] = [
     timeFrame: "من شهر إلى 12 شهراً (و10 سنوات للأرضة)",
     colonySurvivalRate: 0,
     protectionShieldRate: 98,
-    biologicalMechanism: "تقنية الكبسولات المجهرية بطيئة التحرر (Slow-Release Micro-Capsules).",
+    biologicalMechanism:
+      "تقنية الكبسولات المجهرية بطيئة التحرر (Slow-Release Micro-Capsules).",
     technicalDetails:
       "يبقى أثر المبيد غير المرئي فعالاً في الزوايا، المناهل، وتحت البلاط لشهور طويلة؛ بحيث إذا حاولت أي حشرة جديدة التسلل من الخارج فإنها تموت فور ملامسة الحاجز الواقي.",
     statusTag: "وقاية وضمان رسمي ممتد",
@@ -392,19 +428,23 @@ const TERMITE_PLANS: TermiteProtectionPlan[] = [
     description:
       "أفضل استثمار يحمي فيلتك الجديدة للأبد بتكلفة بسيطة؛ حيث نقوم برش التربة والدفان الرملي بعد الدك وقبل فرش المشمع وصب خرسانة الأرضيات، مما يمنع صعود الأرضة للمبنى طوال عمره.",
     chemicalUsed: "بايفلكس / جارد / تيرميدور (معتمد بتركيز قياسي)",
-    dosagePerMeter: "4 لتر محلول لكل متر مربع من المسطح + 5 لتر لكل متر طولي حول الميدات",
+    dosagePerMeter:
+      "4 لتر محلول لكل متر مربع من المسطح + 5 لتر لكل متر طولي حول الميدات",
     executionSteps: [
       {
         stepTitle: "1. رش خنادق القواعد والميدات",
-        stepDetail: "غمر جوانب وقاع الحفر وحول الميدات الخرسانية بالمبيد لتكوين طوق حماية أولي.",
+        stepDetail:
+          "غمر جوانب وقاع الحفر وحول الميدات الخرسانية بالمبيد لتكوين طوق حماية أولي.",
       },
       {
         stepTitle: "2. غمر مسطح الدفان بعد التسوية والدك",
-        stepDetail: "رش كامل مساحة الدور الأرضي والأحواش ومواضع المواسير بمضخات الضغط.",
+        stepDetail:
+          "رش كامل مساحة الدور الأرضي والأحواش ومواضع المواسير بمضخات الضغط.",
       },
       {
         stepTitle: "3. التغطية الفورية بالمشمع البلاستيكي",
-        stepDetail: "فرش البولي إيثيلين (المشمع) مباشرة بعد الرش لحفظ المبيد من التبخر وأشعة الشمس.",
+        stepDetail:
+          "فرش البولي إيثيلين (المشمع) مباشرة بعد الرش لحفظ المبيد من التبخر وأشعة الشمس.",
       },
     ],
     deliverables: [
@@ -425,15 +465,18 @@ const TERMITE_PLANS: TermiteProtectionPlan[] = [
     executionSteps: [
       {
         stepTitle: "1. التخريم الدقيق في فواصل الترويبة",
-        stepDetail: "ثقب دقيق جداً بقطر 6 ملم في الفاصل بين البلاط والوزرة دون كسر أو تشويه السيراميك.",
+        stepDetail:
+          "ثقب دقيق جداً بقطر 6 ملم في الفاصل بين البلاط والوزرة دون كسر أو تشويه السيراميك.",
       },
       {
         stepTitle: "2. الحقن الهيدروليكي ومعالجة الأخشاب",
-        stepDetail: "ضخ المبيد تحت البلاط ليصل للدفان الرملي، وحقن حلوق الأبواب المصابة بمبيد شفاف.",
+        stepDetail:
+          "ضخ المبيد تحت البلاط ليصل للدفان الرملي، وحقن حلوق الأبواب المصابة بمبيد شفاف.",
       },
       {
         stepTitle: "3. التقفيل التجميلي بنفس لون الترويبة",
-        stepDetail: "سد فتحات الحقن الصغيرة بترويبة إيبوكسية مطابقة تماماً للون بلاط منزلك.",
+        stepDetail:
+          "سد فتحات الحقن الصغيرة بترويبة إيبوكسية مطابقة تماماً للون بلاط منزلك.",
       },
     ],
     deliverables: [
@@ -447,26 +490,35 @@ const TERMITE_PLANS: TermiteProtectionPlan[] = [
 const SAFETY_COMPARISON_DATA: SafetyComparisonRow[] = [
   {
     aspect: "نوع ومصدر المبيدات المستخدمة",
-    asasIPMSystem: "مبيدات صحة عامة أصلية (ألمانية، أمريكية، سويسرية) مرخصة من هيئة الغذاء والدواء (SFDA).",
-    randomStreetSprayers: "مبيدات زراعية رخيصة ومحرمة دولياً (مثل الملاثيون والديازينون الزراعي) شديدة السمية.",
-    healthNote: "المبيدات الزراعية داخل المنازل تسبب تسمماً تنفسياً وعصبياً خطيراً!",
+    asasIPMSystem:
+      "مبيدات صحة عامة أصلية (ألمانية، أمريكية، سويسرية) مرخصة من هيئة الغذاء والدواء (SFDA).",
+    randomStreetSprayers:
+      "مبيدات زراعية رخيصة ومحرمة دولياً (مثل الملاثيون والديازينون الزراعي) شديدة السمية.",
+    healthNote:
+      "المبيدات الزراعية داخل المنازل تسبب تسمماً تنفسياً وعصبياً خطيراً!",
   },
   {
     aspect: "الرائحة والحاجة لمغادرة المنزل",
-    asasIPMSystem: "مبيدات وجل بدون رائحة تماماً؛ لا تحتاج الأسرة لمغادرة المنزل أو تفريغ أواني المطبخ.",
-    randomStreetSprayers: "روائح كيروسين وغازات خانقة تجبر الأسرة على هجر المنزل لأيام وتلتصق بالأثاث.",
+    asasIPMSystem:
+      "مبيدات وجل بدون رائحة تماماً؛ لا تحتاج الأسرة لمغادرة المنزل أو تفريغ أواني المطبخ.",
+    randomStreetSprayers:
+      "روائح كيروسين وغازات خانقة تجبر الأسرة على هجر المنزل لأيام وتلتصق بالأثاث.",
     healthNote: "راحة وأمان أطفالكم وكبار السن أولويتنا",
   },
   {
     aspect: "القضاء على البيض ومنع عودة الحشرات",
-    asasIPMSystem: "نستخدم منظمات النمو (IGR) مع المبيد الكبسولي لكسر دورة التكاثر والقضاء على البيض 100%.",
-    randomStreetSprayers: "يقتل بعض الحشرات الظاهرة فقط، وبعد أسبوع يفقس البيض الجديد وتعود المشكلة أشد.",
+    asasIPMSystem:
+      "نستخدم منظمات النمو (IGR) مع المبيد الكبسولي لكسر دورة التكاثر والقضاء على البيض 100%.",
+    randomStreetSprayers:
+      "يقتل بعض الحشرات الظاهرة فقط، وبعد أسبوع يفقس البيض الجديد وتعود المشكلة أشد.",
     healthNote: "حلولنا علمية جذرية وليست مؤقتة",
   },
   {
     aspect: "الضمان الرسمي والمتابعة",
-    asasIPMSystem: "عقد ضمان رسمي مختوم (من 6 أشهر إلى 15 سنة حسب الآفة) مع زيارة متابعة مجانية.",
-    randomStreetSprayers: "لا يوجد مقر ولا سجل تجاري ولا ضمان؛ يغلق هاتفه فور استلام المبلغ.",
+    asasIPMSystem:
+      "عقد ضمان رسمي مختوم (من 6 أشهر إلى 15 سنة حسب الآفة) مع زيارة متابعة مجانية.",
+    randomStreetSprayers:
+      "لا يوجد مقر ولا سجل تجاري ولا ضمان؛ يغلق هاتفه فور استلام المبلغ.",
     healthNote: "تعامل مع مؤسسة رسمية معتمدة في الخرج",
   },
 ];
@@ -474,13 +526,21 @@ const SAFETY_COMPARISON_DATA: SafetyComparisonRow[] = [
 const KHARJ_PEST_SECTORS: KharjPestSector[] = [
   {
     sectorName: "قطاع شمال الخرج (الفلل الجديدة والمباني قيد الإنشاء)",
-    environmentalNature: "توسع عمراني في أراضٍ رملية كانت موطناً طبيعياً لمستعمرات الأرضة والعقارب",
+    environmentalNature:
+      "توسع عمراني في أراضٍ رملية كانت موطناً طبيعياً لمستعمرات الأرضة والعقارب",
     mostCommonPests: [
       "النمل الأبيض (الأرضة) في الدفان وحول الأبواب الخشبية.",
       "رش الدفان الوقائي قبل صب خرسانة النظافة للفلل الجديدة.",
       "العقارب، النمل الأسود، والحشرات الزاحفة في الأحواش.",
     ],
-    neighborhoods: ["حي الخزامى", "حي الورود", "حي النهضة", "حي الأندلس", "حي المصيف", "حي العالية"],
+    neighborhoods: [
+      "حي الخزامى",
+      "حي الورود",
+      "حي النهضة",
+      "حي الأندلس",
+      "حي المصيف",
+      "حي العالية",
+    ],
     treatedPropertiesCount: 2340,
     responseTime: "20 دقيقة",
   },
@@ -492,7 +552,13 @@ const KHARJ_PEST_SECTORS: KharjPestSector[] = [
       "صراصير المجاري الأمريكية الخارجة من البالوعات والمناهل.",
       "بق الفراش في غرف النوم والشقق المفروشة.",
     ],
-    neighborhoods: ["حي المنتزه", "حي السلام", "حي الخالدية", "حي الفيصلية", "حي المحطة"],
+    neighborhoods: [
+      "حي المنتزه",
+      "حي السلام",
+      "حي الخالدية",
+      "حي الفيصلية",
+      "حي المحطة",
+    ],
     treatedPropertiesCount: 2890,
     responseTime: "15 دقيقة",
   },
@@ -504,7 +570,15 @@ const KHARJ_PEST_SECTORS: KharjPestSector[] = [
       "البعوض (الناموس) والذباب في الحدائق والاستراحات.",
       "سوس الأخشاب والنمل الأبيض في المزارع والمستودعات.",
     ],
-    neighborhoods: ["حي الريان", "حي السعادة", "حي اليرموك", "حي مشرف", "الدلم", "الهياثم", "اليمامة"],
+    neighborhoods: [
+      "حي الريان",
+      "حي السعادة",
+      "حي اليرموك",
+      "حي مشرف",
+      "الدلم",
+      "الهياثم",
+      "اليمامة",
+    ],
     treatedPropertiesCount: 1920,
     responseTime: "25 دقيقة",
   },
@@ -514,21 +588,24 @@ const PEST_FAQS: PestFAQ[] = [
   {
     id: 1,
     category: "الأمان الصحي والرائحة",
-    question: "هل رش المبيدات لديكم بدون رائحة فعلاً؟ وهل يجب علينا مغادرة المنزل أو إخراج أواني المطبخ؟",
+    question:
+      "هل رش المبيدات لديكم بدون رائحة فعلاً؟ وهل يجب علينا مغادرة المنزل أو إخراج أواني المطبخ؟",
     answer:
       "نعم بكل تأكيد؛ نحن في شركة أساس الأمن الخليجي نستخدم الجيل الحديث من المبيدات الألمانية والأمريكية المائية والكبسولية (Micro-Encapsulated) وطعوم الجل (Advion) عديمة الرائحة تماماً والمصرحة من هيئة الغذاء والدواء. لا تحتاج الأسرة لمغادرة المنزل، ولا تحتاج ربة المنزل لتفريغ دواليب المطبخ أو غسل الأواني بعد الرش، وهي آمنة تماماً على الأطفال وكبار السن ومرضى الربو.",
   },
   {
     id: 2,
     category: "مكافحة النمل الأبيض (الأرضة)",
-    question: "ظهر النمل الأبيض وأكل حلق الباب الخشبي في فيلتي بالخرج، هل يكفي رش الباب أم يجب حقن الأرضية؟",
+    question:
+      "ظهر النمل الأبيض وأكل حلق الباب الخشبي في فيلتي بالخرج، هل يكفي رش الباب أم يجب حقن الأرضية؟",
     answer:
       "رش الباب وحده خطأ فادح؛ لأن النمل الأبيض الذي تراه في الباب هو مجرد 'شغالات'، بينما المستعمرة الأم والملكة تعيش في الرمل تحت بلاط الدور الأرضي. الحل الجذري الذي ننفذه هو عمل تخريم مجهري دقيق في فواصل البلاط وحقن مبيد (Fipronil) تحت الضغط لعمل حزام أرضي يقضي على الملكة والمستعمرة بالكامل، مع حقن جميع الأبواب الخشبية، ونمنحك شهادة ضمان لمدة 10 سنوات.",
   },
   {
     id: 3,
     category: "صراصير المطبخ الصغيرة",
-    question: "عانيت كثيراً من صراصير المطبخ الصغيرة الشقراء وجربت كل المبيدات من السوبرماركت دون فائدة، ما الحل؟",
+    question:
+      "عانيت كثيراً من صراصير المطبخ الصغيرة الشقراء وجربت كل المبيدات من السوبرماركت دون فائدة، ما الحل؟",
     answer:
       "الصرصور الألماني الصغير يمتلك مناعة عالية ضد بخاخات السوبرماركت العادية، بل إن رشها يجعله يهرب وينتشر في باقي غرف البيت! نحن نقضي عليه بنسبة 100% من جلسة واحدة عبر بروتوكول مزدوج: تطبيق الجل الأمريكي الجاذب داخل مفاصل الدواليب وموتورات الثلاجة والفرن، مع رش كبسولي يحتوي على 'مانع انسلاخ وفقس البيض (IGR)' ليقضي على الصراصير وأكياس بيضها نهائياً.",
   },
@@ -542,7 +619,8 @@ const PEST_FAQS: PestFAQ[] = [
   {
     id: 5,
     category: "الضمان والعقود",
-    question: "ما هي مدة الضمان على رش المبيدات؟ وماذا يحدث لو ظهرت أي حشرة خلال فترة الضمان؟",
+    question:
+      "ما هي مدة الضمان على رش المبيدات؟ وماذا يحدث لو ظهرت أي حشرة خلال فترة الضمان؟",
     answer:
       "نقدم شهادة ضمان رسمية مكتومة بختم شركة أساس الأمن الخليجي: ضمان من 6 أشهر إلى سنة كاملة على مكافحة الحشرات المنزلية (الصراصير، النمل، البق، القوارض)، وضمان من 10 إلى 15 سنة على مكافحة النمل الأبيض (الأرضة). وفي حال ظهور أي نشاط حشري خلال فترة الضمان، يتوجه فريقنا فوراً لإعادة الرش والمعالجة مجاناً 100%.",
   },
@@ -561,39 +639,50 @@ const PEST_FAQS: PestFAQ[] = [
 
 export default function PestControlPage() {
   // Interactive States
-  const [selectedPestId, setSelectedPestId] = useState<string>("termites-white-ants");
-  const [selectedTechId, setSelectedTechId] = useState<string>("german-gel-baiting");
+  const [selectedPestId, setSelectedPestId] = useState<string>(
+    "termites-white-ants",
+  );
+  const [selectedTechId, setSelectedTechId] =
+    useState<string>("german-gel-baiting");
   const [activeLifecycleStage, setActiveLifecycleStage] = useState<number>(3);
-  const [activeTermiteTab, setActiveTermiteTab] = useState<string>("post-construction");
+  const [activeTermiteTab, setActiveTermiteTab] =
+    useState<string>("post-construction");
   const [openFaqId, setOpenFaqId] = useState<number | null>(1);
 
   // Interactive Pest Control Estimator States
-  const [calcPropertyType, setCalcPropertyType] = useState<string>("فيلا سكنية كاملة مع الحوش");
+  const [calcPropertyType, setCalcPropertyType] = useState<string>(
+    "فيلا سكنية كاملة مع الحوش",
+  );
   const [calcPestTarget, setCalcPestTarget] = useState<string>(
-    "إبادة شاملة (صراصير + نمل + حشرات زاحفة)"
+    "إبادة شاملة (صراصير + نمل + حشرات زاحفة)",
   );
   const [calcRoomsOrMeters, setCalcRoomsOrMeters] = useState<number>(200);
   const [calcOdorlessOption, setCalcOdorlessOption] = useState<boolean>(true);
-  const [calcNeighborhood, setCalcNeighborhood] = useState<string>("حي الخزامى");
+  const [calcNeighborhood, setCalcNeighborhood] =
+    useState<string>("حي الخزامى");
 
   // Current Selected Objects
   const currentPest =
-    PEST_SPECIES_DATABASE.find((p) => p.id === selectedPestId) || PEST_SPECIES_DATABASE[0];
+    PEST_SPECIES_DATABASE.find((p) => p.id === selectedPestId) ||
+    PEST_SPECIES_DATABASE[0];
 
   const currentTech =
     PESTICIDE_TECHNOLOGIES_DB.find((t) => t.id === selectedTechId) ||
     PESTICIDE_TECHNOLOGIES_DB[0];
 
   const currentLifecycleObj =
-    ERADICATION_LIFECYCLE_STAGES.find((s) => s.stageOrder === activeLifecycleStage) ||
-    ERADICATION_LIFECYCLE_STAGES[2];
+    ERADICATION_LIFECYCLE_STAGES.find(
+      (s) => s.stageOrder === activeLifecycleStage,
+    ) || ERADICATION_LIFECYCLE_STAGES[2];
 
   const currentTermitePlan =
     TERMITE_PLANS.find((tp) => tp.id === activeTermiteTab) || TERMITE_PLANS[1];
 
   // Dynamic Calculations for Estimator
   const isTermiteSelected = calcPestTarget.includes("النمل الأبيض");
-  const estimatedWarranty = isTermiteSelected ? "10 إلى 15 سنة رسمية" : "6 إلى 12 شهراً شامل المتابعة";
+  const estimatedWarranty = isTermiteSelected
+    ? "10 إلى 15 سنة رسمية"
+    : "6 إلى 12 شهراً شامل المتابعة";
   const estimatedTreatmentTime =
     calcRoomsOrMeters <= 150 ? "45 إلى 60 دقيقة" : "90 إلى 120 دقيقة";
 
@@ -612,13 +701,15 @@ export default function PestControlPage() {
 
     window.open(
       `https://wa.me/966501206816?text=${encodeURIComponent(message)}`,
-      "_blank"
+      "_blank",
     );
   };
 
   return (
-    <div className="relative min-h-screen bg-transparent text-white overflow-hidden" dir="rtl">
-      
+    <div
+      className="relative min-h-screen bg-transparent text-white overflow-hidden"
+      dir="rtl"
+    >
       {/* =====================================================================
           SECTION 1: BIO-SAFE IPM HERO SECTION (هيرو صحي وهندسي بدون صور)
       ===================================================================== */}
@@ -640,7 +731,9 @@ export default function PestControlPage() {
             <span className="text-[#D4AF37]">/</span>
             <span className="text-gray-300">خدمات الصحة العامة والبيئة</span>
             <span className="text-[#D4AF37]">/</span>
-            <span className="text-[#D4AF37] font-bold">شركة رش مبيدات ومكافحة حشرات بالخرج</span>
+            <span className="text-[#D4AF37] font-bold">
+              شركة رش مبيدات ومكافحة حشرات بالخرج
+            </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -648,20 +741,34 @@ export default function PestControlPage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 bg-[#D4AF37]/15 border border-[#D4AF37] text-[#D4AF37] px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-[0_0_20px_rgba(212,175,55,0.25)]">
                 <ShieldCheck className="w-4 h-4" />
-                <span>مبيدات صحة عامة معتمدة من SFDA • بدون رائحة وبدون مغادرة المنزل</span>
+                <span>
+                  مبيدات صحة عامة معتمدة من SFDA • بدون رائحة وبدون مغادرة
+                  المنزل
+                </span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
-                شركة <span className="text-[#00BFFF]">رش مبيدات</span> بالخرج.. إبادة فورية وجذرية للحشرات والنمل الأبيض بضمان رسمي
+                شركة{" "}
+                <span className="text-[#00BFFF]">
+                  رش مبيدات بالخرج.. إبادة فورية
+                </span>{" "}
+                للحشرات والنمل الأبيض
               </h1>
 
               <p className="text-gray-300 text-base sm:text-xl leading-relaxed">
-                احمِ أسرتك وممتلكاتك من مخاطر الحشرات، القوارض، والنمل الأبيض المدمر للأخشاب. في{" "}
-                <strong className="text-white">شركة أساس الأمن الخليجي</strong> نطبق بروتوكول المكافحة المتكاملة (IPM) باستخدام{" "}
+                احمِ أسرتك وممتلكاتك من مخاطر الحشرات، القوارض، والنمل الأبيض
+                المدمر للأخشاب. في{" "}
+                <strong className="text-white">شركة أساس الأمن الخليجي</strong>{" "}
+                نطبق بروتوكول المكافحة المتكاملة (IPM) باستخدام{" "}
                 <strong className="text-[#D4AF37]">
-                  أحدث المبيدات الألمانية والأمريكية الكبسولية، حقن الجل الذكي للمطابخ، والحقن الهيدروليكي ضد الأرضة
+                  أحدث المبيدات الألمانية والأمريكية الكبسولية، حقن الجل الذكي
+                  للمطابخ، والحقن الهيدروليكي ضد الأرضة
                 </strong>{" "}
-                للقضاء على الحشرات وبيضها بنسبة <strong className="text-[#00BFFF]">100% من الجلسة الأولى</strong> مع ضمان مكتوب يصل إلى 15 سنة.
+                للقضاء على الحشرات وبيضها بنسبة{" "}
+                <strong className="text-[#00BFFF]">
+                  100% من الجلسة الأولى
+                </strong>{" "}
+                مع ضمان مكتوب يصل إلى 15 سنة.
               </p>
 
               {/* 4 Key Pillars */}
@@ -671,8 +778,12 @@ export default function PestControlPage() {
                     <Sparkles className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">مبيدات ألمانية بدون رائحة</h2>
-                    <p className="text-xs text-gray-400">لا حاجة لمغادرة المنزل أو إزالة الأواني</p>
+                    <h2 className="font-bold text-white text-sm">
+                      مبيدات ألمانية بدون رائحة
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      لا حاجة لمغادرة المنزل أو إزالة الأواني
+                    </p>
                   </div>
                 </div>
 
@@ -681,8 +792,12 @@ export default function PestControlPage() {
                     <Syringe className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">حقن النمل الأبيض (الأرضة)</h2>
-                    <p className="text-xs text-gray-400">حماية الأبواب والأساسات بضمان 15 سنة</p>
+                    <h2 className="font-bold text-white text-sm">
+                      حقن النمل الأبيض (الأرضة)
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      حماية الأبواب والأساسات بضمان 15 سنة
+                    </p>
                   </div>
                 </div>
 
@@ -691,8 +806,12 @@ export default function PestControlPage() {
                     <Target className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">القضاء على الحشرات والبيض معاً</h2>
-                    <p className="text-xs text-gray-400">منظمات نمو IGR تمنع عودة الإصابة</p>
+                    <h2 className="font-bold text-white text-sm">
+                      القضاء على الحشرات والبيض معاً
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      منظمات نمو IGR تمنع عودة الإصابة
+                    </p>
                   </div>
                 </div>
 
@@ -701,8 +820,12 @@ export default function PestControlPage() {
                     <Award className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">آمن للأطفال ومرضى الربو</h2>
-                    <p className="text-xs text-gray-400">مرخص من الصحة وهيئة الغذاء والدواء</p>
+                    <h2 className="font-bold text-white text-sm">
+                      آمن للأطفال ومرضى الربو
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      مرخص من الصحة وهيئة الغذاء والدواء
+                    </p>
                   </div>
                 </div>
               </div>
@@ -756,8 +879,13 @@ export default function PestControlPage() {
                 {/* Key Bio-Metrics */}
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#D4AF37]/40 text-center">
-                    <span className="text-xs text-gray-400 block mb-1">نسبة إبادة المستعمرة والبيض</span>
-                    <span className="text-3xl font-black text-[#D4AF37]" dir="ltr">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      نسبة إبادة المستعمرة والبيض
+                    </span>
+                    <span
+                      className="text-3xl font-black text-[#D4AF37]"
+                      dir="ltr"
+                    >
                       100%
                     </span>
                     <span className="text-[11px] text-[#00BFFF] block mt-1">
@@ -766,8 +894,13 @@ export default function PestControlPage() {
                   </div>
 
                   <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#00BFFF]/40 text-center">
-                    <span className="text-xs text-gray-400 block mb-1">الأبخرة والروائح السامة</span>
-                    <span className="text-3xl font-black text-emerald-400" dir="ltr">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      الأبخرة والروائح السامة
+                    </span>
+                    <span
+                      className="text-3xl font-black text-emerald-400"
+                      dir="ltr"
+                    >
                       0% ODOR
                     </span>
                     <span className="text-[11px] text-[#D4AF37] block mt-1">
@@ -783,20 +916,32 @@ export default function PestControlPage() {
                   </span>
                   <div className="grid grid-cols-2 gap-2.5 text-xs">
                     <div className="p-2.5 rounded-xl bg-[#061124] border border-gray-800 flex items-center justify-between">
-                      <span className="font-bold text-white">Bayer ألمانيا</span>
-                      <span className="text-[#D4AF37] text-[10px]">Maxforce / K-Othrine</span>
+                      <span className="font-bold text-white">
+                        Bayer ألمانيا
+                      </span>
+                      <span className="text-[#D4AF37] text-[10px]">
+                        Maxforce / K-Othrine
+                      </span>
                     </div>
                     <div className="p-2.5 rounded-xl bg-[#061124] border border-gray-800 flex items-center justify-between">
-                      <span className="font-bold text-white">Syngenta سويسرا</span>
-                      <span className="text-[#00BFFF] text-[10px]">Advion / Icon CS</span>
+                      <span className="font-bold text-white">
+                        Syngenta سويسرا
+                      </span>
+                      <span className="text-[#00BFFF] text-[10px]">
+                        Advion / Icon CS
+                      </span>
                     </div>
                     <div className="p-2.5 rounded-xl bg-[#061124] border border-gray-800 flex items-center justify-between">
                       <span className="font-bold text-white">BASF ألمانيا</span>
-                      <span className="text-[#D4AF37] text-[10px]">Termidor / Fipronil</span>
+                      <span className="text-[#D4AF37] text-[10px]">
+                        Termidor / Fipronil
+                      </span>
                     </div>
                     <div className="p-2.5 rounded-xl bg-[#061124] border border-gray-800 flex items-center justify-between">
                       <span className="font-bold text-white">تذرير ميكروي</span>
-                      <span className="text-emerald-400 text-[10px]">ULV 15 Micron</span>
+                      <span className="text-emerald-400 text-[10px]">
+                        ULV 15 Micron
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -804,7 +949,11 @@ export default function PestControlPage() {
                 <div className="bg-emerald-950/30 border border-emerald-500/40 rounded-2xl p-4 flex items-center gap-3">
                   <HeartHandshake className="w-8 h-8 text-emerald-400 flex-shrink-0" />
                   <p className="text-xs text-gray-200 leading-relaxed">
-                    <strong className="text-emerald-400">تعهد السلامة الصحية:</strong> لا نستخدم المبيدات الزراعية المحظورة نهائياً؛ كافة موادنا مخصصة للصحة العامة والمنازل والمطاعم.
+                    <strong className="text-emerald-400">
+                      تعهد السلامة الصحية:
+                    </strong>{" "}
+                    لا نستخدم المبيدات الزراعية المحظورة نهائياً؛ كافة موادنا
+                    مخصصة للصحة العامة والمنازل والمطاعم.
                   </p>
                 </div>
               </div>
@@ -824,10 +973,12 @@ export default function PestControlPage() {
               موسوعة التشخيص الحشري التفاعلية
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              اختر نوع <span className="text-[#D4AF37]">الحشرة أو الآفة</span> في منزلك واعرف بروتوكول إبادتها
+              اختر نوع <span className="text-[#D4AF37]">الحشرة أو الآفة</span>{" "}
+              في منزلك واعرف بروتوكول إبادتها
             </h2>
             <p className="text-gray-300 text-lg">
-              كل حشرة لها بيولوجيا مختلفة وتتطلب مادة فعالة وطريقة تطبيق مخصصة للقضاء عليها من جذورها:
+              كل حشرة لها بيولوجيا مختلفة وتتطلب مادة فعالة وطريقة تطبيق مخصصة
+              للقضاء عليها من جذورها:
             </p>
           </div>
 
@@ -849,14 +1000,20 @@ export default function PestControlPage() {
                   <div className="flex items-center justify-between w-full mb-3">
                     <span
                       className={`text-[11px] font-black px-2.5 py-1 rounded-md ${
-                        isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#030b1c] text-[#00BFFF]"
+                        isSelected
+                          ? "bg-[#030b1c] text-[#D4AF37]"
+                          : "bg-[#030b1c] text-[#00BFFF]"
                       }`}
                     >
                       {pest.threatCategory}
                     </span>
-                    <Bug className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`} />
+                    <Bug
+                      className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`}
+                    />
                   </div>
-                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">{pest.name}</h3>
+                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">
+                    {pest.name}
+                  </h3>
                 </button>
               );
             })}
@@ -886,14 +1043,18 @@ export default function PestControlPage() {
 
               <div className="bg-[#030b1c] px-5 py-3.5 rounded-2xl border border-[#D4AF37]/40 flex items-center gap-4">
                 <div>
-                  <span className="text-xs text-gray-400 block">الضمان المعتمد</span>
+                  <span className="text-xs text-gray-400 block">
+                    الضمان المعتمد
+                  </span>
                   <span className="text-sm sm:text-base font-black text-[#D4AF37]">
                     {currentPest.warrantyPeriod}
                   </span>
                 </div>
                 <div className="h-8 w-[1px] bg-gray-800"></div>
                 <div>
-                  <span className="text-xs text-gray-400 block">زمن الجلسة</span>
+                  <span className="text-xs text-gray-400 block">
+                    زمن الجلسة
+                  </span>
                   <span className="text-xs sm:text-sm font-bold text-[#00BFFF]">
                     {currentPest.sessionDuration}
                   </span>
@@ -908,7 +1069,10 @@ export default function PestControlPage() {
                   <span className="text-xs text-gray-400 block mb-1">
                     المادة الفعالة المعتمدة للإبادة:
                   </span>
-                  <span className="text-sm sm:text-base font-extrabold text-[#D4AF37]" dir="ltr">
+                  <span
+                    className="text-sm sm:text-base font-extrabold text-[#D4AF37]"
+                    dir="ltr"
+                  >
                     {currentPest.activeChemicalIngredient}
                   </span>
                   <span className="text-xs text-[#00BFFF] block mt-1.5">
@@ -923,7 +1087,10 @@ export default function PestControlPage() {
                   </h4>
                   <ul className="space-y-2.5">
                     {currentPest.infestationSigns.map((sgn, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-1 flex-shrink-0" />
                         <span>{sgn}</span>
                       </li>
@@ -938,7 +1105,10 @@ export default function PestControlPage() {
                   </h4>
                   <ul className="space-y-2.5">
                     {currentPest.structuralOrHealthRisks.map((rsk, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-sm text-gray-300"
+                      >
                         <X className="w-4 h-4 text-red-500 mt-1 flex-shrink-0" />
                         <span>{rsk}</span>
                       </li>
@@ -974,7 +1144,9 @@ export default function PestControlPage() {
 
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div>
-                    <span className="text-xs text-gray-400 block">نتيجة الجلسة</span>
+                    <span className="text-xs text-gray-400 block">
+                      نتيجة الجلسة
+                    </span>
                     <span className="text-base font-extrabold text-white">
                       قضاء نهائي على الحشرة والبيض مع شهادة ضمان
                     </span>
@@ -1007,10 +1179,13 @@ export default function PestControlPage() {
               آلية العمل البيولوجي للمبيدات الحديثة
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              كيف نقضي على <span className="text-[#00BFFF]">المستعمرة والبيض الكامن</span> بنسبة 100%؟
+              كيف نقضي على{" "}
+              <span className="text-[#00BFFF]">المستعمرة والبيض الكامن</span>{" "}
+              بنسبة 100%؟
             </h2>
             <p className="text-gray-300 text-lg">
-              اضغط على المراحل الزمنية الأربع أدناه لترى كيف تعمل تقنية العدوى المتسلسلة ومنظمات النمو (IGR) بعد انتهاء الرش:
+              اضغط على المراحل الزمنية الأربع أدناه لترى كيف تعمل تقنية العدوى
+              المتسلسلة ومنظمات النمو (IGR) بعد انتهاء الرش:
             </p>
           </div>
 
@@ -1032,9 +1207,13 @@ export default function PestControlPage() {
                     <span className="text-xs font-extrabold text-[#00BFFF]">
                       المرحلة 0{stg.stageOrder}
                     </span>
-                    <span className="text-xs font-black text-[#D4AF37]">{stg.timeFrame}</span>
+                    <span className="text-xs font-black text-[#D4AF37]">
+                      {stg.timeFrame}
+                    </span>
                   </div>
-                  <h3 className="font-bold text-white text-sm leading-snug">{stg.title}</h3>
+                  <h3 className="font-bold text-white text-sm leading-snug">
+                    {stg.title}
+                  </h3>
                 </button>
               );
             })}
@@ -1052,7 +1231,9 @@ export default function PestControlPage() {
                   <span className="text-4xl font-black text-emerald-400">
                     {100 - currentLifecycleObj.colonySurvivalRate}%
                   </span>
-                  <span className="text-xs text-gray-300 font-bold mt-1">نسبة الإبادة المحققة</span>
+                  <span className="text-xs text-gray-300 font-bold mt-1">
+                    نسبة الإبادة المحققة
+                  </span>
                   <span className="text-[11px] text-[#D4AF37] mt-1">
                     بقاء الحشرات: {currentLifecycleObj.colonySurvivalRate}%
                   </span>
@@ -1060,7 +1241,9 @@ export default function PestControlPage() {
 
                 <div className="w-full mt-6 space-y-2 text-xs">
                   <div className="flex justify-between">
-                    <span className="text-gray-400">درع الوقاية الكبسولي النشط:</span>
+                    <span className="text-gray-400">
+                      درع الوقاية الكبسولي النشط:
+                    </span>
                     <span className="text-[#00BFFF] font-bold">
                       {currentLifecycleObj.protectionShieldRate}%
                     </span>
@@ -1068,7 +1251,9 @@ export default function PestControlPage() {
                   <div className="w-full h-2.5 bg-gray-800 rounded-full overflow-hidden">
                     <div
                       className="h-full bg-gradient-to-r from-[#00BFFF] to-emerald-400 transition-all duration-500"
-                      style={{ width: `${currentLifecycleObj.protectionShieldRate}%` }}
+                      style={{
+                        width: `${currentLifecycleObj.protectionShieldRate}%`,
+                      }}
                     ></div>
                   </div>
                 </div>
@@ -1116,10 +1301,12 @@ export default function PestControlPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الأجهزة والتقنيات الأربع في <span className="text-[#D4AF37]">أساس الأمن الخليجي</span>
+              الأجهزة والتقنيات الأربع في{" "}
+              <span className="text-[#D4AF37]">أساس الأمن الخليجي</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              نستخدم لكل موقع داخل المنزل أو خارجه التقنية الأنسب التي تضمن أقصى فعالية وأعلى درجات الأمان:
+              نستخدم لكل موقع داخل المنزل أو خارجه التقنية الأنسب التي تضمن أقصى
+              فعالية وأعلى درجات الأمان:
             </p>
           </div>
 
@@ -1139,12 +1326,17 @@ export default function PestControlPage() {
                 >
                   <span
                     className={`text-xs font-extrabold px-2.5 py-1 rounded-md w-fit mb-3 ${
-                      isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#D4AF37]/15 text-[#D4AF37]"
+                      isSelected
+                        ? "bg-[#030b1c] text-[#D4AF37]"
+                        : "bg-[#D4AF37]/15 text-[#D4AF37]"
                     }`}
                   >
-                    {tech.odorStatus.split(" ")[0]} {tech.odorStatus.split(" ")[1]}
+                    {tech.odorStatus.split(" ")[0]}{" "}
+                    {tech.odorStatus.split(" ")[1]}
                   </span>
-                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">{tech.title}</h3>
+                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">
+                    {tech.title}
+                  </h3>
                 </button>
               );
             })}
@@ -1170,7 +1362,10 @@ export default function PestControlPage() {
                     كيف تعمل هذه التقنية؟
                   </h4>
                   {currentTech.howItWorksSteps.map((stp, i) => (
-                    <div key={i} className="flex items-start gap-2.5 text-sm text-gray-300">
+                    <div
+                      key={i}
+                      className="flex items-start gap-2.5 text-sm text-gray-300"
+                    >
                       <span className="w-5 h-5 rounded-full bg-[#00BFFF]/20 text-[#00BFFF] font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
                         {i + 1}
                       </span>
@@ -1184,20 +1379,28 @@ export default function PestControlPage() {
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30 space-y-3 text-xs sm:text-sm">
                   <div className="flex justify-between border-b border-gray-800 pb-2.5">
                     <span className="text-gray-400">حالة الرائحة:</span>
-                    <span className="font-bold text-emerald-400">{currentTech.odorStatus}</span>
+                    <span className="font-bold text-emerald-400">
+                      {currentTech.odorStatus}
+                    </span>
                   </div>
                   <div className="flex justify-between border-b border-gray-800 pb-2.5">
                     <span className="text-gray-400">دقة التطبيق:</span>
-                    <span className="font-bold text-[#00BFFF]">{currentTech.dropletOrDoseSize}</span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {currentTech.dropletOrDoseSize}
+                    </span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-400">بقاء الأثر الواقي:</span>
-                    <span className="font-bold text-[#D4AF37]">{currentTech.residualEffectMonths}</span>
+                    <span className="font-bold text-[#D4AF37]">
+                      {currentTech.residualEffectMonths}
+                    </span>
                   </div>
                 </div>
 
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-gray-800">
-                  <h4 className="text-sm font-bold text-white mb-3">أماكن التطبيق المخصصة:</h4>
+                  <h4 className="text-sm font-bold text-white mb-3">
+                    أماكن التطبيق المخصصة:
+                  </h4>
                   <div className="flex flex-wrap gap-2">
                     {currentTech.targetZones.map((zn, idx) => (
                       <span
@@ -1229,10 +1432,13 @@ export default function PestControlPage() {
               درع الحماية ضد الأرضة في الخرج
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              قسم مكافحة <span className="text-[#D4AF37]">النمل الأبيض (الأرضة)</span> قبل وبعد البناء
+              قسم مكافحة{" "}
+              <span className="text-[#D4AF37]">النمل الأبيض (الأرضة)</span> قبل
+              وبعد البناء
             </h2>
             <p className="text-gray-300 text-lg">
-              نقدم حلولاً هندسية معتمدة لتحصين المباني قيد الإنشاء (رش الدفان) ومعالجة الفلل المسكونة (الحقن تحت البلاط) بضمان يصل إلى 15 سنة:
+              نقدم حلولاً هندسية معتمدة لتحصين المباني قيد الإنشاء (رش الدفان)
+              ومعالجة الفلل المسكونة (الحقن تحت البلاط) بضمان يصل إلى 15 سنة:
             </p>
           </div>
 
@@ -1267,7 +1473,9 @@ export default function PestControlPage() {
                 </p>
               </div>
               <div className="bg-[#030b1c] px-5 py-3 rounded-2xl border border-[#D4AF37]">
-                <span className="text-xs text-gray-400 block">شهادة الضمان المعتمدة</span>
+                <span className="text-xs text-gray-400 block">
+                  شهادة الضمان المعتمدة
+                </span>
                 <span className="text-xl font-black text-[#D4AF37]">
                   {currentTermitePlan.warrantyYears} سنة رسمية
                 </span>
@@ -1280,12 +1488,19 @@ export default function PestControlPage() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
               {currentTermitePlan.executionSteps.map((st, i) => (
-                <div key={i} className="bg-[#030b1c] p-6 rounded-2xl border border-gray-800">
+                <div
+                  key={i}
+                  className="bg-[#030b1c] p-6 rounded-2xl border border-gray-800"
+                >
                   <span className="text-xs font-black text-[#00BFFF] block mb-2">
                     المرحلة التنفيذية 0{i + 1}
                   </span>
-                  <h4 className="font-extrabold text-white text-base mb-2">{st.stepTitle}</h4>
-                  <p className="text-gray-400 text-xs sm:text-sm leading-relaxed">{st.stepDetail}</p>
+                  <h4 className="font-extrabold text-white text-base mb-2">
+                    {st.stepTitle}
+                  </h4>
+                  <p className="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                    {st.stepDetail}
+                  </p>
                 </div>
               ))}
             </div>
@@ -1294,11 +1509,15 @@ export default function PestControlPage() {
               <div className="text-xs sm:text-sm space-y-1">
                 <div>
                   <strong className="text-[#D4AF37]">المبيد المعتمد:</strong>{" "}
-                  <span className="text-white">{currentTermitePlan.chemicalUsed}</span>
+                  <span className="text-white">
+                    {currentTermitePlan.chemicalUsed}
+                  </span>
                 </div>
                 <div>
                   <strong className="text-[#00BFFF]">معدل الضخ القياسي:</strong>{" "}
-                  <span className="text-gray-300">{currentTermitePlan.dosagePerMeter}</span>
+                  <span className="text-gray-300">
+                    {currentTermitePlan.dosagePerMeter}
+                  </span>
                 </div>
               </div>
 
@@ -1328,7 +1547,8 @@ export default function PestControlPage() {
                 نموذج تحديد باقة المكافحة والتسعير الفوري
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-white mb-3">
-                صمم باقة <span className="text-[#D4AF37]">رش المبيدات</span> لمنزلك واحصل على العرض الفوري
+                صمم باقة <span className="text-[#D4AF37]">رش المبيدات</span>{" "}
+                لمنزلك واحصل على العرض الفوري
               </h2>
             </div>
 
@@ -1344,13 +1564,21 @@ export default function PestControlPage() {
                       onChange={(e) => setCalcPropertyType(e.target.value)}
                       className="w-full bg-[#030b1c] border border-gray-700 focus:border-[#D4AF37] rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none"
                     >
-                      <option value="فيلا سكنية كاملة مع الحوش">فيلا سكنية كاملة مع الحوش والمناهل</option>
-                      <option value="شقة سكنية / دور مستقل">شقة سكنية / دور مستقل</option>
+                      <option value="فيلا سكنية كاملة مع الحوش">
+                        فيلا سكنية كاملة مع الحوش والمناهل
+                      </option>
+                      <option value="شقة سكنية / دور مستقل">
+                        شقة سكنية / دور مستقل
+                      </option>
                       <option value="مبنى قيد الإنشاء (رش دفان قبل الصب)">
                         مبنى قيد الإنشاء (رش دفان قبل الصب)
                       </option>
-                      <option value="استراحة / مزرعة / حديقة">استراحة / مزرعة / حديقة</option>
-                      <option value="مطعم / كافيه / مستودع تجاري">مطعم / كافيه / مستودع تجاري</option>
+                      <option value="استراحة / مزرعة / حديقة">
+                        استراحة / مزرعة / حديقة
+                      </option>
+                      <option value="مطعم / كافيه / مستودع تجاري">
+                        مطعم / كافيه / مستودع تجاري
+                      </option>
                     </select>
                   </div>
 
@@ -1398,7 +1626,9 @@ export default function PestControlPage() {
                     max={800}
                     step={25}
                     value={calcRoomsOrMeters}
-                    onChange={(e) => setCalcRoomsOrMeters(Number(e.target.value))}
+                    onChange={(e) =>
+                      setCalcRoomsOrMeters(Number(e.target.value))
+                    }
                     className="w-full accent-[#D4AF37] cursor-pointer h-2 bg-gray-800 rounded-lg"
                   />
                 </div>
@@ -1421,7 +1651,9 @@ export default function PestControlPage() {
                       <option value="حي المنتزه">حي المنتزه</option>
                       <option value="حي السلام">حي السلام</option>
                       <option value="حي الخالدية">حي الخالدية</option>
-                      <option value="الدلم / الهياثم / اليمامة">الدلم / الهياثم / اليمامة</option>
+                      <option value="الدلم / الهياثم / اليمامة">
+                        الدلم / الهياثم / اليمامة
+                      </option>
                     </select>
                   </div>
 
@@ -1435,7 +1667,11 @@ export default function PestControlPage() {
                       title="تبديل خيار المبيد بدون رائحة"
                       className="w-full py-3.5 px-4 rounded-xl text-xs sm:text-sm font-extrabold border bg-[#030b1c] text-[#D4AF37] border-[#D4AF37] flex items-center justify-between"
                     >
-                      <span>{calcOdorlessOption ? "✓ مبيدات ألمانية بدون رائحة تماماً" : "رش شامل داخلي وخارجي"}</span>
+                      <span>
+                        {calcOdorlessOption
+                          ? "✓ مبيدات ألمانية بدون رائحة تماماً"
+                          : "رش شامل داخلي وخارجي"}
+                      </span>
                       <RefreshCw className="w-4 h-4" />
                     </button>
                   </div>
@@ -1445,22 +1681,34 @@ export default function PestControlPage() {
               {/* Output Summary */}
               <div className="lg:col-span-5 bg-[#030b1c] border-2 border-[#D4AF37] rounded-3xl p-6 sm:p-8 space-y-5 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
                 <div className="border-b border-gray-800 pb-4">
-                  <span className="text-xs text-[#00BFFF] font-bold block">ملخص جلسة المكافحة</span>
-                  <h3 className="text-lg font-extrabold text-white mt-1">{calcPestTarget}</h3>
+                  <span className="text-xs text-[#00BFFF] font-bold block">
+                    ملخص جلسة المكافحة
+                  </span>
+                  <h3 className="text-lg font-extrabold text-white mt-1">
+                    {calcPestTarget}
+                  </h3>
                 </div>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
                     <span className="text-gray-400">زمن التنفيذ المتوقع:</span>
-                    <span className="font-bold text-[#00BFFF]">{estimatedTreatmentTime}</span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {estimatedTreatmentTime}
+                    </span>
                   </div>
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">مغادرة المنزل أو غسل الأواني:</span>
-                    <span className="font-bold text-emerald-400">غير مطلوب (آمن 100%)</span>
+                    <span className="text-gray-400">
+                      مغادرة المنزل أو غسل الأواني:
+                    </span>
+                    <span className="font-bold text-emerald-400">
+                      غير مطلوب (آمن 100%)
+                    </span>
                   </div>
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
                     <span className="text-gray-400">مدة الضمان المرفق:</span>
-                    <span className="font-black text-[#D4AF37]">{estimatedWarranty}</span>
+                    <span className="font-black text-[#D4AF37]">
+                      {estimatedWarranty}
+                    </span>
                   </div>
                 </div>
 
@@ -1485,10 +1733,15 @@ export default function PestControlPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الفرق بين <span className="text-[#00BFFF]">مبيدات الصحة العامة المعتمدة</span> والمبيدات الزراعية السامة
+              الفرق بين{" "}
+              <span className="text-[#00BFFF]">
+                مبيدات الصحة العامة المعتمدة
+              </span>{" "}
+              والمبيدات الزراعية السامة
             </h2>
             <p className="text-gray-300 text-lg">
-              احذر من العمالة المجهولة التي ترش مبيدات زراعية رخيصة داخل البيوت؛ شاهد الفرق الجوهري:
+              احذر من العمالة المجهولة التي ترش مبيدات زراعية رخيصة داخل البيوت؛
+              شاهد الفرق الجوهري:
             </p>
           </div>
 
@@ -1496,7 +1749,9 @@ export default function PestControlPage() {
             <table className="w-full text-right border-collapse min-w-[750px]">
               <thead>
                 <tr className="bg-[#030b1c] border-b-2 border-[#D4AF37]">
-                  <th className="p-5 text-white font-extrabold text-base w-1/4">معيار الأمان والفعالية</th>
+                  <th className="p-5 text-white font-extrabold text-base w-1/4">
+                    معيار الأمان والفعالية
+                  </th>
                   <th className="p-5 text-[#D4AF37] font-extrabold text-base w-1/3 bg-[#D4AF37]/10 border-x border-[#D4AF37]/30">
                     شركة أساس الأمن الخليجي (نظام IPM معتمد)
                   </th>
@@ -1507,7 +1762,10 @@ export default function PestControlPage() {
               </thead>
               <tbody className="divide-y divide-gray-800">
                 {SAFETY_COMPARISON_DATA.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#030b1c]/60 transition-colors">
+                  <tr
+                    key={idx}
+                    className="hover:bg-[#030b1c]/60 transition-colors"
+                  >
                     <td className="p-5 font-bold text-white">
                       <div>{row.aspect}</div>
                       <span className="inline-block mt-1 text-[11px] bg-red-500/15 text-red-400 px-2 py-0.5 rounded">
@@ -1548,11 +1806,18 @@ export default function PestControlPage() {
                       +{sec.treatedPropertiesCount} عقار محمي
                     </span>
                   </div>
-                  <h3 className="text-xl font-extrabold text-white mb-2">{sec.sectorName}</h3>
-                  <p className="text-xs text-gray-400 mb-4">{sec.environmentalNature}</p>
+                  <h3 className="text-xl font-extrabold text-white mb-2">
+                    {sec.sectorName}
+                  </h3>
+                  <p className="text-xs text-gray-400 mb-4">
+                    {sec.environmentalNature}
+                  </p>
                   <div className="space-y-2 mb-6">
                     {sec.mostCommonPests.map((pst, i) => (
-                      <div key={i} className="flex items-start gap-2 text-xs sm:text-sm text-gray-300">
+                      <div
+                        key={i}
+                        className="flex items-start gap-2 text-xs sm:text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-0.5 flex-shrink-0" />
                         <span>{pst}</span>
                       </div>
@@ -1582,7 +1847,10 @@ export default function PestControlPage() {
         <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
           <div className="text-center mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الأسئلة الشائعة حول <span className="text-[#D4AF37]">رش المبيدات ومكافحة الحشرات</span>
+              الأسئلة الشائعة حول{" "}
+              <span className="text-[#D4AF37]">
+                رش المبيدات ومكافحة الحشرات
+              </span>
             </h2>
           </div>
 
@@ -1660,7 +1928,10 @@ export default function PestControlPage() {
 
               <p className="text-gray-300 text-lg sm:text-xl mb-10 leading-relaxed">
                 تواصل الآن مع قسم المكافحة المتكاملة في{" "}
-                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> بالخرج ليصلك فريقنا المختص في أسرع وقت.
+                <span className="text-[#D4AF37] font-bold">
+                  شركة أساس الأمن الخليجي
+                </span>{" "}
+                بالخرج ليصلك فريقنا المختص في أسرع وقت.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
@@ -1687,7 +1958,9 @@ export default function PestControlPage() {
 
               {/* Internal Links with Explicit Title Attributes */}
               <div className="mt-12 pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
-                <span className="text-gray-400 font-bold">خدماتنا المتكاملة في الخرج:</span>
+                <span className="text-gray-400 font-bold">
+                  خدماتنا المتكاملة في الخرج:
+                </span>
                 <Link
                   href="/services/water-leak-detection"
                   title="خدمة كشف تسربات المياه بالخرج بدون تكسير"
