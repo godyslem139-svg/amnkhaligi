@@ -24,6 +24,20 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/blog/كشف%20تسربات%20المياه%20بدون%20تكسير%20في%20الخرج",
+        destination: "/services/water-leak-detection",
+        permanent: true,
+      },
+      {
+        source: "/blog/كشف تسربات المياه بدون تكسير في الخرج",
+        destination: "/services/water-leak-detection",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
