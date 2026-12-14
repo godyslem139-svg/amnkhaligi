@@ -55,12 +55,15 @@ import {
   Container,
 } from "lucide-react";
 
-
 interface ACFaultProfile {
   id: string;
   title: string;
   affectedComponent: string;
-  urgencyBadge: "عطل طارئ (تسرب مائي/توقف)" | "ضعف كفاءة واستهلاك كهرباء" | "تلوث هوائي وبكتيري" | "خلل ميكانيكي/فريون";
+  urgencyBadge:
+    | "عطل طارئ (تسرب مائي/توقف)"
+    | "ضعف كفاءة واستهلاك كهرباء"
+    | "تلوث هوائي وبكتيري"
+    | "خلل ميكانيكي/فريون";
   urgencyColor: string;
   coolingLossPercent: string;
   rootCauses: string[];
@@ -178,7 +181,8 @@ const AC_FAULT_DIAGNOSTICS: ACFaultProfile[] = [
   {
     id: "weak-cooling-hot-air",
     title: "ضعف التبريد الشديد وخروج هواء فاتر أو حار في عز الصيف",
-    affectedComponent: "الوحدة الخارجية (الكومبريسور والرديتر) + ملفات التبريد + الكابستور",
+    affectedComponent:
+      "الوحدة الخارجية (الكومبريسور والرديتر) + ملفات التبريد + الكابستور",
     urgencyBadge: "ضعف كفاءة واستهلاك كهرباء",
     urgencyColor: "text-[#D4AF37] border-[#D4AF37]/50 bg-[#D4AF37]/10",
     coolingLossPercent: "فقدان 60% إلى 80% من كفاءة التبريد",
@@ -205,7 +209,8 @@ const AC_FAULT_DIAGNOSTICS: ACFaultProfile[] = [
   {
     id: "bad-odor-noisy-fan",
     title: "انبعاث روائح كريهة (عفونة/غبار) وصدور صوت عالٍ واهتزاز",
-    affectedComponent: "مروحة التوربين (Blower) + حوض التكاثف + رمان البلي والقواعد",
+    affectedComponent:
+      "مروحة التوربين (Blower) + حوض التكاثف + رمان البلي والقواعد",
     urgencyBadge: "تلوث هوائي وبكتيري",
     urgencyColor: "text-[#00BFFF] border-[#00BFFF]/50 bg-[#00BFFF]/10",
     coolingLossPercent: "تلوث هواء الغرفة بنسبة 90% + إزعاج صوتي",
@@ -232,7 +237,8 @@ const AC_FAULT_DIAGNOSTICS: ACFaultProfile[] = [
   {
     id: "ice-freezing-pipes",
     title: "تكون الثلج على المواسير النحاسية أو المبخر الداخلي وتوقف الهواء",
-    affectedComponent: "دورة التبريد (Refrigeration Cycle) + المبخر + حساس الثرموستات",
+    affectedComponent:
+      "دورة التبريد (Refrigeration Cycle) + المبخر + حساس الثرموستات",
     urgencyBadge: "خلل ميكانيكي/فريون",
     urgencyColor: "text-purple-400 border-purple-400/50 bg-purple-400/10",
     coolingLossPercent: "انغلاق مسار الهواء بالكامل بجدار ثلجي",
@@ -274,22 +280,27 @@ const AC_UNIT_TYPES_DB: ACUnitTypeSpec[] = [
     stepByStepProtocol: [
       {
         phaseTitle: "1. العزل الكهربائي والمائي",
-        phaseDetail: "فصل التيار، تغطية اللوحة الإلكترونية (البوردة) بكيس عازل، وتركيب جاكيت الغسيل حول المكيف.",
+        phaseDetail:
+          "فصل التيار، تغطية اللوحة الإلكترونية (البوردة) بكيس عازل، وتركيب جاكيت الغسيل حول المكيف.",
       },
       {
         phaseTitle: "2. الغسيل الكيميائي والمائي للوحدة الداخلية",
-        phaseDetail: "رش فوم تنظيف الكويل الآمن، ثم غسيل الزعانف ومروحة التوربين وحوض الصرف بضغط مائي موزون.",
+        phaseDetail:
+          "رش فوم تنظيف الكويل الآمن، ثم غسيل الزعانف ومروحة التوربين وحوض الصرف بضغط مائي موزون.",
       },
       {
         phaseTitle: "3. تسليك الصرف وغسيل الوحدة الخارجية",
-        phaseDetail: "ضخ الماء في لي الصرف لفتحه بالكامل، وغسيل الكمبروسر والرديتر الخارجي من غبار الخرج.",
+        phaseDetail:
+          "ضخ الماء في لي الصرف لفتحه بالكامل، وغسيل الكمبروسر والرديتر الخارجي من غبار الخرج.",
       },
       {
         phaseTitle: "4. التجفيف والتعقيم وفحص الفريون",
-        phaseDetail: "تجفيف الوحدة، رش المعقم المعطر، وفحص ضغط الفريون والأمبير قبل التسليم.",
+        phaseDetail:
+          "تجفيف الوحدة، رش المعقم المعطر، وفحص ضغط الفريون والأمبير قبل التسليم.",
       },
     ],
-    performanceGain: "رفع كفاءة التبريد بنسبة 40% وخفض صوت الوحدة واستهلاك الكهرباء",
+    performanceGain:
+      "رفع كفاءة التبريد بنسبة 40% وخفض صوت الوحدة واستهلاك الكهرباء",
     recommendedFrequency: "مرتين سنوياً (بداية فصل الصيف ونهايته)",
   },
   {
@@ -297,7 +308,8 @@ const AC_UNIT_TYPES_DB: ACUnitTypeSpec[] = [
     name: "المكيفات المركزية والكونسيلد المخفي (Central & Concealed Duct)",
     technicalClassification: "وحدات الباكج (Package) والدكت المخفي فوق الجبس",
     badgeText: "قصور، فلل مودرن، مساجد، ومجمعات",
-    commonLocations: "الأسقف المستعارة، الصالات الكبرى، المساجد، والمراكز التجارية بالخرج",
+    commonLocations:
+      "الأسقف المستعارة، الصالات الكبرى، المساجد، والمراكز التجارية بالخرج",
     overview:
       "تتطلب أنظمة التكييف المركزي والمخفي (Concealed) خبرة هندسية خاصة؛ لأن الوحدات الداخلية تكون معلقة فوق سقف الجبس بورد. يقوم مهندسونا وفنيونا بتنظيف الفلاتر المعدنية، غسيل كويلات التبريد، تسليك أحواض الصرف ومضخات الرفع (Drain Pumps)، وتنظيف مجاري الهواء (Ducts) والجريلات.",
     specificCleaningChallenges: [
@@ -308,22 +320,27 @@ const AC_UNIT_TYPES_DB: ACUnitTypeSpec[] = [
     stepByStepProtocol: [
       {
         phaseTitle: "1. فحص وتنظيف الوحدات المخفية فوق الجبس",
-        phaseDetail: "الدخول عبر فتحات الصيانة (Access Doors)، تنظيف الفلاتر والكويل، وتسليك حوض ومضخة الصرف.",
+        phaseDetail:
+          "الدخول عبر فتحات الصيانة (Access Doors)، تنظيف الفلاتر والكويل، وتسليك حوض ومضخة الصرف.",
       },
       {
         phaseTitle: "2. غسيل وحدات الباكج المركزية على السطح",
-        phaseDetail: "غسيل مكثفات ومبخرات الوحدة المركزية وفحص السيور، الفلاتر، والضواغط.",
+        phaseDetail:
+          "غسيل مكثفات ومبخرات الوحدة المركزية وفحص السيور، الفلاتر، والضواغط.",
       },
       {
         phaseTitle: "3. تنظيف وتعقيم الجريلات ومجاري الهواء",
-        phaseDetail: "فك وغسيل فتحات الهواء (Grilles) وتعقيم مسارات الدكت بمواد قاتلة للبكتيريا والعفن.",
+        phaseDetail:
+          "فك وغسيل فتحات الهواء (Grilles) وتعقيم مسارات الدكت بمواد قاتلة للبكتيريا والعفن.",
       },
       {
         phaseTitle: "4. معايرة الثرموستات وضغط الغاز",
-        phaseDetail: "فحص شحنة الفريون لكل دائرة تبريد ومعايرة الثرموستات الرقمي الجداري.",
+        phaseDetail:
+          "فحص شحنة الفريون لكل دائرة تبريد ومعايرة الثرموستات الرقمي الجداري.",
       },
     ],
-    performanceGain: "حماية الأسقف الجبسية من الغرق + توزيع هواء بارد ونقي في كافة القاعات",
+    performanceGain:
+      "حماية الأسقف الجبسية من الغرق + توزيع هواء بارد ونقي في كافة القاعات",
     recommendedFrequency: "صيانة دورية كل 4 إلى 6 أشهر",
   },
   {
@@ -331,7 +348,8 @@ const AC_UNIT_TYPES_DB: ACUnitTypeSpec[] = [
     name: "مكيفات الكاسيت السقفية والمكيفات الدولابية (Cassette & Tower AC)",
     technicalClassification: "وحدات القدرات العالية (36,000 إلى 60,000 BTU)",
     badgeText: "المجالس الكبيرة، المساجد، والمطاعم",
-    commonLocations: "مجالس الرجال، الخيام الملكية، المساجد، صالات الأفراح، والمطاعم",
+    commonLocations:
+      "مجالس الرجال، الخيام الملكية، المساجد، صالات الأفراح، والمطاعم",
     overview:
       "تتميز مكيفات الكاسيت المدمجة بالسقف والمكيفات الدولابية بقوة دفع هواء جبارة، لكنها تسحب كميات هائلة من الغبار والأبخرة (خاصة في المطاعم والمجالس). نوفر أطقم غسيل مخصصة للمكيفات السقفية رباعية الدفع والمكيفات العمودية مع صيانة طلمبات رفع المياه المدمجة.",
     specificCleaningChallenges: [
@@ -342,22 +360,27 @@ const AC_UNIT_TYPES_DB: ACUnitTypeSpec[] = [
     stepByStepProtocol: [
       {
         phaseTitle: "1. فك الوجه الرباعي وحوض تجميع المياه",
-        phaseDetail: "في مكيف الكاسيت يتم فك الفلتر والوجه وحوض الماء وتنظيف عوامة ومضخة الرفع بدقة.",
+        phaseDetail:
+          "في مكيف الكاسيت يتم فك الفلتر والوجه وحوض الماء وتنظيف عوامة ومضخة الرفع بدقة.",
       },
       {
         phaseTitle: "2. غسيل الكويل الدائري ومروحة التوربين المركزية",
-        phaseDetail: "استخدام قمع الغسيل السقفي لغسيل الكويل بزاوية 360 درجة دون سقوط قطرة ماء على السجاد.",
+        phaseDetail:
+          "استخدام قمع الغسيل السقفي لغسيل الكويل بزاوية 360 درجة دون سقوط قطرة ماء على السجاد.",
       },
       {
         phaseTitle: "3. إزالة الشحوم وغسيل الوحدة الخارجية",
-        phaseDetail: "استخدام مذيبات أوساخ خاصة للزعانف وغسيل الوحدة الخارجية العملاقة.",
+        phaseDetail:
+          "استخدام مذيبات أوساخ خاصة للزعانف وغسيل الوحدة الخارجية العملاقة.",
       },
       {
         phaseTitle: "4. الاختبار التشغيلي الشامل",
-        phaseDetail: "إعادة التركيب وفحص توازن الفازات الكهربائية وضغط التبريد.",
+        phaseDetail:
+          "إعادة التركيب وفحص توازن الفازات الكهربائية وضغط التبريد.",
       },
     ],
-    performanceGain: "استعادة الدفع الهوائي البعيد والتبريد السريع للمساحات الواسعة",
+    performanceGain:
+      "استعادة الدفع الهوائي البعيد والتبريد السريع للمساحات الواسعة",
     recommendedFrequency: "كل 3 إلى 6 أشهر حسب كثافة التشغيل",
   },
   {
@@ -376,19 +399,23 @@ const AC_UNIT_TYPES_DB: ACUnitTypeSpec[] = [
     stepByStepProtocol: [
       {
         phaseTitle: "1. السحب الآمن وحماية دينمو الكهرباء",
-        phaseDetail: "إخراج المكيف من البرواز بحرص وعزل لوحة المفاتيح والدينمو عن الماء تماماً.",
+        phaseDetail:
+          "إخراج المكيف من البرواز بحرص وعزل لوحة المفاتيح والدينمو عن الماء تماماً.",
       },
       {
         phaseTitle: "2. الغسيل النفاث الأمامي والخلفي",
-        phaseDetail: "غسيل السربنتينة الأمامية والرديتر الخلفي والصينية بضغط الماء والفوم حتى تخرج المياه صافية.",
+        phaseDetail:
+          "غسيل السربنتينة الأمامية والرديتر الخلفي والصينية بضغط الماء والفوم حتى تخرج المياه صافية.",
       },
       {
         phaseTitle: "3. التجفيف بالهواء والتشحيم",
-        phaseDetail: "تجفيف المكيف بالبلور الهوائي، تشحيم جلب المروحة، وفحص الكابستور والفريون.",
+        phaseDetail:
+          "تجفيف المكيف بالبلور الهوائي، تشحيم جلب المروحة، وفحص الكابستور والفريون.",
       },
       {
         phaseTitle: "4. إعادة التركيب وعزل الفجوات",
-        phaseDetail: "تركيب المكيف مع ضبط الميول الخلفية للصرف وإحكام الفوم حول الإطار.",
+        phaseDetail:
+          "تركيب المكيف مع ضبط الميول الخلفية للصرف وإحكام الفوم حول الإطار.",
       },
     ],
     performanceGain: "انخفاض ملحوظ في صوت المكيف وعودة التبريد القوي كالجديد",
@@ -403,7 +430,8 @@ const SISTER_SERVICES_HUB: SisterServiceCard[] = [
     fullUrl: "https://www.amnkhaligi.com/services/water-leak-detection",
     slug: "/services/water-leak-detection",
     categoryTag: "فحص إلكتروني بالأكوافون",
-    synergyWithAC: "حماية الجدران والأسقف من رطوبة وتسربات المياه وشبكات التغذية",
+    synergyWithAC:
+      "حماية الجدران والأسقف من رطوبة وتسربات المياه وشبكات التغذية",
     description:
       "نكشف تسربات المياه الخفية تحت البلاط وخلف الجدران وفي الخزانات بأحدث الأجهزة الألمانية والكاميرات الحرارية بدقة 99.6% بدون تكسير، مع إصدار تقارير معتمدة لشركة المياه.",
     keyHighlights: [
@@ -420,7 +448,8 @@ const SISTER_SERVICES_HUB: SisterServiceCard[] = [
     fullUrl: "https://www.amnkhaligi.com/services/roof-insulation",
     slug: "/services/roof-insulation",
     categoryTag: "شريك كفاءة التكييف الأول",
-    synergyWithAC: "عزل السطح بالفوم يريح المكيفات ويخفض فاتورة الكهرباء بنسبة 40%!",
+    synergyWithAC:
+      "عزل السطح بالفوم يريح المكيفات ويخفض فاتورة الكهرباء بنسبة 40%!",
     description:
       "تنفيذ عزل الفوم البولي يوريثان، الرولات البيتومينية، والعزل المطاطي للأسطح الخرسانية والمبلطة والشنكو لمنع تسرب الأمطار وقطع حرارة الشمس الحارقة عن غرف المنزل.",
     keyHighlights: [
@@ -437,7 +466,8 @@ const SISTER_SERVICES_HUB: SisterServiceCard[] = [
     fullUrl: "https://www.amnkhaligi.com/services/tank-cleaning",
     slug: "/services/tank-cleaning",
     categoryTag: "نقاء مياه الشرب والعزل",
-    synergyWithAC: "بيئة صحية متكاملة تجمع بين نقاء هواء المكيفات ونقاء مياه الخزانات",
+    synergyWithAC:
+      "بيئة صحية متكاملة تجمع بين نقاء هواء المكيفات ونقاء مياه الخزانات",
     description:
       "تنظيف وغسيل الخزانات الأرضية والعلوية بالضغط العالي، شفط الرواسب والطحالب، التعقيم البكتيري المعاير، والعزل المائي بالإيبوكسي الغذائي الأزرق (Food Grade).",
     keyHighlights: [
@@ -454,7 +484,8 @@ const SISTER_SERVICES_HUB: SisterServiceCard[] = [
     fullUrl: "https://www.amnkhaligi.com/services/restoration-and-construction",
     slug: "/services/restoration-and-construction",
     categoryTag: "هندسة إنشائية وتشطيبات",
-    synergyWithAC: "معالجة رطوبة الجدران، تجديد الديكورات والجبس، وتأسيس دكتات التكييف",
+    synergyWithAC:
+      "معالجة رطوبة الجدران، تجديد الديكورات والجبس، وتأسيس دكتات التكييف",
     description:
       "تدعيم الأعمدة والأسقف المتصدعة، معالجة الشروخ بالحقن الإيبوكسي، مكافحة رطوبة وتمليح الجدران، تجديد الحمامات والمطابخ، وبناء الملاحق والتوسعات وفق الكود السعودي.",
     keyHighlights: [
@@ -471,7 +502,8 @@ const SISTER_SERVICES_HUB: SisterServiceCard[] = [
     fullUrl: "https://www.amnkhaligi.com/services/sewage-clearing",
     slug: "/services/sewage-clearing",
     categoryTag: "طوارئ الصرف 24/7",
-    synergyWithAC: "تأمين خطوط الصرف والصفايات المرتبطة بتصريف مياه التكاثف للمكيفات",
+    synergyWithAC:
+      "تأمين خطوط الصرف والصفايات المرتبطة بتصريف مياه التكاثف للمكيفات",
     description:
       "فتح أصعب انسدادات المجاري وغرف التفتيش وتفتيت الدهون والأسمنت وجذور الأشجار بماكينات الضغط الهيدروديناميكي (250 بار) وكبس النيتروجين وتصوير الأنابيب بالمنظار.",
     keyHighlights: [
@@ -488,7 +520,8 @@ const SISTER_SERVICES_HUB: SisterServiceCard[] = [
     fullUrl: "https://www.amnkhaligi.com/services/pest-control",
     slug: "/services/pest-control",
     categoryTag: "مبيدات ألمانية بدون رائحة",
-    synergyWithAC: "منع دخول الوزغ (البرص) والحشرات والقوارض إلى داخل وحدات التكييف",
+    synergyWithAC:
+      "منع دخول الوزغ (البرص) والحشرات والقوارض إلى داخل وحدات التكييف",
     description:
       "إبادة فورية وجذرية للصراصير، النمل الأبيض (الأرضة)، بق الفراش، العقارب، والوزغ باستخدام الجل الألماني والرش الميكروي البارد بدون رائحة وبدون مغادرة المنزل.",
     keyHighlights: [
@@ -511,7 +544,8 @@ const SEVEN_AC_WASH_STAGES: SevenWashStage[] = [
     technicalTool: "أغطية عزل البوردة الإلكترونية + جاكيت الغسيل الكوري المبطن",
     detailedAction:
       "تشغيل المكيف لقياس درجة حرارة الهواء وصوت المروحة أولاً، ثم فصل التيار الكهربائي تماماً، فك الغطاء الخارجي، تغليف اللوحة الإلكترونية وموتور المروحة بأغلفة مانعة للماء، وتركيب حوض/جاكيت الغسيل حول الوحدة.",
-    safetyNote: "حماية مطلقة لورق الجدران، الدهانات، السجاد، والقطع الإلكترونية من أي قطرة ماء.",
+    safetyNote:
+      "حماية مطلقة لورق الجدران، الدهانات، السجاد، والقطع الإلكترونية من أي قطرة ماء.",
     badgeStyle: "border-red-500 text-red-400 bg-red-950/30",
   },
   {
@@ -532,10 +566,12 @@ const SEVEN_AC_WASH_STAGES: SevenWashStage[] = [
     durationMinutes: "10 دقائق",
     dirtAndBlockageRate: 30,
     airflowAndCoolingEfficiency: 75,
-    technicalTool: "فوم تنظيف الكويل المتعادل (Non-Acidic Coil Foam) + مسدس ضغط موزون",
+    technicalTool:
+      "فوم تنظيف الكويل المتعادل (Non-Acidic Coil Foam) + مسدس ضغط موزون",
     detailedAction:
       "رش رغوة تنظيف الكويل المتخصصة التي تتغلغل بين شرائح الألومنيوم الدقيقة وتفكك الطين والدهون، ثم غسلها بتيار مائي رأسي موزون ينزل بالكامل داخل جاكيت الصرف دون ثني الزعانف.",
-    safetyNote: "لا نستخدم الفلاش أو المواد الكاوية التي تأكل نحاس وألومنيوم المكيف!",
+    safetyNote:
+      "لا نستخدم الفلاش أو المواد الكاوية التي تأكل نحاس وألومنيوم المكيف!",
     badgeStyle: "border-[#D4AF37] text-[#D4AF37] bg-[#D4AF37]/10",
   },
   {
@@ -547,7 +583,8 @@ const SEVEN_AC_WASH_STAGES: SevenWashStage[] = [
     technicalTool: "فوهة غسيل التوربين الدوارة + ضاغط تسليك لي الصرف",
     detailedAction:
       "غسيل ريش المروحة الأسطوانية الداخلية لإزالة العفن الأسود والتكتلات التي تضعف دفع الهواء وتسبب الصوت العالي، مع ضخ الماء والهواء في حوض ولي الصرف لطرد كافة الرواسب الهلامية للخارج.",
-    safetyNote: "إنهاء مشكلة تنقيط المياه من المكيف نهائياً ومضاعفة قوة دفع الهواء.",
+    safetyNote:
+      "إنهاء مشكلة تنقيط المياه من المكيف نهائياً ومضاعفة قوة دفع الهواء.",
     badgeStyle: "border-[#00BFFF] text-[#00BFFF] bg-[#00BFFF]/10",
   },
   {
@@ -556,7 +593,8 @@ const SEVEN_AC_WASH_STAGES: SevenWashStage[] = [
     durationMinutes: "15 دقيقة",
     dirtAndBlockageRate: 0,
     airflowAndCoolingEfficiency: 100,
-    technicalTool: "مضخة ضغط عالٍ للرديتر + ساعة قياس الفريون الرقمية + معقم عطري",
+    technicalTool:
+      "مضخة ضغط عالٍ للرديتر + ساعة قياس الفريون الرقمية + معقم عطري",
     detailedAction:
       "غسيل راديتر الوحدة الخارجية من رمال وغبار الخرج لخفض حرارة الكومبريسور، تجفيف وتشغيل الوحدة الداخلية، رش المعقم المعطر الصحي، وقياس ضغط غاز الفريون والأمبير الكهربائي.",
     safetyNote: "عودة المكيف لكفاءة المصنع 100% بتبريد ثلجي وصوت هادئ.",
@@ -571,10 +609,12 @@ const FREON_GASES_LAB: FreonGasSpec[] = [
     chemicalFormula: "مزيج HFC صديق لطبقة الأوزون عالي الكفاءة الحرارية",
     operatingPressurePSI: "ضغط السحب القياسي: 115 إلى 135 PSI",
     origin: "الولايات المتحدة الأمريكية (USA)",
-    usedInUnits: "معظم مكيفات السبلت والإنفرتر والمركزي الحديثة (منذ 2012 حتى الآن)",
+    usedInUnits:
+      "معظم مكيفات السبلت والإنفرتر والمركزي الحديثة (منذ 2012 حتى الآن)",
     chargingProtocol:
       "يُشحن في الحالة السائلة (Liquid Phase) عبر قلب أسطوانة الفريون ومراقبة الميزان الرقمي وساعة الضغط والأمبير بدقة.",
-    purityGuarantee: "نقاء 99.9% خالٍ من الرطوبة والغازات الصينية المقلدة التي تحرق الضاغط.",
+    purityGuarantee:
+      "نقاء 99.9% خالٍ من الرطوبة والغازات الصينية المقلدة التي تحرق الضاغط.",
   },
   {
     code: "R-32",
@@ -596,33 +636,42 @@ const FREON_GASES_LAB: FreonGasSpec[] = [
     usedInUnits: "مكيفات الشباك وموديلات السبلت والمركزي الكلاسيكية",
     chargingProtocol:
       "يُشحن في الحالة الغازية تدريجياً مع قياس فرق درجات الحرارة (Superheat) وسحب أمبير الكومبريسور.",
-    purityGuarantee: "يحافظ على لزوجة زيت الكومبريسور ويمنع ارتفاع حرارة الضاغط.",
+    purityGuarantee:
+      "يحافظ على لزوجة زيت الكومبريسور ويمنع ارتفاع حرارة الضاغط.",
   },
 ];
 
 const AC_COMPARISON_TABLE: ACComparisonRow[] = [
   {
     criterion: "حماية الجدران والأثاث والسجاد أثناء الغسيل",
-    asasProfessionalAC: "تركيب جاكيت/حوض غسيل كوري محكم مع خرطوم تصريف طويل يضمن عدم سقوط قطرة ماء واحدة في الغرفة.",
-    randomStreetWorkers: "استخدام أكياس نايلون بدائية ولاصق ضعيف يسرب المياه القذرة على ورق الجدران والدهان والفرش.",
+    asasProfessionalAC:
+      "تركيب جاكيت/حوض غسيل كوري محكم مع خرطوم تصريف طويل يضمن عدم سقوط قطرة ماء واحدة في الغرفة.",
+    randomStreetWorkers:
+      "استخدام أكياس نايلون بدائية ولاصق ضعيف يسرب المياه القذرة على ورق الجدران والدهان والفرش.",
     technicalWarning: "نظافة منزلك وديكوراتك خط أحمر لدينا!",
   },
   {
     criterion: "أمان اللوحة الإلكترونية (البوردة) وموتور المروحة",
-    asasProfessionalAC: "عزل احترافي للبوردة والحساسات وتوجيه زاوية ضخ الماء بدقة تحمي القطع الكهربائية وزعانف الألومنيوم.",
-    randomStreetWorkers: "رش الماء بعشوائية وضغط مفرط يدخل للبوردة فيحرقها عند التشغيل، ويثني زعانف التبريد (الكويل).",
+    asasProfessionalAC:
+      "عزل احترافي للبوردة والحساسات وتوجيه زاوية ضخ الماء بدقة تحمي القطع الكهربائية وزعانف الألومنيوم.",
+    randomStreetWorkers:
+      "رش الماء بعشوائية وضغط مفرط يدخل للبوردة فيحرقها عند التشغيل، ويثني زعانف التبريد (الكويل).",
     technicalWarning: "ثني زعانف الكويل يدمر قدرة المكيف على التبريد للأبد",
   },
   {
     criterion: "المواد المنظفة والمعقمة للكويل الداخلي",
-    asasProfessionalAC: "فوم تنظيف كويل مخصص متعادل (pH Neutral) يذيب الأوساخ ويعقم البكتيريا بدون تآكل للمعدن.",
-    randomStreetWorkers: "استخدام ماء فقط لا يزيل العفن، أو استخدام 'أسيد/فلاش' يأكل مواسير النحاس ويسبب تسرب الفريون!",
+    asasProfessionalAC:
+      "فوم تنظيف كويل مخصص متعادل (pH Neutral) يذيب الأوساخ ويعقم البكتيريا بدون تآكل للمعدن.",
+    randomStreetWorkers:
+      "استخدام ماء فقط لا يزيل العفن، أو استخدام 'أسيد/فلاش' يأكل مواسير النحاس ويسبب تسرب الفريون!",
     technicalWarning: "المواد الحمضية تسبب ثقوباً مجهرية في مواسير الفريون",
   },
   {
     criterion: "جودة غاز الفريون والضمان الفني",
-    asasProfessionalAC: "فريون أمريكي أصلي (Honeywell) مع فحص مكان التنسيم وإصلاحه، وفاتورة رسمية وضمان معتمد.",
-    randomStreetWorkers: "فريون تجاري مقلد يحتوي على رطوبة وهواء يتلف الكومبريسور، وشحن بدون إصلاح مكان التسريب.",
+    asasProfessionalAC:
+      "فريون أمريكي أصلي (Honeywell) مع فحص مكان التنسيم وإصلاحه، وفاتورة رسمية وضمان معتمد.",
+    randomStreetWorkers:
+      "فريون تجاري مقلد يحتوي على رطوبة وهواء يتلف الكومبريسور، وشحن بدون إصلاح مكان التسريب.",
     technicalWarning: "تعامل مع شركة رسمية معتمدة في محافظة الخرج",
   },
 ];
@@ -630,37 +679,61 @@ const AC_COMPARISON_TABLE: ACComparisonRow[] = [
 const KHARJ_AC_SECTORS: KharjACSector[] = [
   {
     sectorTitle: "قطاع شمال الخرج (الفلل المودرن والأحياء السكنية الحديثة)",
-    environmentalFactor: "حركة بناء وتوسع عمراني تزيد من نسبة الغبار العالق في فلاتر ووحدات التكييف",
+    environmentalFactor:
+      "حركة بناء وتوسع عمراني تزيد من نسبة الغبار العالق في فلاتر ووحدات التكييف",
     mostRequestedServices: [
       "غسيل شامل لمكيفات السبلت والإنفرتر في مكانها بدون فك.",
       "صيانة وتنظيف أنظمة التكييف المخفي (Concealed) والمركزي للفلل.",
       "تأسيس وتمديد مواسير النحاس الأمريكي وعزلها للمباني الجديدة.",
     ],
-    neighborhoods: ["حي الخزامى", "حي الورود", "حي النهضة", "حي الأندلس", "حي المصيف", "حي العالية"],
+    neighborhoods: [
+      "حي الخزامى",
+      "حي الورود",
+      "حي النهضة",
+      "حي الأندلس",
+      "حي المصيف",
+      "حي العالية",
+    ],
     servicedUnitsCount: 6420,
     responseTime: "20 دقيقة",
   },
   {
     sectorTitle: "قطاع وسط وغرب الخرج (السيح، الشقق، المدارس، والمحلات)",
-    environmentalFactor: "تشغيل متواصل للمكيفات لساعات طويلة مع ضغط عالٍ في الصيف",
+    environmentalFactor:
+      "تشغيل متواصل للمكيفات لساعات طويلة مع ضغط عالٍ في الصيف",
     mostRequestedServices: [
       "معالجة تنقيط وتسرب المياه من المكيفات السبلت داخل الغرف.",
       "شحن الفريون الأمريكي الأصلي واستبدال الكابستورات التالفة.",
       "عقود غسيل وصيانة موسمية للمساجد، المدارس، والمكاتب.",
     ],
-    neighborhoods: ["حي المنتزه", "حي السلام", "حي الخالدية", "حي الفيصلية", "حي المحطة"],
+    neighborhoods: [
+      "حي المنتزه",
+      "حي السلام",
+      "حي الخالدية",
+      "حي الفيصلية",
+      "حي المحطة",
+    ],
     servicedUnitsCount: 7850,
     responseTime: "15 دقيقة",
   },
   {
     sectorTitle: "قطاع شرق وجنوب الخرج والاستراحات والمزارع",
-    environmentalFactor: "مناطق مفتوحة تتعرض للعواصف الرملية والحرارة الصحراوية القصوى",
+    environmentalFactor:
+      "مناطق مفتوحة تتعرض للعواصف الرملية والحرارة الصحراوية القصوى",
     mostRequestedServices: [
       "غسيل الوحدات الخارجية ومكيفات الشباك والدولابي من الرمال المتكلسة.",
       "صيانة مكيفات الكاسيت والصحراوي والسبلت في الاستراحات والمجالس.",
       "إخراج الأبراص (الوزغ) والحشرات من البوردات وإحكام فتحات الليات.",
     ],
-    neighborhoods: ["حي الريان", "حي السعادة", "حي اليرموك", "حي مشرف", "الدلم", "الهياثم", "اليمامة"],
+    neighborhoods: [
+      "حي الريان",
+      "حي السعادة",
+      "حي اليرموك",
+      "حي مشرف",
+      "الدلم",
+      "الهياثم",
+      "اليمامة",
+    ],
     servicedUnitsCount: 5190,
     responseTime: "25 دقيقة",
   },
@@ -670,28 +743,32 @@ const AC_FAQS: ACFAQ[] = [
   {
     id: 1,
     category: "الغسيل بدون فك ونظافة المكان",
-    question: "هل يتم غسيل المكيف السبلت وهو معلق في مكانه؟ وهل يتسخ الجدار أو الفرش؟",
+    question:
+      "هل يتم غسيل المكيف السبلت وهو معلق في مكانه؟ وهل يتسخ الجدار أو الفرش؟",
     answer:
       "نعم، يتم غسيل المكيف السبلت بالكامل في مكانه دون أي فك على الإطلاق. نستخدم في شركة أساس الأمن الخليجي 'جاكيت وحوض غسيل حلزوني محكم' يحيط بالوحدة الداخلية من جميع الجهات ومزود بخرطوم تصريف طويل يوجه المياه المتسخة مباشرة إلى دورة المياه أو خارج المنزل، مما يضمن بقاء الجدار، ورق الحائط، الستائر، والسجاد جافاً ونظيفاً بنسبة 100%.",
   },
   {
     id: 2,
     category: "مشكلة تنقيط المياه",
-    question: "المكيف السبلت ينقط ماء داخل الغرفة رغم أن تبريده جيد، ما السبب وكيف تعالجونه؟",
+    question:
+      "المكيف السبلت ينقط ماء داخل الغرفة رغم أن تبريده جيد، ما السبب وكيف تعالجونه؟",
     answer:
       "تنقيط الماء داخل الغرفة في 90% من الحالات سببه انسداد حوض التصريف الداخلي أو لي الصرف الخارجي بتكتلات طينية وهلامية (تنتج عن اختلاط الغبار بماء التكاثف البارد). يقوم الفني لدينا بغسيل الحوض وتسليك لي الصرف بمضخة دفع مائي وهوائي تفتح المجرى بالكامل في دقائق، مع ضبط ميول المكيف، ونمنحك ضماناً بعدم عودة التنقيط.",
   },
   {
     id: 3,
     category: "تعبئة الفريون والتسريب",
-    question: "هل يحتاج المكيف لتعبئة فريون كل سنة؟ وكيف أعرف أن المكيف ناقص فريون؟",
+    question:
+      "هل يحتاج المكيف لتعبئة فريون كل سنة؟ وكيف أعرف أن المكيف ناقص فريون؟",
     answer:
       "المعلومة الهندسية الصحيحة هي أن الفريون يدور في دائرة نحاسية مغلقة ولا ينقص من تلقاء نفسه إلا إذا كان هناك 'تنسيم أو تسريب' في الصواميل أو المحابس! في كثير من الأحيان يكون ضعف التبريد بسبب اتساخ الوحدة الخارجية والداخلية وليس نقص الفريون. لذلك نفحص المكيف أولاً بعد الغسيل؛ فإذا وجدنا نقصاً في الضغط، نكشف عن مكان التنسيم ونعالجه ونشد الصواميل قبل شحن الفريون الأمريكي الأصلي.",
   },
   {
     id: 4,
     category: "عدد المكيفات والعروض",
-    question: "لدي أكثر من 5 مكيفات في الفيلا بالخرج، هل يوجد خصم على غسيل المجموعة؟",
+    question:
+      "لدي أكثر من 5 مكيفات في الفيلا بالخرج، هل يوجد خصم على غسيل المجموعة؟",
     answer:
       "نعم بكل تأكيد؛ نقدم في شركة أساس الأمن الخليجي باقات توفير مميزة جداً لأصحاب الفلل والشقق والمساجد في الخرج؛ فكلما زاد عدد المكيفات (من 4 مكيفات فأكثر) ينخفض سعر غسيل المكيف الواحد بشكل كبير، مع شمول الباقة لغسيل الوحدات الداخلية والخارجية وتسليك الصرف والتعقيم وفحص الفريون مجاناً.",
   },
@@ -713,26 +790,34 @@ const AC_FAQS: ACFAQ[] = [
 
 export default function ACWashingPage() {
   // Interactive States
-  const [selectedFaultId, setSelectedFaultId] = useState<string>("water-dripping-indoor");
-  const [selectedUnitTypeId, setSelectedUnitTypeId] = useState<string>("split-wall-units");
+  const [selectedFaultId, setSelectedFaultId] = useState<string>(
+    "water-dripping-indoor",
+  );
+  const [selectedUnitTypeId, setSelectedUnitTypeId] =
+    useState<string>("split-wall-units");
   const [activeWashStage, setActiveWashStage] = useState<number>(5);
   const [openFaqId, setOpenFaqId] = useState<number | null>(1);
 
   // Interactive Multi-AC Package & Energy Saving Calculator States
-  const [calcACType, setCalcACType] = useState<string>("مكيفات سبلت جدارية (Split)");
+  const [calcACType, setCalcACType] = useState<string>(
+    "مكيفات سبلت جدارية (Split)",
+  );
   const [calcUnitsCount, setCalcUnitsCount] = useState<number>(6);
   const [calcServiceOption, setCalcServiceOption] = useState<string>(
-    "غسيل شامل (داخلي + خارجي + تسليك صرف + تعقيم)"
+    "غسيل شامل (داخلي + خارجي + تسليك صرف + تعقيم)",
   );
   const [calcNeedFreonCheck, setCalcNeedFreonCheck] = useState<boolean>(true);
-  const [calcNeighborhood, setCalcNeighborhood] = useState<string>("حي الخزامى");
+  const [calcNeighborhood, setCalcNeighborhood] =
+    useState<string>("حي الخزامى");
 
   // Current Selected Data Objects
   const currentFault =
-    AC_FAULT_DIAGNOSTICS.find((f) => f.id === selectedFaultId) || AC_FAULT_DIAGNOSTICS[0];
+    AC_FAULT_DIAGNOSTICS.find((f) => f.id === selectedFaultId) ||
+    AC_FAULT_DIAGNOSTICS[0];
 
   const currentUnitSpec =
-    AC_UNIT_TYPES_DB.find((u) => u.id === selectedUnitTypeId) || AC_UNIT_TYPES_DB[0];
+    AC_UNIT_TYPES_DB.find((u) => u.id === selectedUnitTypeId) ||
+    AC_UNIT_TYPES_DB[0];
 
   const currentWashStageObj =
     SEVEN_AC_WASH_STAGES.find((s) => s.stageNumber === activeWashStage) ||
@@ -744,8 +829,8 @@ export default function ACWashingPage() {
     calcUnitsCount >= 8
       ? "خصم الباقة الذهبية (أكثر من 8 مكيفات)"
       : calcUnitsCount >= 4
-      ? "خصم باقة الفلل والشقق (4 مكيفات فأكثر)"
-      : "سعر مفرد تنافسي";
+        ? "خصم باقة الفلل والشقق (4 مكيفات فأكثر)"
+        : "سعر مفرد تنافسي";
 
   const estimatedTotalMinutes = calcUnitsCount * 30;
   const estimatedHoursText =
@@ -767,12 +852,15 @@ export default function ACWashingPage() {
 
     window.open(
       `https://wa.me/966501206816?text=${encodeURIComponent(message)}`,
-      "_blank"
+      "_blank",
     );
   };
 
   return (
-    <div className="relative min-h-screen bg-transparent text-white overflow-hidden" dir="rtl">
+    <div
+      className="relative min-h-screen bg-transparent text-white overflow-hidden"
+      dir="rtl"
+    >
       <section className="relative pt-10 pb-20 lg:pt-16 lg:pb-28 border-b border-[#00BFFF]/20">
         {/* Background Glows */}
         <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#00BFFF]/10 rounded-full blur-[130px] pointer-events-none"></div>
@@ -791,7 +879,9 @@ export default function ACWashingPage() {
             <span className="text-[#D4AF37]">/</span>
             <span className="text-gray-300">خدمات التبريد والتكييف</span>
             <span className="text-[#D4AF37]">/</span>
-            <span className="text-[#D4AF37] font-bold">شركة غسيل وصيانة مكيفات بالخرج</span>
+            <span className="text-[#D4AF37] font-bold">
+              شركة غسيل وصيانة مكيفات بالخرج
+            </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -799,20 +889,30 @@ export default function ACWashingPage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 bg-[#D4AF37]/15 border border-[#D4AF37] text-[#D4AF37] px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-[0_0_20px_rgba(212,175,55,0.25)]">
                 <Wind className="w-4 h-4" />
-                <span>غسيل في الموقع بدون فك • حماية 100% للجدران والأثاث • فريون أمريكي</span>
+                <span>
+                  غسيل في الموقع بدون فك • حماية 100% للجدران والأثاث • فريون
+                  أمريكي
+                </span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
-                شركة <span className="text-[#00BFFF]">غسيل مكيفات</span> بالخرج.. استعد التبريد الثلجي والهواء النقي لمكيفك اليوم
+                شركة{" "}
+                <span className="text-[#00BFFF]">غسيل مكيفات بالخرج..</span>{" "}
+                استعد التبريد الثلجي والهواء النقي
               </h1>
 
               <p className="text-gray-300 text-base sm:text-xl leading-relaxed">
-                هل ضعف تبريد مكيفك في حر الخرج؟ أو ينقط ماءً داخل الغرفة ويصدر روائح مكتومة؟ في{" "}
-                <strong className="text-white">شركة أساس الأمن الخليجي</strong> نقدم خدمة{" "}
+                هل ضعف تبريد مكيفك في حر الخرج؟ أو ينقط ماءً داخل الغرفة ويصدر
+                روائح مكتومة؟ في{" "}
+                <strong className="text-white">شركة أساس الأمن الخليجي</strong>{" "}
+                نقدم خدمة{" "}
                 <strong className="text-[#D4AF37]">
-                  غسيل وتعقيم وصيانة المكيفات (سبلت، مركزي، كاسيت، وشباك) في مكانها بدون فك
+                  غسيل وتعقيم وصيانة المكيفات (سبلت، مركزي، كاسيت، وشباك) في
+                  مكانها بدون فك
                 </strong>{" "}
-                باستخدام أحواض العزل الكورية ومضخات الضغط الموزون، مع تسليك الصرف، غسيل الوحدات الخارجية، وشحن الفريون الأمريكي الأصلي بضمان معتمد.
+                باستخدام أحواض العزل الكورية ومضخات الضغط الموزون، مع تسليك
+                الصرف، غسيل الوحدات الخارجية، وشحن الفريون الأمريكي الأصلي بضمان
+                معتمد.
               </p>
 
               {/* 4 Key Value Pillars */}
@@ -822,8 +922,12 @@ export default function ACWashingPage() {
                     <ShieldCheck className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">غسيل نظيف بدون قطرة ماء</h2>
-                    <p className="text-xs text-gray-400">جاكيت عزل يحمي ورق الجدران والفرش</p>
+                    <h2 className="font-bold text-white text-sm">
+                      غسيل نظيف بدون قطرة ماء
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      جاكيت عزل يحمي ورق الجدران والفرش
+                    </p>
                   </div>
                 </div>
 
@@ -832,8 +936,12 @@ export default function ACWashingPage() {
                     <Droplets className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">حل جذري لتنقيط المياه</h2>
-                    <p className="text-xs text-gray-400">تسليك حوض ولي الصرف بالضغط العالي</p>
+                    <h2 className="font-bold text-white text-sm">
+                      حل جذري لتنقيط المياه
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      تسليك حوض ولي الصرف بالضغط العالي
+                    </p>
                   </div>
                 </div>
 
@@ -842,8 +950,12 @@ export default function ACWashingPage() {
                     <ThermometerSnowflake className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">فحص وشحن فريون أمريكي</h2>
-                    <p className="text-xs text-gray-400">فريون R410A و R22 أصلي مع كشف التنسيم</p>
+                    <h2 className="font-bold text-white text-sm">
+                      فحص وشحن فريون أمريكي
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      فريون R410A و R22 أصلي مع كشف التنسيم
+                    </p>
                   </div>
                 </div>
 
@@ -852,8 +964,12 @@ export default function ACWashingPage() {
                     <Percent className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">خصم خاص لـ 4 مكيفات فأكثر</h2>
-                    <p className="text-xs text-gray-400">باقات توفير للفلل والشقق والمساجد</p>
+                    <h2 className="font-bold text-white text-sm">
+                      خصم خاص لـ 4 مكيفات فأكثر
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      باقات توفير للفلل والشقق والمساجد
+                    </p>
                   </div>
                 </div>
               </div>
@@ -886,7 +1002,10 @@ export default function ACWashingPage() {
                 <div className="flex items-center justify-between border-b border-gray-800 pb-4 mb-6">
                   <div className="flex items-center gap-3">
                     <div className="w-12 h-12 rounded-2xl bg-[#00BFFF]/15 border border-[#00BFFF] flex items-center justify-center text-[#00BFFF]">
-                      <Fan className="w-6 h-6 animate-spin" style={{ animationDuration: "8s" }} />
+                      <Fan
+                        className="w-6 h-6 animate-spin"
+                        style={{ animationDuration: "8s" }}
+                      />
                     </div>
                     <div>
                       <span className="text-xs text-[#D4AF37] font-bold block">
@@ -904,8 +1023,13 @@ export default function ACWashingPage() {
 
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#00BFFF]/40 text-center">
-                    <span className="text-xs text-gray-400 block mb-1">درجة حرارة عصف المكيف</span>
-                    <span className="text-3xl font-black text-[#00BFFF]" dir="ltr">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      درجة حرارة عصف المكيف
+                    </span>
+                    <span
+                      className="text-3xl font-black text-[#00BFFF]"
+                      dir="ltr"
+                    >
                       16°C ICE
                     </span>
                     <span className="text-[11px] text-emerald-400 block mt-1">
@@ -914,8 +1038,13 @@ export default function ACWashingPage() {
                   </div>
 
                   <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#D4AF37]/40 text-center">
-                    <span className="text-xs text-gray-400 block mb-1">زيادة تدفق الهواء (CFM)</span>
-                    <span className="text-3xl font-black text-[#D4AF37]" dir="ltr">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      زيادة تدفق الهواء (CFM)
+                    </span>
+                    <span
+                      className="text-3xl font-black text-[#D4AF37]"
+                      dir="ltr"
+                    >
                       +45% AIR
                     </span>
                     <span className="text-[11px] text-[#00BFFF] block mt-1">
@@ -926,8 +1055,12 @@ export default function ACWashingPage() {
 
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-gray-800 space-y-3 mb-6 text-xs">
                   <div className="flex items-center justify-between">
-                    <span className="text-gray-400">الوفر في استهلاك الكهرباء:</span>
-                    <span className="text-emerald-400 font-extrabold">انخفاض 25% - 30% شهرياً</span>
+                    <span className="text-gray-400">
+                      الوفر في استهلاك الكهرباء:
+                    </span>
+                    <span className="text-emerald-400 font-extrabold">
+                      انخفاض 25% - 30% شهرياً
+                    </span>
                   </div>
                   <div className="flex items-center justify-between border-t border-gray-800 pt-2.5">
                     <span className="text-gray-400">مادة تنظيف الكويل:</span>
@@ -936,7 +1069,9 @@ export default function ACWashingPage() {
                     </span>
                   </div>
                   <div className="flex items-center justify-between border-t border-gray-800 pt-2.5">
-                    <span className="text-gray-400">التعقيم والتعطير الداخلي:</span>
+                    <span className="text-gray-400">
+                      التعقيم والتعطير الداخلي:
+                    </span>
                     <span className="text-[#00BFFF] font-extrabold">
                       قضاء 99.9% على العفن والبكتيريا
                     </span>
@@ -946,7 +1081,11 @@ export default function ACWashingPage() {
                 <div className="bg-emerald-950/30 border border-emerald-500/40 rounded-2xl p-4 flex items-center gap-3">
                   <ShieldCheck className="w-8 h-8 text-emerald-400 flex-shrink-0" />
                   <p className="text-xs text-gray-200 leading-relaxed">
-                    <strong className="text-emerald-400">فحص مجاني مع الغسيل:</strong> نقوم بقياس ضغط الفريون وفحص الكابستور وسلامة التوصيلات الكهربائية لكل مكيف يتم غسله مجاناً.
+                    <strong className="text-emerald-400">
+                      فحص مجاني مع الغسيل:
+                    </strong>{" "}
+                    نقوم بقياس ضغط الفريون وفحص الكابستور وسلامة التوصيلات
+                    الكهربائية لكل مكيف يتم غسله مجاناً.
                   </p>
                 </div>
               </div>
@@ -963,10 +1102,15 @@ export default function ACWashingPage() {
               موسوعة التشخيص الميكانيكي لأعطال التكييف
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              اختر <span className="text-[#D4AF37]">المشكلة التي تلاحظها في مكيفك</span> واعرف الحل الهندسي
+              اختر{" "}
+              <span className="text-[#D4AF37]">
+                المشكلة التي تلاحظها في مكيفك
+              </span>{" "}
+              واعرف الحل الهندسي
             </h2>
             <p className="text-gray-300 text-lg">
-              نحدد السبب الفني الدقيق لكل مشكلة ونعالجها بشكل فوري من جذورها في موقعك بالخرج دون الحاجة لفك أو نقل المكيف:
+              نحدد السبب الفني الدقيق لكل مشكلة ونعالجها بشكل فوري من جذورها في
+              موقعك بالخرج دون الحاجة لفك أو نقل المكيف:
             </p>
           </div>
 
@@ -987,14 +1131,20 @@ export default function ACWashingPage() {
                   <div className="flex items-center justify-between w-full mb-3">
                     <span
                       className={`text-[11px] font-black px-2.5 py-1 rounded-md ${
-                        isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#030b1c] text-[#00BFFF]"
+                        isSelected
+                          ? "bg-[#030b1c] text-[#D4AF37]"
+                          : "bg-[#030b1c] text-[#00BFFF]"
                       }`}
                     >
                       {flt.urgencyBadge}
                     </span>
-                    <Wind className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`} />
+                    <Wind
+                      className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`}
+                    />
                   </div>
-                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">{flt.title}</h3>
+                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">
+                    {flt.title}
+                  </h3>
                 </button>
               );
             })}
@@ -1020,14 +1170,18 @@ export default function ACWashingPage() {
 
               <div className="bg-[#030b1c] px-5 py-3.5 rounded-2xl border border-[#D4AF37]/40 flex items-center gap-4">
                 <div>
-                  <span className="text-xs text-gray-400 block">الضمان المرفق</span>
+                  <span className="text-xs text-gray-400 block">
+                    الضمان المرفق
+                  </span>
                   <span className="text-sm sm:text-base font-black text-[#D4AF37]">
                     {currentFault.warrantyText}
                   </span>
                 </div>
                 <div className="h-8 w-[1px] bg-gray-800"></div>
                 <div>
-                  <span className="text-xs text-gray-400 block">زمن الإصلاح</span>
+                  <span className="text-xs text-gray-400 block">
+                    زمن الإصلاح
+                  </span>
                   <span className="text-xs sm:text-sm font-bold text-[#00BFFF]">
                     {currentFault.executionTimeMinutes}
                   </span>
@@ -1038,7 +1192,9 @@ export default function ACWashingPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
               <div className="lg:col-span-5 space-y-6">
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30">
-                  <span className="text-xs text-gray-400 block mb-1">الأثر المباشر على الأداء:</span>
+                  <span className="text-xs text-gray-400 block mb-1">
+                    الأثر المباشر على الأداء:
+                  </span>
                   <span className="text-sm sm:text-base font-extrabold text-[#D4AF37] block">
                     {currentFault.coolingLossPercent}
                   </span>
@@ -1054,7 +1210,10 @@ export default function ACWashingPage() {
                   </h4>
                   <ul className="space-y-2.5">
                     {currentFault.rootCauses.map((rc, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-1 flex-shrink-0" />
                         <span>{rc}</span>
                       </li>
@@ -1069,7 +1228,10 @@ export default function ACWashingPage() {
                   </h4>
                   <ul className="space-y-2.5">
                     {currentFault.risksIfIgnored.map((rsk, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-sm text-gray-300"
+                      >
                         <X className="w-4 h-4 text-red-500 mt-1 flex-shrink-0" />
                         <span>{rsk}</span>
                       </li>
@@ -1082,29 +1244,35 @@ export default function ACWashingPage() {
                 <div className="bg-[#030b1c] p-6 sm:p-8 rounded-2xl border-2 border-[#D4AF37]/40">
                   <h4 className="text-xl font-extrabold text-[#D4AF37] mb-5 flex items-center gap-2">
                     <Wrench className="w-6 h-6 text-[#00BFFF]" />
-                    <span>خطوات الغسيل والمعالجة الميدانية في أساس الأمن الخليجي:</span>
+                    <span>
+                      خطوات الغسيل والمعالجة الميدانية في أساس الأمن الخليجي:
+                    </span>
                   </h4>
 
                   <div className="space-y-4">
-                    {currentFault.engineeringSolutionProtocol.map((step, idx) => (
-                      <div
-                        key={idx}
-                        className="flex items-start gap-3.5 bg-[#061124] p-4 rounded-xl border border-gray-800"
-                      >
-                        <span className="w-7 h-7 rounded-lg bg-[#D4AF37] text-[#030b1c] font-black text-sm flex items-center justify-center flex-shrink-0">
-                          {idx + 1}
-                        </span>
-                        <p className="text-sm sm:text-base text-gray-200 leading-relaxed font-medium">
-                          {step}
-                        </p>
-                      </div>
-                    ))}
+                    {currentFault.engineeringSolutionProtocol.map(
+                      (step, idx) => (
+                        <div
+                          key={idx}
+                          className="flex items-start gap-3.5 bg-[#061124] p-4 rounded-xl border border-gray-800"
+                        >
+                          <span className="w-7 h-7 rounded-lg bg-[#D4AF37] text-[#030b1c] font-black text-sm flex items-center justify-center flex-shrink-0">
+                            {idx + 1}
+                          </span>
+                          <p className="text-sm sm:text-base text-gray-200 leading-relaxed font-medium">
+                            {step}
+                          </p>
+                        </div>
+                      ),
+                    )}
                   </div>
                 </div>
 
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div>
-                    <span className="text-xs text-gray-400 block">التنفيذ في موقعك بالخرج</span>
+                    <span className="text-xs text-gray-400 block">
+                      التنفيذ في موقعك بالخرج
+                    </span>
                     <span className="text-base font-extrabold text-white">
                       إصلاح وغسيل فوري في مكان المكيف بدون أي فوضى
                     </span>
@@ -1130,10 +1298,12 @@ export default function ACWashingPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              تخصصنا في غسيل وصيانة <span className="text-[#00BFFF]">جميع أنواع المكيفات</span>
+              تخصصنا في غسيل وصيانة{" "}
+              <span className="text-[#00BFFF]">جميع أنواع المكيفات</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              نمتلك أطقم غسيل ومعدات مخصصة لكل نظام تكييف منزلي أو تجاري في الخرج؛ اختر نوع المكيف لاستعراض طريقة غسيله:
+              نمتلك أطقم غسيل ومعدات مخصصة لكل نظام تكييف منزلي أو تجاري في
+              الخرج؛ اختر نوع المكيف لاستعراض طريقة غسيله:
             </p>
           </div>
 
@@ -1153,12 +1323,16 @@ export default function ACWashingPage() {
                 >
                   <span
                     className={`text-xs font-extrabold px-2.5 py-1 rounded-md w-fit mb-3 ${
-                      isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#D4AF37]/15 text-[#D4AF37]"
+                      isSelected
+                        ? "bg-[#030b1c] text-[#D4AF37]"
+                        : "bg-[#D4AF37]/15 text-[#D4AF37]"
                     }`}
                   >
                     {unt.badgeText}
                   </span>
-                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">{unt.name}</h3>
+                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">
+                    {unt.name}
+                  </h3>
                 </button>
               );
             })}
@@ -1193,7 +1367,9 @@ export default function ACWashingPage() {
                     <h4 className="font-extrabold text-white text-sm sm:text-base mb-2">
                       {ph.phaseTitle}
                     </h4>
-                    <p className="text-gray-400 text-xs leading-relaxed">{ph.phaseDetail}</p>
+                    <p className="text-gray-400 text-xs leading-relaxed">
+                      {ph.phaseDetail}
+                    </p>
                   </div>
                 </div>
               ))}
@@ -1203,11 +1379,17 @@ export default function ACWashingPage() {
               <div className="text-xs sm:text-sm space-y-1">
                 <div>
                   <strong className="text-emerald-400">النتيجة الفنية:</strong>{" "}
-                  <span className="text-white">{currentUnitSpec.performanceGain}</span>
+                  <span className="text-white">
+                    {currentUnitSpec.performanceGain}
+                  </span>
                 </div>
                 <div>
-                  <strong className="text-[#00BFFF]">معدل الصيانة الموصى به:</strong>{" "}
-                  <span className="text-gray-300">{currentUnitSpec.recommendedFrequency}</span>
+                  <strong className="text-[#00BFFF]">
+                    معدل الصيانة الموصى به:
+                  </strong>{" "}
+                  <span className="text-gray-300">
+                    {currentUnitSpec.recommendedFrequency}
+                  </span>
                 </div>
               </div>
 
@@ -1233,11 +1415,15 @@ export default function ACWashingPage() {
               منظومة حماية العقار المتكاملة في محافظة الخرج
             </span>
             <h2 className="text-3xl sm:text-5xl font-extrabold text-white mb-4 leading-tight">
-              استكشف <span className="text-[#00BFFF]">خدماتنا الهندسية الأخرى</span> لمنزلك في{" "}
+              استكشف{" "}
+              <span className="text-[#00BFFF]">خدماتنا الهندسية الأخرى</span>{" "}
+              لمنزلك في{" "}
               <span className="text-[#D4AF37]">أساس الأمن الخليجي</span>
             </h2>
             <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-              تتكامل خدمة غسيل وصيانة المكيفات مع باقي أقسامنا الهندسية؛ فعزل الأسطح يخفض الحمل الحراري عن مكيفاتك بـ 40%، وكشف التسربات والترميم يحمي جدرانك وأسقفك. تصفح خدماتنا المعتمدة بالخرج:
+              تتكامل خدمة غسيل وصيانة المكيفات مع باقي أقسامنا الهندسية؛ فعزل
+              الأسطح يخفض الحمل الحراري عن مكيفاتك بـ 40%، وكشف التسربات
+              والترميم يحمي جدرانك وأسقفك. تصفح خدماتنا المعتمدة بالخرج:
             </p>
             <div className="w-32 h-1.5 bg-gradient-to-r from-[#00BFFF] via-[#D4AF37] to-[#00BFFF] mx-auto mt-6 rounded-full"></div>
           </div>
@@ -1286,13 +1472,18 @@ export default function ACWashingPage() {
                       <strong className="text-[#00BFFF] block mb-1">
                         علاقتها بكفاءة التكييف والعقار:
                       </strong>
-                      <span className="text-gray-200">{service.synergyWithAC}</span>
+                      <span className="text-gray-200">
+                        {service.synergyWithAC}
+                      </span>
                     </div>
 
                     {/* Bullet Highlights */}
                     <ul className="space-y-2 mb-6">
                       {service.keyHighlights.map((hl, idx) => (
-                        <li key={idx} className="flex items-center gap-2 text-xs text-gray-300">
+                        <li
+                          key={idx}
+                          className="flex items-center gap-2 text-xs text-gray-300"
+                        >
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0" />
                           <span>{hl}</span>
                         </li>
@@ -1331,10 +1522,12 @@ export default function ACWashingPage() {
               محاكاة حية لعملية الغسيل في الموقع
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              المراحل الخمس لغسيل المكيف <span className="text-[#00BFFF]">واستعادة كفاءة 100%</span>
+              المراحل الخمس لغسيل المكيف{" "}
+              <span className="text-[#00BFFF]">واستعادة كفاءة 100%</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              اضغط على كل مرحلة لترى كيف يرتفع مؤشر التبريد وتدفق الهواء مع تقدم خطوات التنظيف الميكانيكي:
+              اضغط على كل مرحلة لترى كيف يرتفع مؤشر التبريد وتدفق الهواء مع تقدم
+              خطوات التنظيف الميكانيكي:
             </p>
           </div>
 
@@ -1378,7 +1571,9 @@ export default function ACWashingPage() {
 
                 <div className="w-full max-w-xs h-32 rounded-2xl border-4 border-gray-500 bg-gradient-to-b from-gray-800 to-gray-900 p-4 flex flex-col justify-between relative shadow-lg">
                   <div className="flex items-center justify-between">
-                    <span className="text-[10px] font-mono text-[#00BFFF]">ASAS-HVAC PRO</span>
+                    <span className="text-[10px] font-mono text-[#00BFFF]">
+                      ASAS-HVAC PRO
+                    </span>
                     <span className="px-2 py-0.5 rounded bg-black text-emerald-400 font-mono text-xs font-bold">
                       16°C
                     </span>
@@ -1387,14 +1582,19 @@ export default function ACWashingPage() {
                   <div className="w-full h-10 bg-[#061124] rounded border border-gray-700 overflow-hidden relative flex items-center justify-center">
                     <div
                       className="absolute inset-y-0 right-0 bg-amber-900/80 transition-all duration-700"
-                      style={{ width: `${currentWashStageObj.dirtAndBlockageRate}%` }}
+                      style={{
+                        width: `${currentWashStageObj.dirtAndBlockageRate}%`,
+                      }}
                     ></div>
                     <div
                       className="absolute inset-y-0 left-0 bg-gradient-to-r from-[#00BFFF]/60 to-cyan-400/40 transition-all duration-700"
-                      style={{ width: `${currentWashStageObj.airflowAndCoolingEfficiency}%` }}
+                      style={{
+                        width: `${currentWashStageObj.airflowAndCoolingEfficiency}%`,
+                      }}
                     ></div>
                     <span className="relative z-10 text-xs font-black text-white">
-                      كفاءة الكويل: {currentWashStageObj.airflowAndCoolingEfficiency}%
+                      كفاءة الكويل:{" "}
+                      {currentWashStageObj.airflowAndCoolingEfficiency}%
                     </span>
                   </div>
 
@@ -1406,7 +1606,8 @@ export default function ACWashingPage() {
                     {currentWashStageObj.airflowAndCoolingEfficiency}%
                   </span>
                   <span className="block text-xs text-gray-400 mt-1">
-                    نسبة الأتربة المتبقية: {currentWashStageObj.dirtAndBlockageRate}%
+                    نسبة الأتربة المتبقية:{" "}
+                    {currentWashStageObj.dirtAndBlockageRate}%
                   </span>
                 </div>
               </div>
@@ -1441,7 +1642,8 @@ export default function ACWashingPage() {
                 </p>
 
                 <div className="bg-emerald-950/30 border border-emerald-500/40 p-4 rounded-xl text-xs sm:text-sm text-emerald-300">
-                  <strong>معيار الأمان:</strong> {currentWashStageObj.safetyNote}
+                  <strong>معيار الأمان:</strong>{" "}
+                  {currentWashStageObj.safetyNote}
                 </div>
               </div>
             </div>
@@ -1454,10 +1656,13 @@ export default function ACWashingPage() {
           <div className="mb-20">
             <div className="text-center max-w-3xl mx-auto mb-12">
               <h2 className="text-3xl md:text-4xl font-extrabold mb-4">
-                مختبر غازات <span className="text-[#00BFFF]">الفريون الأمريكي الأصلي</span> (Honeywell)
+                مختبر غازات{" "}
+                <span className="text-[#00BFFF]">الفريون الأمريكي الأصلي</span>{" "}
+                (Honeywell)
               </h2>
               <p className="text-gray-300">
-                نلتزم بشحن غازات التبريد الأصلية فقط وفق ضغط الضاغط القياسي بعد فحص ومعالجة أي تنسيم في المواسير:
+                نلتزم بشحن غازات التبريد الأصلية فقط وفق ضغط الضاغط القياسي بعد
+                فحص ومعالجة أي تنسيم في المواسير:
               </p>
             </div>
 
@@ -1469,12 +1674,19 @@ export default function ACWashingPage() {
                 >
                   <div>
                     <div className="flex items-center justify-between mb-4">
-                      <span className="bg-[#D4AF37] text-[#030b1c] font-black text-base px-3.5 py-1 rounded-lg" dir="ltr">
+                      <span
+                        className="bg-[#D4AF37] text-[#030b1c] font-black text-base px-3.5 py-1 rounded-lg"
+                        dir="ltr"
+                      >
                         {gas.code}
                       </span>
-                      <span className="text-xs text-[#00BFFF] font-bold">{gas.origin}</span>
+                      <span className="text-xs text-[#00BFFF] font-bold">
+                        {gas.origin}
+                      </span>
                     </div>
-                    <h3 className="text-lg font-extrabold text-white mb-2">{gas.name}</h3>
+                    <h3 className="text-lg font-extrabold text-white mb-2">
+                      {gas.name}
+                    </h3>
                     <p className="text-xs text-[#D4AF37] font-bold mb-3">
                       {gas.operatingPressurePSI}
                     </p>
@@ -1497,7 +1709,9 @@ export default function ACWashingPage() {
                 حاسبة عروض وباقات غسيل المكيفات بالخرج
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-white mb-3">
-                حدد <span className="text-[#D4AF37]">عدد المكيفات في منزلك</span> واحصل على خصم المجموعة الفوري
+                حدد{" "}
+                <span className="text-[#D4AF37]">عدد المكيفات في منزلك</span>{" "}
+                واحصل على خصم المجموعة الفوري
               </h2>
             </div>
 
@@ -1513,11 +1727,21 @@ export default function ACWashingPage() {
                       onChange={(e) => setCalcACType(e.target.value)}
                       className="w-full bg-[#030b1c] border border-gray-700 focus:border-[#D4AF37] rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none"
                     >
-                      <option value="مكيفات سبلت جدارية (Split)">مكيفات سبلت جدارية (Split)</option>
-                      <option value="مكيفات شباك (Window)">مكيفات شباك (Window)</option>
-                      <option value="مكيفات كاسيت أو دولابي">مكيفات كاسيت أو دولابي</option>
-                      <option value="تكييف مركزي أو كونسيلد مخفي">تكييف مركزي أو كونسيلد مخفي</option>
-                      <option value="مجموعة متنوعة (سبلت + شباك)">مجموعة متنوعة (سبلت + شباك)</option>
+                      <option value="مكيفات سبلت جدارية (Split)">
+                        مكيفات سبلت جدارية (Split)
+                      </option>
+                      <option value="مكيفات شباك (Window)">
+                        مكيفات شباك (Window)
+                      </option>
+                      <option value="مكيفات كاسيت أو دولابي">
+                        مكيفات كاسيت أو دولابي
+                      </option>
+                      <option value="تكييف مركزي أو كونسيلد مخفي">
+                        تكييف مركزي أو كونسيلد مخفي
+                      </option>
+                      <option value="مجموعة متنوعة (سبلت + شباك)">
+                        مجموعة متنوعة (سبلت + شباك)
+                      </option>
                     </select>
                   </div>
 
@@ -1538,7 +1762,9 @@ export default function ACWashingPage() {
                       <option value="حي المنتزه">حي المنتزه</option>
                       <option value="حي السلام">حي السلام</option>
                       <option value="حي الخالدية">حي الخالدية</option>
-                      <option value="الدلم / الهياثم / اليمامة">الدلم / الهياثم / اليمامة</option>
+                      <option value="الدلم / الهياثم / اليمامة">
+                        الدلم / الهياثم / اليمامة
+                      </option>
                     </select>
                   </div>
                 </div>
@@ -1591,7 +1817,9 @@ export default function ACWashingPage() {
 
               <div className="lg:col-span-5 bg-[#030b1c] border-2 border-[#D4AF37] rounded-3xl p-6 sm:p-8 space-y-5 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
                 <div className="border-b border-gray-800 pb-4">
-                  <span className="text-xs text-[#00BFFF] font-bold block">ملخص الباقة المختارة</span>
+                  <span className="text-xs text-[#00BFFF] font-bold block">
+                    ملخص الباقة المختارة
+                  </span>
                   <h3 className="text-xl font-extrabold text-white mt-1">
                     غسيل {calcUnitsCount} {calcACType}
                   </h3>
@@ -1601,16 +1829,26 @@ export default function ACWashingPage() {
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
                     <span className="text-gray-400">حالة الخصم:</span>
                     <span className="font-black text-[#D4AF37] text-xs sm:text-sm">
-                      {hasBulkDiscount ? `✓ ${discountBadgeText}` : "سعر مفرد خاص"}
+                      {hasBulkDiscount
+                        ? `✓ ${discountBadgeText}`
+                        : "سعر مفرد خاص"}
                     </span>
                   </div>
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">الوقت التقديري للإنجاز:</span>
-                    <span className="font-bold text-[#00BFFF]">{estimatedHoursText}</span>
+                    <span className="text-gray-400">
+                      الوقت التقديري للإنجاز:
+                    </span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {estimatedHoursText}
+                    </span>
                   </div>
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">فحص الفريون وتسليك الصرف:</span>
-                    <span className="font-bold text-emerald-400">مجاني مع كل مكيف</span>
+                    <span className="text-gray-400">
+                      فحص الفريون وتسليك الصرف:
+                    </span>
+                    <span className="font-bold text-emerald-400">
+                      مجاني مع كل مكيف
+                    </span>
                   </div>
                 </div>
 
@@ -1631,7 +1869,9 @@ export default function ACWashingPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الفرق بين <span className="text-[#00BFFF]">فنيي التكييف المحترفين</span> والعمالة غير المتخصصة
+              الفرق بين{" "}
+              <span className="text-[#00BFFF]">فنيي التكييف المحترفين</span>{" "}
+              والعمالة غير المتخصصة
             </h2>
           </div>
 
@@ -1639,7 +1879,9 @@ export default function ACWashingPage() {
             <table className="w-full text-right border-collapse min-w-[750px]">
               <thead>
                 <tr className="bg-[#030b1c] border-b-2 border-[#D4AF37]">
-                  <th className="p-5 text-white font-extrabold text-base w-1/4">معيار المقارنة</th>
+                  <th className="p-5 text-white font-extrabold text-base w-1/4">
+                    معيار المقارنة
+                  </th>
                   <th className="p-5 text-[#D4AF37] font-extrabold text-base w-1/3 bg-[#D4AF37]/10 border-x border-[#D4AF37]/30">
                     شركة أساس الأمن الخليجي (غسيل وصيانة معتمدة)
                   </th>
@@ -1650,7 +1892,10 @@ export default function ACWashingPage() {
               </thead>
               <tbody className="divide-y divide-gray-800">
                 {AC_COMPARISON_TABLE.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#030b1c]/60 transition-colors">
+                  <tr
+                    key={idx}
+                    className="hover:bg-[#030b1c]/60 transition-colors"
+                  >
                     <td className="p-5 font-bold text-white">
                       <div>{row.criterion}</div>
                       <span className="inline-block mt-1 text-[11px] bg-red-500/15 text-red-400 px-2 py-0.5 rounded">
@@ -1691,11 +1936,18 @@ export default function ACWashingPage() {
                       +{sec.servicedUnitsCount} مكيف مخدوم
                     </span>
                   </div>
-                  <h3 className="text-xl font-extrabold text-white mb-2">{sec.sectorTitle}</h3>
-                  <p className="text-xs text-gray-400 mb-4">{sec.environmentalFactor}</p>
+                  <h3 className="text-xl font-extrabold text-white mb-2">
+                    {sec.sectorTitle}
+                  </h3>
+                  <p className="text-xs text-gray-400 mb-4">
+                    {sec.environmentalFactor}
+                  </p>
                   <div className="space-y-2 mb-6">
                     {sec.mostRequestedServices.map((srv, i) => (
-                      <div key={i} className="flex items-start gap-2 text-xs sm:text-sm text-gray-300">
+                      <div
+                        key={i}
+                        className="flex items-start gap-2 text-xs sm:text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-0.5 flex-shrink-0" />
                         <span>{srv}</span>
                       </div>
@@ -1721,7 +1973,10 @@ export default function ACWashingPage() {
         <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
           <div className="text-center mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الأسئلة الشائعة حول <span className="text-[#D4AF37]">غسيل وصيانة المكيفات بالخرج</span>
+              الأسئلة الشائعة حول{" "}
+              <span className="text-[#D4AF37]">
+                غسيل وصيانة المكيفات بالخرج
+              </span>
             </h2>
           </div>
 
@@ -1795,7 +2050,10 @@ export default function ACWashingPage() {
 
               <p className="text-gray-300 text-lg sm:text-xl mb-10 leading-relaxed">
                 تواصل الآن مع قسم التكييف والتبريد في{" "}
-                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> بالخرج لحجز موعدك الفوري.
+                <span className="text-[#D4AF37] font-bold">
+                  شركة أساس الأمن الخليجي
+                </span>{" "}
+                بالخرج لحجز موعدك الفوري.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
@@ -1821,7 +2079,9 @@ export default function ACWashingPage() {
               </div>
 
               <div className="mt-12 pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
-                <span className="text-gray-400 font-bold">روابط سريعة لخدماتنا:</span>
+                <span className="text-gray-400 font-bold">
+                  روابط سريعة لخدماتنا:
+                </span>
                 <Link
                   href="https://www.amnkhaligi.com/services/water-leak-detection"
                   title="خدمة كشف تسربات المياه بالخرج بدون تكسير"
