@@ -93,26 +93,32 @@ export default function TankCleaningEpoxyStagesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }}
       />
       {/* Hero + CTA */}
-      <section className="border-b border-[#D4AF37]/25 bg-gradient-to-b from-[#07152b] to-[#040d1a] py-16 px-4 sm:px-6 lg:px-8">
+      <section className="border-b border-[#D4AF37]/25 bg-gradient-to-b from-[#07152b] to-[#040d1a] py-16 px-4">
         <div className="mx-auto max-w-6xl space-y-6">
-          <span className="inline-block rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/15 px-4 py-1 text-xs font-bold text-[#FACC15]">
-            إثباتات من أعمالنا • الخرج
+          <span className="inline-block rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/15 px-4 py-1 text-sm font-bold text-[#D4AF37]">
+            دراسة حالة واقعية • الخرج
           </span>
+
           <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
-            مراحل تنظيف وعزل الخزانات بالإيبوكسي في الخرج
+            أبو فهد كلمنا وخزانه مليان رواسب وتشققات: كيف عزلناه بالإيبوكسي في
+            10 خطوات؟
           </h1>
+
           <p className="max-w-3xl text-base leading-8 text-gray-300">
-            توثيق عملي كامل لخطوات تنظيف الخزان ومعالجته وعزله بالإيبوكسي من سحب
-            المياه حتى التغطية النهائية حول فتحة الخزان.
+            تواصل معنا أبو فهد في الخرج بعد ما لاحظ تغيّر لون المياه وظهور روائح
+            وتقشّر في الجدران الداخلية للخزان، وكان متخوف من تكرار التنظيف
+            التقليدي بلا نتيجة. استلمنا الموقع، سحبنا المياه، عالجنا العيوب،
+            ونفّذنا عزل إيبوكسي متكامل حتى تغطية فتحة الخزان بالكامل.
           </p>
+
           <div className="flex flex-wrap gap-3 pt-2">
             <a
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-xl bg-[#D4AF37] px-6 py-3 text-sm font-bold text-[#040d1a] transition hover:opacity-95"
+              className="rounded-xl bg-[#D4AF37] px-6 py-3 text-sm font-bold text-[#040d1a] transition hover:opacity-90"
             >
-              احجز تنظيف وعزل الخزان عبر واتساب
+              اطلب معاينة خزانك عبر واتساب
             </a>
             <a
               href="tel:+966501206816"
