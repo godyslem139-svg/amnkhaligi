@@ -185,12 +185,13 @@ export default function TankCleaningEpoxyStagesPage() {
             </h2>
           </div>
 
-          <div className="aspect-video w-full overflow-hidden rounded-2xl border-2 border-[#D4AF37]/70 bg-black shadow-2xl">
+          <div className="mx-auto w-full max-w-[420px] overflow-hidden rounded-2xl border-2 border-[#D4AF37]/70 bg-[#061124] shadow-2xl">
             <video
               controls
               preload="metadata"
               playsInline
-              className="h-full w-full object-cover"
+              poster="/epoxy-thumb.webp"
+              className="aspect-[9/16] max-h-[78vh] w-full bg-[#040d1a] object-contain"
             >
               <source src="/Epoxy.mp4" type="video/mp4" />
               متصفحك لا يدعم تشغيل الفيديو.
