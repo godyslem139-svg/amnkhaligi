@@ -130,7 +130,10 @@ export default function WaterLeakLandingPage() {
             </div>
 
             {/* تقييم 5 نجوم */}
-            <div className="flex items-center gap-1 text-amber-400" aria-label="تقييم 5 من 5">
+            <div
+              className="flex items-center gap-1 text-amber-400"
+              aria-label="تقييم 5 من 5"
+            >
               {[...Array(5)].map((_, i) => (
                 <svg
                   key={i}
@@ -144,7 +147,11 @@ export default function WaterLeakLandingPage() {
           </div>
 
           <blockquote className="text-slate-700 text-base md:text-lg leading-relaxed bg-slate-50 p-5 rounded-xl border-r-4 border-[#0ea5e9]">
-            &ldquo;والله كنت شايل هم التكسير والحوسة في البيت عندي بالخرج، لكن الشباب في شركة أساس الأمن الخليجي بيّض الله وجيههم؛ جو على الموعد وحددوا مكان التهريب بالجهاز بدقة عالية بدون ما يكسرون البيت، وصلحوا المشكلة من جذورها ورجعوا المكان نظيف كأنه ما صار شي. شغل أمانة وذمة وأنصح فيهم وبقوة.&rdquo;
+            &ldquo;والله كنت شايل هم التكسير والحوسة في البيت عندي بالخرج، لكن
+            الشباب في شركة أساس الأمن الخليجي بيّض الله وجيههم؛ جو على الموعد
+            وحددوا مكان التهريب بالجهاز بدقة عالية بدون ما يكسرون البيت، وصلحوا
+            المشكلة من جذورها ورجعوا المكان نظيف كأنه ما صار شي. شغل أمانة وذمة
+            وأنصح فيهم وبقوة.&rdquo;
           </blockquote>
         </div>
       </section>
@@ -232,6 +239,29 @@ export default function WaterLeakLandingPage() {
           </div>
         </div>
       </section>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: "إثباتات من أعمالنا: كشف وإصلاح تسربات المياه بالخرج بدون تكسير",
+            description:
+              "فيديو توثيقي من موقع العمل في الخرج يوضح خطوات فحص وتحديد مكان تسرب المياه بدقة عالية بدون تكسير عشوائي ومعالجته جذرياً بواسطة شركة أساس الأمن الخليجي.",
+            thumbnailUrl: ["https://amnkhaligi.com/case-study-thumb.webp"],
+            uploadDate: "2026-12-21T11:00:00+03:00",
+            contentUrl: "https://amnkhaligi.com/case-study.mp4",
+            embedUrl: "https://amnkhaligi.com/water-leak-detection-case-study",
+            inLanguage: "ar",
+            publisher: {
+              "@type": "Organization",
+              name: "شركة أساس الأمن الخليجي",
+              url: "https://amnkhaligi.com",
+            },
+          }),
+        }}
+      />
     </main>
   );
 }
