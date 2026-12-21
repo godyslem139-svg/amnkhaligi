@@ -707,74 +707,6 @@ export default function WaterLeakDetectionPage() {
               </div>
             </div>
 
-            {/* Action Buttons */}
-            <div className="flex flex-wrap items-center gap-4 pt-4">
-              <Link
-                href="https://wa.me/966501206816"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="..."
-              >
-                اطلب فحص التسريبات عبر واتساب
-              </Link>
-            </div>
-
-            {/* Case Study Video Section */}
-            <section
-              dir="rtl"
-              aria-labelledby="case-study-video-heading"
-              className="mt-10 rounded-3xl border border-[#D4AF37]/30 bg-[#061124]/95 p-6 md:p-8 shadow-2xl"
-            >
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                <div className="lg:col-span-5 space-y-4">
-                  <span className="inline-block rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/15 px-3.5 py-1 text-xs font-bold text-[#FACC15]">
-                    دراسة حالة موثقة • بدون تكسير
-                  </span>
-                  <h2
-                    id="case-study-video-heading"
-                    className="text-2xl md:text-3xl font-bold text-white leading-snug"
-                  >
-                    شاهد فيديو كشف تسربات المياه عمليًا
-                  </h2>
-                  <p className="text-sm text-gray-300 leading-relaxed">
-                    توثيق عملي لخطوات الفحص الإلكتروني وتحديد نقطة التسرب بدقة
-                    دون تكسير، مرتبط بتقرير دراسة الحالة الكاملة.
-                  </p>
-                  <div className="flex flex-wrap gap-3 pt-2">
-                    <Link
-                      href="/water-leak-detection-case-study"
-                      className="rounded-xl border border-white/25 px-4 py-2.5 text-sm font-semibold text-white hover:border-[#D4AF37] transition"
-                    >
-                      فتح صفحة دراسة الحالة
-                    </Link>
-                    <a
-                      href="https://wa.me/966501206816?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%81%D8%AD%D8%B5"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="rounded-xl bg-[#D4AF37] px-4 py-2.5 text-sm font-bold text-[#061124] hover:opacity-95 transition"
-                    >
-                      احجز فحص عبر واتساب
-                    </a>
-                  </div>
-                </div>
-
-                <div className="lg:col-span-7">
-                  <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-2 border-[#D4AF37]/70 bg-black">
-                    <video
-                      controls
-                      preload="metadata"
-                      playsInline
-                      className="h-full w-full object-cover"
-                    >
-                      {/* تأكد من مسار الملف الفعلي داخل مجلد public */}
-                      <source src="/case-study.mp4" type="video/mp4" />
-                      متصفحك لا يدعم تشغيل الفيديو.
-                    </video>
-                  </div>
-                </div>
-              </div>
-            </section>
-
             {/* Left Column: Interactive 4-Image Showcase */}
             <div className="lg:col-span-5">
               <div className="bg-[#061124]/95 border-2 border-[#D4AF37] rounded-3xl p-4 sm:p-5 shadow-[0_0_40px_rgba(212,175,55,0.25)]">
@@ -842,6 +774,65 @@ export default function WaterLeakDetectionPage() {
                     </button>
                   ))}
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Case Study Video Section - Full Width */}
+      <section
+        dir="rtl"
+        aria-labelledby="case-study-video-heading"
+        className="w-full border-y border-[#D4AF37]/25 bg-[#061124] py-14 px-4 sm:px-6 lg:px-8"
+      >
+        <div className="mx-auto max-w-6xl">
+          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            {/* النص والأزرار */}
+            <div className="space-y-4 lg:col-span-5">
+              <span className="inline-block rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/15 px-3.5 py-1 text-xs font-bold text-[#FACC15]">
+                دراسة حالة موثقة • بدون تكسير
+              </span>
+              <h2
+                id="case-study-video-heading"
+                className="text-2xl font-bold leading-snug text-white sm:text-3xl"
+              >
+                شاهد فيديو كشف تسربات المياه عمليًا
+              </h2>
+              <p className="text-sm leading-7 text-gray-300 sm:text-base">
+                توثيق عملي لخطوات الفحص الإلكتروني وتحديد نقطة التسرب بدقة دون
+                تكسير، مرتبط بتقرير دراسة الحالة الكاملة.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-2">
+                <Link
+                  href="/water-leak-detection-case-study"
+                  className="rounded-xl border border-white/25 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#D4AF37]"
+                >
+                  فتح صفحة دراسة الحالة
+                </Link>
+                <a
+                  href="https://wa.me/966501206816?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%81%D8%AD%D8%B5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-xl bg-[#D4AF37] px-5 py-3 text-sm font-bold text-[#061124] transition hover:opacity-95"
+                >
+                  احجز فحص عبر واتساب
+                </a>
+              </div>
+            </div>
+
+            {/* الفيديو */}
+            <div className="lg:col-span-7">
+              <div className="aspect-video w-full overflow-hidden rounded-2xl border-2 border-[#D4AF37]/70 bg-black shadow-2xl">
+                <video
+                  controls
+                  preload="metadata"
+                  playsInline
+                  className="h-full w-full object-cover"
+                >
+                  <source src="/case-study.mp4" type="video/mp4" />
+                  متصفحك لا يدعم تشغيل الفيديو.
+                </video>
               </div>
             </div>
           </div>
