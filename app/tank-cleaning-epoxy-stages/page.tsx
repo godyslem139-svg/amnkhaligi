@@ -67,8 +67,31 @@ const WHATSAPP_URL =
   "https://wa.me/966501206816?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D8%B1%D8%A7%D8%AD%D9%84%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D9%88%D8%B9%D8%B2%D9%84%20%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%20%D8%A8%D8%A7%D9%84%D8%A5%D9%8A%D8%A8%D9%88%D9%83%D8%B3%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AE%D8%B1%D8%AC%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9";
 
 export default function TankCleaningEpoxyStagesPage() {
+  const videoSchema = {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: "مراحل تنظيف وعزل الخزانات بالإيبوكسي في الخرج",
+    description:
+      "توثيق عملي لخطوات تنظيف الخزان ومعالجته وعزله بالإيبوكسي في الخرج من سحب المياه حتى التغطية النهائية حول فتحة الخزان.",
+    thumbnailUrl: ["https://www.amnkhaligi.com/epoxy-thumb.webp"],
+    uploadDate: "2026-12-21T00:00:00+03:00",
+    contentUrl: "https://www.amnkhaligi.com/Epoxy.mp4",
+    embedUrl: "https://www.amnkhaligi.com/tank-cleaning-epoxy-stages",
+    publisher: {
+      "@type": "Organization",
+      name: "أساس الأمن الخليجي",
+      logo: {
+        "@type": "ImageObject",
+        url: "https://www.amnkhaligi.com/logo.png",
+      },
+    },
+  };
   return (
     <main dir="rtl" className="min-h-screen bg-[#040d1a] text-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }}
+      />
       {/* Hero + CTA */}
       <section className="border-b border-[#D4AF37]/25 bg-gradient-to-b from-[#07152b] to-[#040d1a] py-16 px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl space-y-6">
