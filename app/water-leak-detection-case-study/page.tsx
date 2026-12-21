@@ -1,9 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
-export const metadata = {
-  title: "شركة كشف تسربات المياه بالخرج وإصلاحها | أساس الأمن الخليجي",
+export const metadata: Metadata = {
+  title: "توثيق من أعمالنا في كشف تسربات المياه بالخرج بدون تكسير",
   description:
-    "نكشف مكان تسربات المياه بالخرج بهدوء ودقة بدون تكسير عبر الكاميرا الحرارية، ونعالج المشكلة جذرياً ونعيد المكان كما كان بأمانة تامة. اتصل الآن: 0501206816",
+    "شاهد توثيق عملي من أعمالنا في كشف تسربات المياه بالخرج بالكاميرا الحرارية وضغط النيتروجين، وتحديد مكان التسريب وإصلاحه بدون تكسير عشوائي. اتصل بنا الآن.",
+  alternates: {
+    canonical: "https://www.amnkhaligi.com/water-leak-detection-case-study",
+  },
 };
 
 export default function WaterLeakLandingPage() {
@@ -50,17 +54,15 @@ export default function WaterLeakLandingPage() {
       <section className="relative bg-[#07192d] text-white py-20 px-4 overflow-hidden">
         <div className="max-w-4xl mx-auto text-center space-y-6 relative z-10">
           <span className="inline-block bg-[#0ea5e9]/20 text-[#38bdf8] border border-[#38bdf8]/30 px-4 py-1.5 rounded-full text-sm font-semibold">
-            شركة أساس الأمن الخليجي — معتمدة بالخرج
+            دراسة حالة واقعية • الخرج
           </span>
 
           <h1 className="text-3xl md:text-5xl font-extrabold text-[#f5c518] leading-tight">
-            كشف تسربات المياه بالخرج بأحدث الأجهزة وبدون تكسير
+            أبو عبدالله كلمنا وهو شايل هم التكسير: كيف كشفنا التسريب وعالجناه بدون فوضى؟
           </h1>
 
           <p className="text-lg md:text-xl text-slate-200 max-w-2xl mx-auto leading-relaxed">
-            نحدد مصدر التسريب بدقة متناهية عبر الكاميرا الحرارية وضغط
-            النيتروجين، ونعالج المشكلة من جذورها مع إعادة المكان كما كان بأمانة
-            وإتقان.
+            تواصل معنا أبو عبدالله في الخرج بعد ما خاف من تكسير البيت والنتائج المؤقتة؛ فحصنا الشبكة بالكاميرا الحرارية وضغط النيتروجين، حددنا مكان التهريب بدقة، وعالجناه من جذوره مع إرجاع المكان كما كان.
           </p>
 
           {/* أزرار الاتصال المباشر */}
@@ -110,12 +112,10 @@ export default function WaterLeakLandingPage() {
       {/* قسم رأي العميل */}
       <section className="pb-14 px-4 max-w-4xl mx-auto">
         <div className="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-lg relative overflow-hidden">
-          {/* شريط علوي جمالي */}
           <div className="absolute top-0 right-0 left-0 h-1.5 bg-gradient-to-l from-[#07192d] via-[#0ea5e9] to-[#07192d]" />
 
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
             <div className="flex items-center gap-3">
-              {/* أيقونة العميل */}
               <div className="w-12 h-12 rounded-full bg-[#07192d] text-white flex items-center justify-center font-bold text-lg shrink-0">
                 ع
               </div>
@@ -129,7 +129,6 @@ export default function WaterLeakLandingPage() {
               </div>
             </div>
 
-            {/* تقييم 5 نجوم */}
             <div
               className="flex items-center gap-1 text-amber-400"
               aria-label="تقييم 5 من 5"
