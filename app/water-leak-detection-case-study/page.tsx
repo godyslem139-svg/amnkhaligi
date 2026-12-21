@@ -107,6 +107,48 @@ export default function WaterLeakLandingPage() {
         </div>
       </section>
 
+      {/* قسم رأي العميل */}
+      <section className="pb-14 px-4 max-w-4xl mx-auto">
+        <div className="bg-white rounded-2xl p-6 md:p-8 border border-slate-200 shadow-lg relative overflow-hidden">
+          {/* شريط علوي جمالي */}
+          <div className="absolute top-0 right-0 left-0 h-1.5 bg-gradient-to-l from-[#07192d] via-[#0ea5e9] to-[#07192d]" />
+
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+            <div className="flex items-center gap-3">
+              {/* أيقونة العميل */}
+              <div className="w-12 h-12 rounded-full bg-[#07192d] text-white flex items-center justify-center font-bold text-lg shrink-0">
+                ع
+              </div>
+              <div>
+                <h3 className="font-bold text-lg text-[#07192d]">
+                  أبو عبدالله — الخرج
+                </h3>
+                <p className="text-sm text-slate-500">
+                  كشف وإصلاح تسرب مياه بدون تكسير • موقع العمل: الخرج
+                </p>
+              </div>
+            </div>
+
+            {/* تقييم 5 نجوم */}
+            <div className="flex items-center gap-1 text-amber-400" aria-label="تقييم 5 من 5">
+              {[...Array(5)].map((_, i) => (
+                <svg
+                  key={i}
+                  className="w-5 h-5 fill-current"
+                  viewBox="0 0 20 20"
+                >
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                </svg>
+              ))}
+            </div>
+          </div>
+
+          <blockquote className="text-slate-700 text-base md:text-lg leading-relaxed bg-slate-50 p-5 rounded-xl border-r-4 border-[#0ea5e9]">
+            &ldquo;والله كنت شايل هم التكسير والحوسة في البيت عندي بالخرج، لكن الشباب في شركة أساس الأمن الخليجي بيّض الله وجيههم؛ جو على الموعد وحددوا مكان التهريب بالجهاز بدقة عالية بدون ما يكسرون البيت، وصلحوا المشكلة من جذورها ورجعوا المكان نظيف كأنه ما صار شي. شغل أمانة وذمة وأنصح فيهم وبقوة.&rdquo;
+          </blockquote>
+        </div>
+      </section>
+
       {/* قسم خطوات تنفيذ الكشف والمعالجة */}
       <section className="max-w-5xl mx-auto py-16 px-4">
         <div className="text-center max-w-2xl mx-auto mb-12">
