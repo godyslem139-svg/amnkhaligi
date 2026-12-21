@@ -44,10 +44,18 @@ export default function Header() {
       slug: "/plumber-number-near-my-location",
       title: "رقم سباك قريب من موقعك في الخرج",
     },
+  ];
+
+  const proofLinks = [
     {
-      name: "إثباتات من أعمالنا",
+      name: "دراسة حالة كشف تسربات المياه",
       slug: "/water-leak-detection-case-study",
       title: "إثباتات من أعمالنا في كشف تسربات المياه بالخرج",
+    },
+    {
+      name: "مراحل تنظيف وعزل الخزانات بالإيبوكسي",
+      slug: "/tank-cleaning-epoxy-stages",
+      title: "مراحل تنظيف وعزل الخزانات بالإيبوكسي بالخرج",
     },
   ];
 
@@ -198,13 +206,29 @@ export default function Header() {
               >
                 رقم سباك قريب من موقعك
               </Link>
-              <Link
-                href="/water-leak-detection-case-study"
-                title="إثباتات من أعمالنا في كشف تسربات المياه بالخرج"
-                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
-              >
-                إثباتات من أعمالنا
-              </Link>
+              <div className="relative group h-24 flex items-center">
+                <button
+                  type="button"
+                  title="إثباتات من أعمالنا"
+                  className="text-white group-hover:text-[#D4AF37] font-bold text-lg transition-colors flex items-center gap-1"
+                >
+                  إثباتات من أعمالنا
+                  <ChevronDown className="w-4 h-4 transition-transform group-hover:rotate-180" />
+                </button>
+
+                <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 absolute top-full right-0 w-72 bg-[#061124] border border-[#00BFFF]/30 rounded-xl p-2 shadow-2xl transition-all duration-200 z-50">
+                  {proofLinks.map((item) => (
+                    <Link
+                      key={item.slug}
+                      href={item.slug}
+                      title={item.title}
+                      className="block rounded-lg px-4 py-2.5 text-right text-sm font-semibold text-gray-200 hover:bg-[#D4AF37]/15 hover:text-[#D4AF37] transition-colors"
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
             </nav>
           </div>
 
@@ -272,6 +296,24 @@ export default function Header() {
                     {link.name}
                   </Link>
                 ))}
+                <div className="pt-2 border-t border-white/10">
+                  <span className="block text-sm font-bold text-[#FACC15] mb-3">
+                    إثباتات من أعمالنا
+                  </span>
+                  <div className="flex flex-col gap-3 pr-3">
+                    {proofLinks.map((item) => (
+                      <Link
+                        key={item.slug}
+                        href={item.slug}
+                        title={item.title}
+                        onClick={() => setIsMenuOpen(false)}
+                        className="text-white/90 hover:text-[#00BFFF] font-semibold text-base transition-colors"
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
               </nav>
             </div>
 
