@@ -55,7 +55,11 @@ interface TankProblemProfile {
   id: string;
   title: string;
   tankType: string;
-  hazardLevel: "خطر صحي وإنشائي أقصى" | "تلوث بكتيري وطحلبي عالي" | "هدر مائي وارتفاع فاتورة" | "تأكسد حراري وتكلس";
+  hazardLevel:
+    | "خطر صحي وإنشائي أقصى"
+    | "تلوث بكتيري وطحلبي عالي"
+    | "هدر مائي وارتفاع فاتورة"
+    | "تأكسد حراري وتكلس";
   hazardBadgeColor: string;
   waterQualityImpact: string;
   recommendedTreatment: string;
@@ -131,7 +135,6 @@ interface TankFAQ {
   answer: string;
 }
 
-
 const TANK_PROBLEMS_DATABASE: TankProblemProfile[] = [
   {
     id: "ground-tank-cracks-contamination",
@@ -140,7 +143,8 @@ const TANK_PROBLEMS_DATABASE: TankProblemProfile[] = [
     hazardLevel: "خطر صحي وإنشائي أقصى",
     hazardBadgeColor: "text-red-500 border-red-500/50 bg-red-500/10",
     waterQualityImpact: "ارتفاع العكارة + تلوث بكتيري + دخول مياه سطحية مالحة",
-    recommendedTreatment: "غسيل ميكانيكي + ترميم الشروخ والرقبة + عزل إيبوكسي غذائي 3 طبقات",
+    recommendedTreatment:
+      "غسيل ميكانيكي + ترميم الشروخ والرقبة + عزل إيبوكسي غذائي 3 طبقات",
     visibleSymptoms: [
       "تغير واضح في لون أو رائحة أو طعم المياه الخارجة من الحنفيات والدش.",
       "ظهور طبقة لزجة خضراء أو سوداء (طحالب وبكتيريا) على جدران الخزان الداخلية.",
@@ -168,7 +172,8 @@ const TANK_PROBLEMS_DATABASE: TankProblemProfile[] = [
     hazardLevel: "تلوث بكتيري وطحلبي عالي",
     hazardBadgeColor: "text-[#D4AF37] border-[#D4AF37]/50 bg-[#D4AF37]/10",
     waterQualityImpact: "تفاعل حراري + نمو بكتيريا الليجونيلا والطحالب الضوئية",
-    recommendedTreatment: "غسيل هيدروليكي ناعم + تعقيم بايروكسيد وهيبوكلوريت معاير + إحكام الغطاء",
+    recommendedTreatment:
+      "غسيل هيدروليكي ناعم + تعقيم بايروكسيد وهيبوكلوريت معاير + إحكام الغطاء",
     visibleSymptoms: [
       "سخونة شديدة للمياه صيفاً مع ظهور رائحة كريهة تشبه رائحة الركود أو العفونة.",
       "فقدان أو كسر غطاء الخزان العلوي مما يسمح بدخول الأتربة، العواصف الرملية، والحشرات والطيور.",
@@ -194,7 +199,8 @@ const TANK_PROBLEMS_DATABASE: TankProblemProfile[] = [
     hazardLevel: "هدر مائي وارتفاع فاتورة",
     hazardBadgeColor: "text-[#00BFFF] border-[#00BFFF]/50 bg-[#00BFFF]/10",
     waterQualityImpact: "دخول مياه غسيل الحوش والأمطار والحشرات لداخل الخزان",
-    recommendedTreatment: "ترميم وعزل رقبة الخزان + استبدال العوامة بأخرى إلكترونية/نحاسية أصلية",
+    recommendedTreatment:
+      "ترميم وعزل رقبة الخزان + استبدال العوامة بأخرى إلكترونية/نحاسية أصلية",
     visibleSymptoms: [
       "فيضان المياه من فتحة الخزان الأرضي إلى الحوش نتيجة تعليق أو كسر العوامة.",
       "تسرب مياه غسيل الحوش ومياه الأمطار من تحت غطاء الخزان إلى مياه الشرب النظيفة.",
@@ -219,9 +225,11 @@ const TANK_PROBLEMS_DATABASE: TankProblemProfile[] = [
     title: "تطهير وتعقيم الخزانات الجديدة قبل السكن (إزالة مخلفات البناء)",
     tankType: "الخزانات الخرسانية والعلوية في الفلل والمباني الجديدة بالخرج",
     hazardLevel: "تأكسد حراري وتكلس",
-    hazardBadgeColor: "text-emerald-400 border-emerald-400/50 bg-emerald-400/10",
+    hazardBadgeColor:
+      "text-emerald-400 border-emerald-400/50 bg-emerald-400/10",
     waterQualityImpact: "وجود بقايا أسمنت، أخشاب شدة، زيوت، وأملاح بناء كاوية",
-    recommendedTreatment: "تنظيف تأسيسي عميق + معادلة القلوية + عزل إيبوكسي وتعقيم أولي",
+    recommendedTreatment:
+      "تنظيف تأسيسي عميق + معادلة القلوية + عزل إيبوكسي وتعقيم أولي",
     visibleSymptoms: [
       "وجود بقايا أخشاب، مسامير، أتربة، وقطع خرسانية في قاع الخزان بعد انتهاء المقاول.",
       "ارتفاع قلوية المياه (pH > 9) وظهور رغوة أو ملمس صابوني بسبب تفاعل الماء مع الخرسانة الجديدة.",
@@ -246,10 +254,12 @@ const TANK_MATERIALS_SYSTEMS: TankMaterialSystem[] = [
   {
     id: "food-grade-epoxy",
     name: "العزل الإيبوكسي الغذائي الأزرق المعتمد لمياه الشرب",
-    scientificSpec: "Solvent-Free Food Grade Epoxy Coating (Sikagard-62 / Fosroc)",
+    scientificSpec:
+      "Solvent-Free Food Grade Epoxy Coating (Sikagard-62 / Fosroc)",
     categoryBadge: "المعيار الذهبي لعزل الخزانات",
     purpose: "عزل مائي كلي + منع تكون الطحالب والبكتيريا على جدران الخزان",
-    safetyCertification: "معتمد من SASO وهيئة الغذاء والدواء ومختبرات المياه العالمية (WRAS)",
+    safetyCertification:
+      "معتمد من SASO وهيئة الغذاء والدواء ومختبرات المياه العالمية (WRAS)",
     thicknessOrDosage: "سماكة 400 إلى 500 ميكرون (وجهين إلى 3 أوجه متعامدة)",
     lifespanOrProtection: "+15 سنة حماية متواصلة",
     overview:
@@ -260,7 +270,11 @@ const TANK_MATERIALS_SYSTEMS: TankMaterialSystem[] = [
       "خلط مركبي الإيبوكسي الغذائي آلياً وتطبيق الطبقة الأولى بالرولات أو الرش اللاهوائي (Airless Spray).",
       "تطبيق الطبقة الثانية النهائية وترك الخزان للجفاف والتصلب التام قبل الغسيل والتعبئة.",
     ],
-    compatibleTanks: ["الخزانات الأرضية الخرسانية", "الخزانات العلوية الخرسانية", "خزانات المصانع والمدارس والمجمعات"],
+    compatibleTanks: [
+      "الخزانات الأرضية الخرسانية",
+      "الخزانات العلوية الخرسانية",
+      "خزانات المصانع والمدارس والمجمعات",
+    ],
     keyBenefits: [
       "آمن صحياً 100%؛ لا يغير طعم أو لون أو رائحة مياه الشرب نهائياً.",
       "يمنع تسرب مياه الخزان للتربة ويحمي حديد التسليح من الصدأ والتآكل.",
@@ -270,7 +284,8 @@ const TANK_MATERIALS_SYSTEMS: TankMaterialSystem[] = [
   {
     id: "crystalline-cementitious",
     name: "العزل الأسمنتي البلوري التفاعلي (ضد ضغط المياه العكسي)",
-    scientificSpec: "Crystalline Capillary Waterproofing (SikaTop Seal-107 / Xypex)",
+    scientificSpec:
+      "Crystalline Capillary Waterproofing (SikaTop Seal-107 / Xypex)",
     categoryBadge: "الطبقة التأسيسية الحاسمة",
     purpose: "التغلغل داخل مسام الخرسانة ومنع التسرب الإيجابي والسلبي",
     safetyCertification: "معتمد لمنشآت مياه الشرب وخالٍ من الكلوريدات",
@@ -284,7 +299,11 @@ const TANK_MATERIALS_SYSTEMS: TankMaterialSystem[] = [
       "طلاء الطبقة الأولى بفرشاة خشنة في اتجاه أفقي لضمان التغلغل العميق.",
       "طلاء الطبقة الثانية في اتجاه رأسي بعد 4 ساعات، ويمكن تطبيق الإيبوكسي فوقه كطبقة نهائية.",
     ],
-    compatibleTanks: ["الخزانات الأرضية القديمة والجديدة", "خزانات المياه الزراعية والمسابح", "غرف المضخات تحت الأرض"],
+    compatibleTanks: [
+      "الخزانات الأرضية القديمة والجديدة",
+      "خزانات المياه الزراعية والمسابح",
+      "غرف المضخات تحت الأرض",
+    ],
     keyBenefits: [
       "يتحمل ضغط المياه الجوفية العكسي (Negative Water Pressure) دون أن ينفصل عن الجدار.",
       "يعالج الشروخ الشعرية الدقيقة ذاتياً (Self-Healing) حتى عرض 0.4 ملم.",
@@ -294,11 +313,15 @@ const TANK_MATERIALS_SYSTEMS: TankMaterialSystem[] = [
   {
     id: "calibrated-chlorination",
     name: "منظومة التعقيم الكيميائي والبيولوجي المعاير (Sodium Hypochlorite & H2O2)",
-    scientificSpec: "WHO & Ministry of Environment Standard Water Disinfection Protocol",
+    scientificSpec:
+      "WHO & Ministry of Environment Standard Water Disinfection Protocol",
     categoryBadge: "تعقيم بكتيري وفيروسي 99.9%",
-    purpose: "القضاء الفوري على البكتيريا القولونية، الطحالب، الفطريات، والفيروسات",
-    safetyCertification: "مطابق لاشتراطات منظمة الصحة العالمية (WHO) ووزارة البيئة والمياه",
-    thicknessOrDosage: "تركيز محسوب بدقة (50 ppm للصدمة التعقيمية / 0.2 - 0.5 ppm للشرب)",
+    purpose:
+      "القضاء الفوري على البكتيريا القولونية، الطحالب، الفطريات، والفيروسات",
+    safetyCertification:
+      "مطابق لاشتراطات منظمة الصحة العالمية (WHO) ووزارة البيئة والمياه",
+    thicknessOrDosage:
+      "تركيز محسوب بدقة (50 ppm للصدمة التعقيمية / 0.2 - 0.5 ppm للشرب)",
     lifespanOrProtection: "تطهير فوري شامل لكامل حجم الخزان والأنابيب",
     overview:
       "التعقيم العشوائي بالكلور التجاري أو المنظفات المنزلية يترك متبقيات كيميائية ضارة؛ لذلك نعتمد في أساس الأمن الخليجي على محاليل هيبوكلوريت الصوديوم النقية وبيروكسيد الهيدروجين المعايرة بأجهزة قياس رقمية (Digital Photometer).",
@@ -308,7 +331,11 @@ const TANK_MATERIALS_SYSTEMS: TankMaterialSystem[] = [
       "ترك المادة المعقمة لفترة التماس القياسية (Contact Time: 30 - 60 دقيقة) للقضاء على الجراثيم.",
       "الشطف الكامل بالماء العذب وسحب مياه الشطف، ثم فحص الماء الجديد بجهاز قياس الكلور والـ pH.",
     ],
-    compatibleTanks: ["جميع أنواع الخزانات الأرضية والعلوية", "خزانات الاستانلس ستيل والفايبر جلاس", "شبكات المواسير الداخلية"],
+    compatibleTanks: [
+      "جميع أنواع الخزانات الأرضية والعلوية",
+      "خزانات الاستانلس ستيل والفايبر جلاس",
+      "شبكات المواسير الداخلية",
+    ],
     keyBenefits: [
       "قضاء تام بنسبة 99.99% على بكتيريا الإيكولاي (E. coli)، السالمونيلا، والليجونيلا.",
       "إزالة تامة لأي روائح كريهة أو طعم غير مستساغ في المياه.",
@@ -383,25 +410,33 @@ const SEVEN_CLEANING_STAGES: TankCleaningStage[] = [
 const TANK_COMPARISON_TABLE: TankComparisonRow[] = [
   {
     criterion: "المواد المنظفة والمعقمة المستخدمة",
-    asasProfessionalSystem: "معقمات مياه شرب معتمدة صحياً (هيبوكلوريت معاير + بيروكسيد) بدون أي رائحة أو سمية.",
-    randomUnskilledWorkers: "منظفات منزلية تجارية (كلوركس معطر، تايد، أو فلاش حارق) تترك سموماً كيميائية وتفجر مسام الخرسانة.",
-    criticalNote: "المنظفات التجارية داخل الخزان تسبب تسمماً مزمناً وتلفاً للعزل!",
+    asasProfessionalSystem:
+      "معقمات مياه شرب معتمدة صحياً (هيبوكلوريت معاير + بيروكسيد) بدون أي رائحة أو سمية.",
+    randomUnskilledWorkers:
+      "منظفات منزلية تجارية (كلوركس معطر، تايد، أو فلاش حارق) تترك سموماً كيميائية وتفجر مسام الخرسانة.",
+    criticalNote:
+      "المنظفات التجارية داخل الخزان تسبب تسمماً مزمناً وتلفاً للعزل!",
   },
   {
     criterion: "طريقة تنظيف الجدران وسحب الرواسب",
-    asasProfessionalSystem: "ماكينات ضغط عالٍ + شفاطات فاكيوم صناعية تسحب الطين والماء الملوث حتى آخر قطرة.",
-    randomUnskilledWorkers: "مسح يدوي بدائي بملابس غير معقمة وترك مياه الغسيل العكرة في القاع لتختلط بالماء الجديد.",
+    asasProfessionalSystem:
+      "ماكينات ضغط عالٍ + شفاطات فاكيوم صناعية تسحب الطين والماء الملوث حتى آخر قطرة.",
+    randomUnskilledWorkers:
+      "مسح يدوي بدائي بملابس غير معقمة وترك مياه الغسيل العكرة في القاع لتختلط بالماء الجديد.",
     criticalNote: "النظافة الميكانيكية تضمن إزالة الغشاء البكتيري (Biofilm)",
   },
   {
     criterion: "الكشف على التسربات والشروخ والعوامة",
-    asasProfessionalSystem: "فحص هندسي شامل لجدران الخزان والرقبة والعوامة والمضخة أثناء التنظيف مجاناً.",
-    randomUnskilledWorkers: "عامل نظافة غير فني لا يكتشف الشروخ أو أسباب ارتفاع فاتورة المياه.",
+    asasProfessionalSystem:
+      "فحص هندسي شامل لجدران الخزان والرقبة والعوامة والمضخة أثناء التنظيف مجاناً.",
+    randomUnskilledWorkers:
+      "عامل نظافة غير فني لا يكتشف الشروخ أو أسباب ارتفاع فاتورة المياه.",
     criticalNote: "نجمع بين النظافة الصحية والفحص الهندسي للخزان",
   },
   {
     criterion: "قياس جودة المياه والضمان",
-    asasProfessionalSystem: "فحص رقمي لنسبة الكلور والأملاح (TDS) بعد التعبئة + شهادة ضمان رسمية مختومة.",
+    asasProfessionalSystem:
+      "فحص رقمي لنسبة الكلور والأملاح (TDS) بعد التعبئة + شهادة ضمان رسمية مختومة.",
     randomUnskilledWorkers: "لا توجد أي أجهزة قياس ولا فواتير أو ضمانات رسمية.",
     criticalNote: "مؤسسة رسمية معتمدة في محافظة الخرج",
   },
@@ -410,13 +445,21 @@ const TANK_COMPARISON_TABLE: TankComparisonRow[] = [
 const KHARJ_TANK_SECTORS: KharjTankSector[] = [
   {
     sectorName: "قطاع شمال الخرج (الفلل الجديدة والمباني الحديثة)",
-    waterSupplyNature: "شبكة مياه بلدية + خزانات أرضية خرسانية وعلوية فايبر جلاس",
+    waterSupplyNature:
+      "شبكة مياه بلدية + خزانات أرضية خرسانية وعلوية فايبر جلاس",
     frequentTankIssues: [
       "تنظيف وتعقيم الخزانات الجديدة من مخلفات البناء والأسمنت قبل السكن.",
       "عزل الخزانات الأرضية بالإيبوكسي الغذائي الأزرق لمنع التسرب.",
       "ضبط وتركيب العوامات الأصلية وأغطية الخزانات المحكمة.",
     ],
-    neighborhoods: ["حي الخزامى", "حي الورود", "حي النهضة", "حي الأندلس", "حي المصيف", "حي العالية"],
+    neighborhoods: [
+      "حي الخزامى",
+      "حي الورود",
+      "حي النهضة",
+      "حي الأندلس",
+      "حي المصيف",
+      "حي العالية",
+    ],
     servicedTanksCount: 2450,
     responseSpeed: "20 دقيقة",
   },
@@ -428,19 +471,34 @@ const KHARJ_TANK_SECTORS: KharjTankSector[] = [
       "ترميم وعزل الخزانات التي تسبب ارتفاع فاتورة المياه الشهرية.",
       "عقود غسيل وتعقيم دورية للمدارس، المساجد، والمطاعم.",
     ],
-    neighborhoods: ["حي المنتزه", "حي السلام", "حي الخالدية", "حي الفيصلية", "حي المحطة"],
+    neighborhoods: [
+      "حي المنتزه",
+      "حي السلام",
+      "حي الخالدية",
+      "حي الفيصلية",
+      "حي المحطة",
+    ],
     servicedTanksCount: 3120,
     responseSpeed: "15 دقيقة",
   },
   {
     sectorName: "قطاع شرق وجنوب الخرج والمزارع والاستراحات",
-    waterSupplyNature: "خزانات كبيرة، وايتات تحلية، وآبار ارتوازية ذات ملوحة متفاوتة",
+    waterSupplyNature:
+      "خزانات كبيرة، وايتات تحلية، وآبار ارتوازية ذات ملوحة متفاوتة",
     frequentTankIssues: [
       "تكلس الأملاح والرمال الناعمة في قاع وجدران الخزانات.",
       "حاجة الخزانات للغسيل بالضغط العالي والتعقيم الكلوري المعاير.",
       "معالجة شروخ ورقاب الخزانات الأرضية في الاستراحات والفلل.",
     ],
-    neighborhoods: ["حي الريان", "حي السعادة", "حي اليرموك", "حي مشرف", "الدلم", "الهياثم", "اليمامة"],
+    neighborhoods: [
+      "حي الريان",
+      "حي السعادة",
+      "حي اليرموك",
+      "حي مشرف",
+      "الدلم",
+      "الهياثم",
+      "اليمامة",
+    ],
     servicedTanksCount: 1980,
     responseSpeed: "25 دقيقة",
   },
@@ -457,21 +515,24 @@ const TANK_FAQS: TankFAQ[] = [
   {
     id: 2,
     category: "مدة العمل وانقطاع المياه",
-    question: "كم تستغرق عملية غسيل وتعقيم الخزان؟ وهل تنقطع المياه عن المنزل طوال اليوم؟",
+    question:
+      "كم تستغرق عملية غسيل وتعقيم الخزان؟ وهل تنقطع المياه عن المنزل طوال اليوم؟",
     answer:
       "عملية غسيل وتعقيم الخزان الواحد (بما في ذلك سحب المياه، إزالة الرواسب، الغسيل بالضغط العالي، التعقيم، والشطف) تستغرق ما بين 90 دقيقة إلى ساعتين فقط. وقبل البدء، يقوم فريقنا بملء الخزان العلوي بالكامل لكي تستمر المياه في الحمامات والمطابخ دون انقطاع أثناء تنظيف الخزان الأرضي.",
   },
   {
     id: 3,
     category: "عزل الخزانات بالإيبوكسي",
-    question: "ما هو العزل الإيبوكسي الأزرق للخزانات؟ ومتى أحتاج لتطبيقه في خزاني؟",
+    question:
+      "ما هو العزل الإيبوكسي الأزرق للخزانات؟ ومتى أحتاج لتطبيقه في خزاني؟",
     answer:
       "الإيبوكسي الغذائي (Food Grade Epoxy) هو طلاء عازل مخصص لمياه الشرب يشكل طبقة زجاجية زرقاء ملساء داخل الخزان الخرساني. تحتاج لتطبيقه إذا كان خزانك الأرضي غير معزول، أو إذا تقشرت طبقة العزل القديمة، أو إذا كنت تعاني من نقص مياه الخزان وارتفاع الفاتورة، أو لمنع تكون الطحالب الخضراء نهائياً، ونمنحك عليه ضماناً رسمياً لمدة 10 سنوات.",
   },
   {
     id: 4,
     category: "الأمان الصحي للمواد",
-    question: "هل مواد التعقيم التي تستخدمونها تترك رائحة كلور قوية في المياه بعد الغسيل؟",
+    question:
+      "هل مواد التعقيم التي تستخدمونها تترك رائحة كلور قوية في المياه بعد الغسيل؟",
     answer:
       "إطلاقاً؛ نحن لا نستخدم الكلور التجاري العشوائي، بل نستخدم معقمات مياه شرب نقية بتركيز محسوب علمياً (50 ppm أثناء التطهير)، ثم نقوم بشطف الخزان وسحب مياه التعقيم بالكامل قبل إعادة ملئه، ونفحص الماء الجديد بجهاز رقمي للتأكد من أن نسبة الكلور الحر في النطاق الصحي المثالي (0.2 إلى 0.5 ppm) بدون أي رائحة أو طعم.",
   },
@@ -487,20 +548,22 @@ const TANK_FAQS: TankFAQ[] = [
 export default function TankCleaningPage() {
   // Interactive States
   const [selectedProblemId, setSelectedProblemId] = useState<string>(
-    "ground-tank-cracks-contamination"
+    "ground-tank-cracks-contamination",
   );
-  const [selectedMaterialId, setSelectedMaterialId] = useState<string>("food-grade-epoxy");
+  const [selectedMaterialId, setSelectedMaterialId] =
+    useState<string>("food-grade-epoxy");
   const [activeCleaningStage, setActiveCleaningStage] = useState<number>(5);
   const [openFaqId, setOpenFaqId] = useState<number | null>(1);
 
   // Interactive Tank Volume & Service Calculator States
   const [calcServiceType, setCalcServiceType] = useState<string>(
-    "غسيل وتعقيم شامل (خزان أرضي + خزان علوي)"
+    "غسيل وتعقيم شامل (خزان أرضي + خزان علوي)",
   );
   const [tankLength, setTankLength] = useState<number>(4);
   const [tankWidth, setTankWidth] = useState<number>(3);
   const [tankDepth, setTankDepth] = useState<number>(2.5);
-  const [calcNeighborhood, setCalcNeighborhood] = useState<string>("حي الخزامى");
+  const [calcNeighborhood, setCalcNeighborhood] =
+    useState<string>("حي الخزامى");
 
   const currentProblem =
     TANK_PROBLEMS_DATABASE.find((p) => p.id === selectedProblemId) ||
@@ -515,7 +578,9 @@ export default function TankCleaningPage() {
     SEVEN_CLEANING_STAGES[4];
 
   // Dynamic Engineering Calculations for Tank Volume & Surface Area
-  const tankVolumeCubicMeters = Number((tankLength * tankWidth * tankDepth).toFixed(1));
+  const tankVolumeCubicMeters = Number(
+    (tankLength * tankWidth * tankDepth).toFixed(1),
+  );
   const tankVolumeLiters = Math.round(tankVolumeCubicMeters * 1000);
   // Internal surface area (Floor + Ceiling + 4 Walls) for insulation
   const internalSurfaceAreaSqM = Number(
@@ -523,7 +588,7 @@ export default function TankCleaningPage() {
       2 * (tankLength * tankWidth) +
       2 * (tankLength * tankDepth) +
       2 * (tankWidth * tankDepth)
-    ).toFixed(1)
+    ).toFixed(1),
   );
 
   // Send Calculator Booking Request via WhatsApp
@@ -540,13 +605,15 @@ export default function TankCleaningPage() {
 
     window.open(
       `https://wa.me/966501206816?text=${encodeURIComponent(message)}`,
-      "_blank"
+      "_blank",
     );
   };
 
   return (
-    <div className="relative min-h-screen bg-transparent text-white overflow-hidden" dir="rtl">
-      
+    <div
+      className="relative min-h-screen bg-transparent text-white overflow-hidden"
+      dir="rtl"
+    >
       {/* =====================================================================
           SECTION 1: WATER PURITY & TANK CARE HERO SECTION (بدون صور)
       ===================================================================== */}
@@ -568,7 +635,9 @@ export default function TankCleaningPage() {
             <span className="text-[#D4AF37]">/</span>
             <span className="text-gray-300">خدمات المياه والعزل الصحي</span>
             <span className="text-[#D4AF37]">/</span>
-            <span className="text-[#D4AF37] font-bold">شركة غسيل وتعقيم وعزل خزانات بالخرج</span>
+            <span className="text-[#D4AF37] font-bold">
+              شركة غسيل وتعقيم وعزل خزانات بالخرج
+            </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -576,18 +645,24 @@ export default function TankCleaningPage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 bg-[#D4AF37]/15 border border-[#D4AF37] text-[#D4AF37] px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-[0_0_20px_rgba(212,175,55,0.25)]">
                 <Droplets className="w-4 h-4" />
-                <span>غسيل ميكانيكي وتعقيم طبي • عزل إيبوكسي غذائي بضمان 10 سنوات</span>
+                <span>
+                  غسيل ميكانيكي وتعقيم طبي • عزل إيبوكسي غذائي بضمان 10 سنوات
+                </span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
-                شركة <span className="text-[#00BFFF]">غسيل خزانات</span> بالخرج.. مياه نقية ومعقمة 100% وعزل يمنع التسرب للأبد
+                شركة <span className="text-[#00BFFF]">غسيل خزانات</span>{" "}
+                بالخرج.. مياه نقية ومعقمة 100% وعزل يمنع التسرب للأبد
               </h1>
 
               <p className="text-gray-300 text-base sm:text-xl leading-relaxed">
                 نقاء المياه في منزلك هو خط الدفاع الأول عن صحة أسرتك وأطفالك. في{" "}
-                <strong className="text-white">شركة أساس الأمن الخليجي</strong> نقدم خدمة متكاملة تشمل{" "}
+                <strong className="text-white">شركة أساس الأمن الخليجي</strong>{" "}
+                نقدم خدمة متكاملة تشمل{" "}
                 <strong className="text-[#D4AF37]">
-                  تنظيف وغسيل الخزانات الأرضية والعلوية بالضغط العالي، شفط الرواسب والطحالب، التعقيم البكتيري المعاير، والعزل المائي بالإيبوكسي الغذائي الأزرق
+                  تنظيف وغسيل الخزانات الأرضية والعلوية بالضغط العالي، شفط
+                  الرواسب والطحالب، التعقيم البكتيري المعاير، والعزل المائي
+                  بالإيبوكسي الغذائي الأزرق
                 </strong>{" "}
                 لمنع تسرب المياه وخفض الفواتير المرتفعة بضمان رسمي مختوم.
               </p>
@@ -599,8 +674,12 @@ export default function TankCleaningPage() {
                     <Sparkles className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">غسيل بالضغط وشفط الرواسب</h2>
-                    <p className="text-xs text-gray-400">إزالة الطين والطحالب والكلس بنسبة 100%</p>
+                    <h2 className="font-bold text-white text-sm">
+                      غسيل بالضغط وشفط الرواسب
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      إزالة الطين والطحالب والكلس بنسبة 100%
+                    </p>
                   </div>
                 </div>
 
@@ -609,8 +688,12 @@ export default function TankCleaningPage() {
                     <FlaskConical className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">تعقيم صحي مطابق لـ WHO</h2>
-                    <p className="text-xs text-gray-400">قضاء تام على البكتيريا بدون رائحة كلور</p>
+                    <h2 className="font-bold text-white text-sm">
+                      تعقيم صحي مطابق لـ WHO
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      قضاء تام على البكتيريا بدون رائحة كلور
+                    </p>
                   </div>
                 </div>
 
@@ -619,8 +702,12 @@ export default function TankCleaningPage() {
                     <Layers className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">عزل إيبوكسي غذائي (Food Grade)</h2>
-                    <p className="text-xs text-gray-400">معالجة شروخ الخزان بضمان 10 سنوات</p>
+                    <h2 className="font-bold text-white text-sm">
+                      عزل إيبوكسي غذائي (Food Grade)
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      معالجة شروخ الخزان بضمان 10 سنوات
+                    </p>
                   </div>
                 </div>
 
@@ -629,8 +716,12 @@ export default function TankCleaningPage() {
                     <FileCheck className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">فحص مجاني للرقبة والعوامة</h2>
-                    <p className="text-xs text-gray-400">حماية من ارتفاع فواتير شركة المياه</p>
+                    <h2 className="font-bold text-white text-sm">
+                      فحص مجاني للرقبة والعوامة
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      حماية من ارتفاع فواتير شركة المياه
+                    </p>
                   </div>
                 </div>
               </div>
@@ -684,8 +775,13 @@ export default function TankCleaningPage() {
                 {/* Water Quality Digital Meters */}
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#00BFFF]/40 text-center">
-                    <span className="text-xs text-gray-400 block mb-1">القضاء على البكتيريا والطحالب</span>
-                    <span className="text-3xl font-black text-[#00BFFF]" dir="ltr">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      القضاء على البكتيريا والطحالب
+                    </span>
+                    <span
+                      className="text-3xl font-black text-[#00BFFF]"
+                      dir="ltr"
+                    >
                       99.9%
                     </span>
                     <span className="text-[11px] text-emerald-400 block mt-1">
@@ -694,8 +790,13 @@ export default function TankCleaningPage() {
                   </div>
 
                   <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#D4AF37]/40 text-center">
-                    <span className="text-xs text-gray-400 block mb-1">نسبة الكلور الحر الآمن</span>
-                    <span className="text-3xl font-black text-[#D4AF37]" dir="ltr">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      نسبة الكلور الحر الآمن
+                    </span>
+                    <span
+                      className="text-3xl font-black text-[#D4AF37]"
+                      dir="ltr"
+                    >
                       0.3 PPM
                     </span>
                     <span className="text-[11px] text-[#00BFFF] block mt-1">
@@ -707,7 +808,9 @@ export default function TankCleaningPage() {
                 {/* Chemical & Physical Parameters */}
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-gray-800 space-y-3 mb-6 text-xs">
                   <div className="flex items-center justify-between">
-                    <span className="text-gray-400">الرقم الهيدروجيني المستهدف (pH):</span>
+                    <span className="text-gray-400">
+                      الرقم الهيدروجيني المستهدف (pH):
+                    </span>
                     <span className="text-white font-extrabold" dir="ltr">
                       7.0 - 7.8 (متعادل صحي)
                     </span>
@@ -719,15 +822,23 @@ export default function TankCleaningPage() {
                     </span>
                   </div>
                   <div className="flex items-center justify-between border-t border-gray-800 pt-2.5">
-                    <span className="text-gray-400">درجة العكارة والرواسب (Turbidity):</span>
-                    <span className="text-emerald-400 font-extrabold">0.0 NTU (شفافية مطلقة)</span>
+                    <span className="text-gray-400">
+                      درجة العكارة والرواسب (Turbidity):
+                    </span>
+                    <span className="text-emerald-400 font-extrabold">
+                      0.0 NTU (شفافية مطلقة)
+                    </span>
                   </div>
                 </div>
 
                 <div className="bg-emerald-950/30 border border-emerald-500/40 rounded-2xl p-4 flex items-center gap-3">
                   <ShieldCheck className="w-8 h-8 text-emerald-400 flex-shrink-0" />
                   <p className="text-xs text-gray-200 leading-relaxed">
-                    <strong className="text-emerald-400">فحص رقمي مجاني:</strong> بعد انتهاء الغسيل والتعبئة، يقيس الفني أمامك نسبة الأملاح (TDS) ونسبة الكلور بجهاز رقمي للتأكد من نقاء الماء.
+                    <strong className="text-emerald-400">
+                      فحص رقمي مجاني:
+                    </strong>{" "}
+                    بعد انتهاء الغسيل والتعبئة، يقيس الفني أمامك نسبة الأملاح
+                    (TDS) ونسبة الكلور بجهاز رقمي للتأكد من نقاء الماء.
                   </p>
                 </div>
               </div>
@@ -747,10 +858,12 @@ export default function TankCleaningPage() {
               موسوعة تشخيص مشاكل الخزانات الأرضية والعلوية
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              اختر <span className="text-[#D4AF37]">حالة أو مشكلة الخزان</span> في عقارك واعرف الحل الجذري
+              اختر <span className="text-[#D4AF37]">حالة أو مشكلة الخزان</span>{" "}
+              في عقارك واعرف الحل الجذري
             </h2>
             <p className="text-gray-300 text-lg">
-              سواء كنت تلاحظ تغيراً في رائحة المياه، أو نقصاً في منسوب الخزان وارتفاع الفاتورة، أو ترغب في تطهير خزان جديد؛ اختر الحالة أدناه:
+              سواء كنت تلاحظ تغيراً في رائحة المياه، أو نقصاً في منسوب الخزان
+              وارتفاع الفاتورة، أو ترغب في تطهير خزان جديد؛ اختر الحالة أدناه:
             </p>
           </div>
 
@@ -772,7 +885,9 @@ export default function TankCleaningPage() {
                   <div className="flex items-center justify-between w-full mb-3">
                     <span
                       className={`text-[11px] font-black px-2.5 py-1 rounded-md ${
-                        isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#030b1c] text-[#00BFFF]"
+                        isSelected
+                          ? "bg-[#030b1c] text-[#D4AF37]"
+                          : "bg-[#030b1c] text-[#00BFFF]"
                       }`}
                     >
                       {prb.hazardLevel}
@@ -781,7 +896,9 @@ export default function TankCleaningPage() {
                       className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`}
                     />
                   </div>
-                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">{prb.title}</h3>
+                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">
+                    {prb.title}
+                  </h3>
                 </button>
               );
             })}
@@ -808,14 +925,18 @@ export default function TankCleaningPage() {
 
               <div className="bg-[#030b1c] px-5 py-3.5 rounded-2xl border border-[#D4AF37]/40 flex items-center gap-4">
                 <div>
-                  <span className="text-xs text-gray-400 block">الضمان والاعتماد</span>
+                  <span className="text-xs text-gray-400 block">
+                    الضمان والاعتماد
+                  </span>
                   <span className="text-sm sm:text-base font-black text-[#D4AF37]">
                     {currentProblem.warrantyPeriod}
                   </span>
                 </div>
                 <div className="h-8 w-[1px] bg-gray-800"></div>
                 <div>
-                  <span className="text-xs text-gray-400 block">زمن التنفيذ</span>
+                  <span className="text-xs text-gray-400 block">
+                    زمن التنفيذ
+                  </span>
                   <span className="text-xs sm:text-sm font-bold text-[#00BFFF]">
                     {currentProblem.executionTime}
                   </span>
@@ -827,7 +948,9 @@ export default function TankCleaningPage() {
               {/* Left Column: Symptoms & Risks */}
               <div className="lg:col-span-5 space-y-6">
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30">
-                  <span className="text-xs text-gray-400 block mb-1">تأثير المشكلة على المياه:</span>
+                  <span className="text-xs text-gray-400 block mb-1">
+                    تأثير المشكلة على المياه:
+                  </span>
                   <span className="text-sm sm:text-base font-extrabold text-[#D4AF37] block">
                     {currentProblem.waterQualityImpact}
                   </span>
@@ -843,7 +966,10 @@ export default function TankCleaningPage() {
                   </h4>
                   <ul className="space-y-2.5">
                     {currentProblem.visibleSymptoms.map((sym, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-1 flex-shrink-0" />
                         <span>{sym}</span>
                       </li>
@@ -858,7 +984,10 @@ export default function TankCleaningPage() {
                   </h4>
                   <ul className="space-y-2.5">
                     {currentProblem.healthAndStructuralRisks.map((rsk, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-sm text-gray-300"
+                      >
                         <X className="w-4 h-4 text-red-500 mt-1 flex-shrink-0" />
                         <span>{rsk}</span>
                       </li>
@@ -872,7 +1001,9 @@ export default function TankCleaningPage() {
                 <div className="bg-[#030b1c] p-6 sm:p-8 rounded-2xl border-2 border-[#D4AF37]/40">
                   <h4 className="text-xl font-extrabold text-[#D4AF37] mb-5 flex items-center gap-2">
                     <Wrench className="w-6 h-6 text-[#00BFFF]" />
-                    <span>بروتوكول التنظيف والمعالجة في شركة أساس الأمن الخليجي:</span>
+                    <span>
+                      بروتوكول التنظيف والمعالجة في شركة أساس الأمن الخليجي:
+                    </span>
                   </h4>
 
                   <div className="space-y-4">
@@ -894,7 +1025,9 @@ export default function TankCleaningPage() {
 
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div>
-                    <span className="text-xs text-gray-400 block">النتيجة المضمونة</span>
+                    <span className="text-xs text-gray-400 block">
+                      النتيجة المضمونة
+                    </span>
                     <span className="text-base font-extrabold text-white">
                       خزان معقم ونقي 100% وخالٍ من أي تسربات
                     </span>
@@ -927,10 +1060,12 @@ export default function TankCleaningPage() {
               محاكاة حية لمراحل تطهير وعزل الخزان
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              كيف نحول الخزان الملوث إلى <span className="text-[#00BFFF]">بيئة صحية معقمة 100%</span>؟
+              كيف نحول الخزان الملوث إلى{" "}
+              <span className="text-[#00BFFF]">بيئة صحية معقمة 100%</span>؟
             </h2>
             <p className="text-gray-300 text-lg">
-              اضغط على المراحل الخمس أدناه لمتابعة كيف يتم تفريغ الخزان، شفط الطين، الغسيل بالضغط، العزل الإيبوكسي، والتعقيم النهائي:
+              اضغط على المراحل الخمس أدناه لمتابعة كيف يتم تفريغ الخزان، شفط
+              الطين، الغسيل بالضغط، العزل الإيبوكسي، والتعقيم النهائي:
             </p>
           </div>
 
@@ -984,12 +1119,16 @@ export default function TankCleaningPage() {
                   {/* Clean Water Fill */}
                   <div
                     className="w-full bg-gradient-to-t from-[#00BFFF]/60 to-cyan-400/30 transition-all duration-700 flex flex-col items-center justify-center relative z-10"
-                    style={{ height: `${currentStageObj.purityAndSterilization}%` }}
+                    style={{
+                      height: `${currentStageObj.purityAndSterilization}%`,
+                    }}
                   >
                     <span className="text-2xl font-black text-white drop-shadow">
                       {currentStageObj.purityAndSterilization}%
                     </span>
-                    <span className="text-[10px] font-bold text-[#D4AF37]">مستوى النقاء والتعقيم</span>
+                    <span className="text-[10px] font-bold text-[#D4AF37]">
+                      مستوى النقاء والتعقيم
+                    </span>
                   </div>
 
                   {/* Sludge / Contamination Bottom Layer */}
@@ -1057,10 +1196,12 @@ export default function TankCleaningPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              مواد <span className="text-[#D4AF37]">عزل وتعقيم الخزانات</span> المعتمدة صحياً
+              مواد <span className="text-[#D4AF37]">عزل وتعقيم الخزانات</span>{" "}
+              المعتمدة صحياً
             </h2>
             <p className="text-gray-300 text-lg">
-              نستخدم حصرياً المواد المصنفة غذائياً (Food Grade) والآمنة بنسبة 100% على مياه الشرب:
+              نستخدم حصرياً المواد المصنفة غذائياً (Food Grade) والآمنة بنسبة
+              100% على مياه الشرب:
             </p>
           </div>
 
@@ -1080,12 +1221,16 @@ export default function TankCleaningPage() {
                 >
                   <span
                     className={`text-xs font-extrabold px-2.5 py-1 rounded-md w-fit mb-3 ${
-                      isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#D4AF37]/15 text-[#D4AF37]"
+                      isSelected
+                        ? "bg-[#030b1c] text-[#D4AF37]"
+                        : "bg-[#D4AF37]/15 text-[#D4AF37]"
                     }`}
                   >
                     {mat.categoryBadge}
                   </span>
-                  <h3 className="font-extrabold text-base sm:text-lg leading-snug">{mat.name}</h3>
+                  <h3 className="font-extrabold text-base sm:text-lg leading-snug">
+                    {mat.name}
+                  </h3>
                 </button>
               );
             })}
@@ -1095,7 +1240,10 @@ export default function TankCleaningPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
               <div className="lg:col-span-7 space-y-6">
                 <div>
-                  <span className="text-xs font-bold text-[#00BFFF] bg-[#00BFFF]/10 px-3 py-1 rounded-lg border border-[#00BFFF]/30" dir="ltr">
+                  <span
+                    className="text-xs font-bold text-[#00BFFF] bg-[#00BFFF]/10 px-3 py-1 rounded-lg border border-[#00BFFF]/30"
+                    dir="ltr"
+                  >
                     {currentMaterial.scientificSpec}
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-extrabold text-white mt-3 mb-3">
@@ -1111,7 +1259,10 @@ export default function TankCleaningPage() {
                     خطوات التطبيق الفني داخل الخزان:
                   </h4>
                   {currentMaterial.applicationSteps.map((stp, i) => (
-                    <div key={i} className="flex items-start gap-2.5 text-sm text-gray-300">
+                    <div
+                      key={i}
+                      className="flex items-start gap-2.5 text-sm text-gray-300"
+                    >
                       <span className="w-5 h-5 rounded-full bg-[#00BFFF]/20 text-[#00BFFF] font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
                         {i + 1}
                       </span>
@@ -1131,19 +1282,28 @@ export default function TankCleaningPage() {
                   </div>
                   <div className="flex justify-between border-b border-gray-800 pb-2.5">
                     <span className="text-gray-400">السماكة / الجرعة:</span>
-                    <span className="font-bold text-[#D4AF37]">{currentMaterial.thicknessOrDosage}</span>
+                    <span className="font-bold text-[#D4AF37]">
+                      {currentMaterial.thicknessOrDosage}
+                    </span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-400">الاستدامة والحماية:</span>
-                    <span className="font-bold text-[#00BFFF]">{currentMaterial.lifespanOrProtection}</span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {currentMaterial.lifespanOrProtection}
+                    </span>
                   </div>
                 </div>
 
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-gray-800">
-                  <h4 className="text-sm font-bold text-white mb-3">المزايا الصحية والإنشائية:</h4>
+                  <h4 className="text-sm font-bold text-white mb-3">
+                    المزايا الصحية والإنشائية:
+                  </h4>
                   <ul className="space-y-2">
                     {currentMaterial.keyBenefits.map((bnf, idx) => (
-                      <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-gray-300">
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2 text-xs sm:text-sm text-gray-300"
+                      >
                         <Check className="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0" />
                         <span>{bnf}</span>
                       </li>
@@ -1168,10 +1328,15 @@ export default function TankCleaningPage() {
                 حاسبة سعة ومساحة الخزان الهندسية
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-white mb-3">
-                احسب <span className="text-[#D4AF37]">حجم خزانك باللتر والمتر المربع</span> واطلب التسعير الفوري
+                احسب{" "}
+                <span className="text-[#D4AF37]">
+                  حجم خزانك باللتر والمتر المربع
+                </span>{" "}
+                واطلب التسعير الفوري
               </h2>
               <p className="text-gray-300 text-sm sm:text-base">
-                أدخل أبعاد خزانك الأرضي التقريبية ليقوم النظام بحساب السعة اللترية والمساحة الداخلية للعزل والغسيل:
+                أدخل أبعاد خزانك الأرضي التقريبية ليقوم النظام بحساب السعة
+                اللترية والمساحة الداخلية للعزل والغسيل:
               </p>
             </div>
 
@@ -1190,7 +1355,9 @@ export default function TankCleaningPage() {
                       <option value="غسيل وتعقيم شامل (خزان أرضي + خزان علوي)">
                         غسيل وتعقيم شامل (خزان أرضي + خزان علوي)
                       </option>
-                      <option value="غسيل وتعقيم خزان أرضي فقط">غسيل وتعقيم خزان أرضي فقط</option>
+                      <option value="غسيل وتعقيم خزان أرضي فقط">
+                        غسيل وتعقيم خزان أرضي فقط
+                      </option>
                       <option value="عزل خزان أرضي بالإيبوكسي الغذائي الأزرق + الغسيل">
                         عزل خزان أرضي بالإيبوكسي الغذائي الأزرق + الغسيل
                       </option>
@@ -1220,7 +1387,9 @@ export default function TankCleaningPage() {
                       <option value="حي المنتزه">حي المنتزه</option>
                       <option value="حي السلام">حي السلام</option>
                       <option value="حي الخالدية">حي الخالدية</option>
-                      <option value="الدلم / الهياثم / اليمامة">الدلم / الهياثم / اليمامة</option>
+                      <option value="الدلم / الهياثم / اليمامة">
+                        الدلم / الهياثم / اليمامة
+                      </option>
                     </select>
                   </div>
                 </div>
@@ -1280,24 +1449,39 @@ export default function TankCleaningPage() {
               {/* Calculator Output */}
               <div className="lg:col-span-5 bg-[#030b1c] border-2 border-[#D4AF37] rounded-3xl p-6 sm:p-8 space-y-5 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
                 <div className="border-b border-gray-800 pb-4">
-                  <span className="text-xs text-[#00BFFF] font-bold block">المواصفات الهندسية المحسوبة</span>
-                  <h3 className="text-lg font-extrabold text-white mt-1">{calcServiceType}</h3>
+                  <span className="text-xs text-[#00BFFF] font-bold block">
+                    المواصفات الهندسية المحسوبة
+                  </span>
+                  <h3 className="text-lg font-extrabold text-white mt-1">
+                    {calcServiceType}
+                  </h3>
                 </div>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">سعة الخزان بالمتر المكعب:</span>
+                    <span className="text-gray-400">
+                      سعة الخزان بالمتر المكعب:
+                    </span>
                     <span className="font-black text-[#D4AF37] text-base">
-                      {tankVolumeCubicMeters} م³ ({tankVolumeLiters.toLocaleString()} لتر)
+                      {tankVolumeCubicMeters} م³ (
+                      {tankVolumeLiters.toLocaleString()} لتر)
                     </span>
                   </div>
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">مساحة الجدران والأرضية والسقف:</span>
-                    <span className="font-bold text-[#00BFFF]">{internalSurfaceAreaSqM} متر مربع</span>
+                    <span className="text-gray-400">
+                      مساحة الجدران والأرضية والسقف:
+                    </span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {internalSurfaceAreaSqM} متر مربع
+                    </span>
                   </div>
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">فحص العوامة والرقبة والتسربات:</span>
-                    <span className="font-bold text-emerald-400">مجاني ضمن الباقة</span>
+                    <span className="text-gray-400">
+                      فحص العوامة والرقبة والتسربات:
+                    </span>
+                    <span className="font-bold text-emerald-400">
+                      مجاني ضمن الباقة
+                    </span>
                   </div>
                 </div>
 
@@ -1322,7 +1506,9 @@ export default function TankCleaningPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الفرق بين <span className="text-[#00BFFF]">الغسيل والتعقيم الهندسي</span> والغسيل العشوائي الضار
+              الفرق بين{" "}
+              <span className="text-[#00BFFF]">الغسيل والتعقيم الهندسي</span>{" "}
+              والغسيل العشوائي الضار
             </h2>
           </div>
 
@@ -1330,7 +1516,9 @@ export default function TankCleaningPage() {
             <table className="w-full text-right border-collapse min-w-[750px]">
               <thead>
                 <tr className="bg-[#030b1c] border-b-2 border-[#D4AF37]">
-                  <th className="p-5 text-white font-extrabold text-base w-1/4">معيار المقارنة</th>
+                  <th className="p-5 text-white font-extrabold text-base w-1/4">
+                    معيار المقارنة
+                  </th>
                   <th className="p-5 text-[#D4AF37] font-extrabold text-base w-1/3 bg-[#D4AF37]/10 border-x border-[#D4AF37]/30">
                     شركة أساس الأمن الخليجي (تعقيم وعزل معتمد)
                   </th>
@@ -1341,7 +1529,10 @@ export default function TankCleaningPage() {
               </thead>
               <tbody className="divide-y divide-gray-800">
                 {TANK_COMPARISON_TABLE.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#030b1c]/60 transition-colors">
+                  <tr
+                    key={idx}
+                    className="hover:bg-[#030b1c]/60 transition-colors"
+                  >
                     <td className="p-5 font-bold text-white">
                       <div>{row.criterion}</div>
                       <span className="inline-block mt-1 text-[11px] bg-red-500/15 text-red-400 px-2 py-0.5 rounded">
@@ -1382,11 +1573,18 @@ export default function TankCleaningPage() {
                       +{sec.servicedTanksCount} خزان معقم
                     </span>
                   </div>
-                  <h3 className="text-xl font-extrabold text-white mb-2">{sec.sectorName}</h3>
-                  <p className="text-xs text-gray-400 mb-4">{sec.waterSupplyNature}</p>
+                  <h3 className="text-xl font-extrabold text-white mb-2">
+                    {sec.sectorName}
+                  </h3>
+                  <p className="text-xs text-gray-400 mb-4">
+                    {sec.waterSupplyNature}
+                  </p>
                   <div className="space-y-2 mb-6">
                     {sec.frequentTankIssues.map((iss, i) => (
-                      <div key={i} className="flex items-start gap-2 text-xs sm:text-sm text-gray-300">
+                      <div
+                        key={i}
+                        className="flex items-start gap-2 text-xs sm:text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-0.5 flex-shrink-0" />
                         <span>{iss}</span>
                       </div>
@@ -1409,6 +1607,75 @@ export default function TankCleaningPage() {
         </div>
       </section>
 
+      <section
+        dir="rtl"
+        aria-labelledby="epoxy-proof-heading"
+        className="border-y border-[#D4AF37]/25 bg-gradient-to-b from-[#061124] to-[#040d1a] py-16 px-4 sm:px-6 lg:px-8"
+      >
+        <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-12">
+          <div className="space-y-5 text-right lg:col-span-7">
+            <span className="inline-block rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/15 px-4 py-1 text-sm font-bold text-[#D4AF37]">
+              إثبات عملي من الخرج • فيديو واقعي
+            </span>
+
+            <h2
+              id="epoxy-proof-heading"
+              className="text-3xl font-extrabold leading-tight text-white sm:text-4xl"
+            >
+              أبو فهد كلمنا وخزانه مليان رواسب وتشققات: شوف كيف عزلناه
+              بالإيبوكسي
+            </h2>
+
+            <p className="text-base leading-8 text-gray-300">
+              بدل ما يكرر الغسيل التقليدي اللي يرجع يعكّر الموية بعد فترة،
+              وثّقنا له كامل المراحل من سحب الرواسب ومعالجة الجدران حتى العزل
+              بالإيبوكسي الغذائي وتقفيل فتحة الخزان.
+            </p>
+
+            <ul className="space-y-2 text-sm font-semibold text-gray-200">
+              <li>• سحب المياه والرواسب وفحص التشققات قبل البدء</li>
+              <li>
+                • طبقة برايمر وعزل إيبوكسي متكامل بأبعاد واضحة داخل الفيديو
+              </li>
+              <li>• تغطية نهائية محكمة حول فتحة الخزان</li>
+            </ul>
+
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <Link
+                href="/tank-cleaning-epoxy-stages"
+                title="دراسة حالة تنظيف وعزل الخزان بالإيبوكسي في الخرج"
+                className="inline-flex items-center justify-center rounded-xl bg-[#D4AF37] px-6 py-3.5 text-sm font-extrabold text-[#040d1a] transition hover:opacity-90"
+              >
+                شاهد تفاصيل المراحل العشر (دراسة الحالة)
+              </Link>
+
+              <a
+                href="https://wa.me/966501206816"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-xl border border-white/25 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D4AF37] hover:text-[#D4AF37]"
+              >
+                احجز معاينة عبر واتساب
+              </a>
+            </div>
+          </div>
+
+          <div className="lg:col-span-5">
+            <div className="mx-auto w-full max-w-[380px] overflow-hidden rounded-2xl border-2 border-[#D4AF37]/70 bg-[#061124] shadow-2xl">
+              <video
+                controls
+                preload="metadata"
+                playsInline
+                poster="/epoxy-thumb.webp"
+                className="aspect-[9/16] max-h-[75vh] w-full bg-[#040d1a] object-contain"
+              >
+                <source src="/Epoxy.mp4" type="video/mp4" />
+                متصفحك لا يدعم تشغيل الفيديو.
+              </video>
+            </div>
+          </div>
+        </div>
+      </section>
       {/* =====================================================================
           SECTION 7: COMPREHENSIVE FAQS (الأسئلة الشائعة حول غسيل الخزانات)
       ===================================================================== */}
@@ -1416,7 +1683,8 @@ export default function TankCleaningPage() {
         <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
           <div className="text-center mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              الأسئلة الشائعة حول <span className="text-[#D4AF37]">غسيل وتعقيم وعزل الخزانات</span>
+              الأسئلة الشائعة حول{" "}
+              <span className="text-[#D4AF37]">غسيل وتعقيم وعزل الخزانات</span>
             </h2>
           </div>
 
@@ -1494,7 +1762,10 @@ export default function TankCleaningPage() {
 
               <p className="text-gray-300 text-lg sm:text-xl mb-10 leading-relaxed">
                 تواصل الآن مع قسم تعقيم وعزل الخزانات في{" "}
-                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> بالخرج للحصول على خدمة احترافية فورية.
+                <span className="text-[#D4AF37] font-bold">
+                  شركة أساس الأمن الخليجي
+                </span>{" "}
+                بالخرج للحصول على خدمة احترافية فورية.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
@@ -1521,7 +1792,9 @@ export default function TankCleaningPage() {
 
               {/* Internal Links with Explicit Title Attributes */}
               <div className="mt-12 pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
-                <span className="text-gray-400 font-bold">خدماتنا المتكاملة في الخرج:</span>
+                <span className="text-gray-400 font-bold">
+                  خدماتنا المتكاملة في الخرج:
+                </span>
                 <Link
                   href="/services/water-leak-detection"
                   title="خدمة كشف تسربات المياه بالخرج بدون تكسير"
