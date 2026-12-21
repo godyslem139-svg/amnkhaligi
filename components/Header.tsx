@@ -16,7 +16,7 @@ export default function Header() {
     { name: "تواصل معنا", slug: "/contact", title: "تواصل مع شركة أساس الأمن الخليجي بالخرج" },
     { name: "تعانى من ضعف المياه", slug: "/water-pressure-and-pipes", title: "علاج ضعف المياه من مواسير الخزان" },
     { name: "رقم سباك قريب منك", slug: "/plumber-number-near-my-location", title: "رقم سباك قريب من موقعك في الخرج" },
-    { name: "كشف تسربات المياه", slug: "/water-leak-detection", title: "كشف تسربات المياه بالخرج بدون تكسير" }
+    { name: "إثباتات من أعمالنا", slug: "/water-leak-detection-case-study", title: "إثباتات من أعمالنا في كشف تسربات المياه بالخرج" }
   ];
 
   const servicesLinks = [
