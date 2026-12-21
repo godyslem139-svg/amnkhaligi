@@ -293,7 +293,8 @@ const LEAK_ZONES_DATA: LeakZone[] = [
     ],
     ourSolution:
       "فحص الخزان إلكترونياً وبصرياً، قياس معدل الفقد المائي، معالجة الشروخ والتعشيش بمواد سيكا ومونومر، ثم تطبيق عزل مائي بلوري وإيبوكسي غذائي أزرق (3 طبقات) مع صيانة العوامات والمضخة.",
-    inspectionMethod: "فحص منسوب الليزر + جهاز الرطوبة الكهرومغناطيسي + فحص الوصلات بالأكوافون",
+    inspectionMethod:
+      "فحص منسوب الليزر + جهاز الرطوبة الكهرومغناطيسي + فحص الوصلات بالأكوافون",
     warrantyPeriod: "10 سنوات ضمان رسمي مكتوب",
     image: "/water.webp",
   },
@@ -320,7 +321,8 @@ const LEAK_ZONES_DATA: LeakZone[] = [
     ],
     ourSolution:
       "فحص مواسير التغذية بالضغط والأكوافون، وفحص الصرف بالمنظار، وتحديد ما إذا كان التسرب من المواسير (يتم إصلاحه بخلع بلاطة واحدة فقط) أو من الترويبة والصفايات (يتم عزله بمواد إيبوكسية شفافة وترويبة عازلة دون تكسير).",
-    inspectionMethod: "الكاميرا الحرارية FLIR + ضغط النيتروجين + منظار الصرف الداخلي",
+    inspectionMethod:
+      "الكاميرا الحرارية FLIR + ضغط النيتروجين + منظار الصرف الداخلي",
     warrantyPeriod: "5 إلى 10 سنوات حسب نوع المعالجة",
     image: "/water-leak-detection.webp",
   },
@@ -370,7 +372,8 @@ const LEAK_ZONES_DATA: LeakZone[] = [
     ],
     ourSolution:
       "ضخ غاز التتبع (النيتروجين) واستخدام الميكروفون الأرضي للأكوافون لتحديد نقطة الكسر تحت بلاط الحوش بالضبط، ثم فتح البلاطة المحددة فقط وإصلاح الماسورة وإعادة الدفان والبلاط لوضعه الأصلي.",
-    inspectionMethod: "جهاز غاز النيتروجين Variotec 460 + الميكروفون الأرضي العميق",
+    inspectionMethod:
+      "جهاز غاز النيتروجين Variotec 460 + الميكروفون الأرضي العميق",
     warrantyPeriod: "7 سنوات ضمان معتمد",
     image: "/water-leak.webp",
   },
@@ -383,7 +386,8 @@ const SYMPTOMS_CHECKLIST: SymptomItem[] = [
     category: "الخزانات والشبكة الرئيسية",
     points: 35,
     estimatedLossLitersPerDay: 1200,
-    recommendation: "يلزم فحص فوري للخزان الأرضي والعوامة والخط الواصل من العداد الرئيسي.",
+    recommendation:
+      "يلزم فحص فوري للخزان الأرضي والعوامة والخط الواصل من العداد الرئيسي.",
   },
   {
     id: "s2",
@@ -391,7 +395,8 @@ const SYMPTOMS_CHECKLIST: SymptomItem[] = [
     category: "الحمامات والأسطح",
     points: 25,
     estimatedLossLitersPerDay: 350,
-    recommendation: "يلزم فحص بالكاميرا الحرارية وجهاز الرطوبة لتحديد مصدر التسرب خلف الجدار أو السقف.",
+    recommendation:
+      "يلزم فحص بالكاميرا الحرارية وجهاز الرطوبة لتحديد مصدر التسرب خلف الجدار أو السقف.",
   },
   {
     id: "s3",
@@ -399,7 +404,8 @@ const SYMPTOMS_CHECKLIST: SymptomItem[] = [
     category: "خطوط التغذية المضغوطة",
     points: 30,
     estimatedLossLitersPerDay: 850,
-    recommendation: "مؤشر قوي على وجود كسر أو ثقب في خط التغذية المضغوط بعد المضخة؛ يتطلب فحصاً بالأكوافون.",
+    recommendation:
+      "مؤشر قوي على وجود كسر أو ثقب في خط التغذية المضغوط بعد المضخة؛ يتطلب فحصاً بالأكوافون.",
   },
   {
     id: "s4",
@@ -407,7 +413,8 @@ const SYMPTOMS_CHECKLIST: SymptomItem[] = [
     category: "الشبكات الأرضية والصرف",
     points: 30,
     estimatedLossLitersPerDay: 900,
-    recommendation: "تسرب أرضي نشط يشكل خطراً على التربة والأساسات؛ يلزم فحص بغاز النيتروجين ومنظار الصرف.",
+    recommendation:
+      "تسرب أرضي نشط يشكل خطراً على التربة والأساسات؛ يلزم فحص بغاز النيتروجين ومنظار الصرف.",
   },
   {
     id: "s5",
@@ -415,15 +422,18 @@ const SYMPTOMS_CHECKLIST: SymptomItem[] = [
     category: "الأنابيب الداخلية",
     points: 25,
     estimatedLossLitersPerDay: 600,
-    recommendation: "تسرب مباشر في مواسير التغذية الحارة أو الباردة داخل الجدار؛ يحدد بدقة بالسماعة الصوتية.",
+    recommendation:
+      "تسرب مباشر في مواسير التغذية الحارة أو الباردة داخل الجدار؛ يحدد بدقة بالسماعة الصوتية.",
   },
   {
     id: "s6",
-    title: "نقص سريع في مياه الخزان الأرضي أو وجود رائحة كريهة وتغير في لون الماء",
+    title:
+      "نقص سريع في مياه الخزان الأرضي أو وجود رائحة كريهة وتغير في لون الماء",
     category: "عزل الخزانات",
     points: 35,
     estimatedLossLitersPerDay: 1500,
-    recommendation: "تصدع في جسم الخزان الأرضي؛ يلزم تفريغ الخزان وفحصه ومعالجته بالعزل الإيبوكسي والبلوري.",
+    recommendation:
+      "تصدع في جسم الخزان الأرضي؛ يلزم تفريغ الخزان وفحصه ومعالجته بالعزل الإيبوكسي والبلوري.",
   },
 ];
 
@@ -467,7 +477,8 @@ const LEAK_FAQS: LeakFAQ[] = [
   },
   {
     category: "فواتير المياه والتقارير",
-    question: "فاتورة المياه ارتفعت فجأة إلى أكثر من 1000 ريال في الخرج، ما هو السبب غالباً؟",
+    question:
+      "فاتورة المياه ارتفعت فجأة إلى أكثر من 1000 ريال في الخرج، ما هو السبب غالباً؟",
     answer:
       "من واقع خبرتنا الميدانية في أكثر من 8,000 عقار بالخرج، فإن 85% من حالات الارتفاع الصادم في الفواتير يكون سببها 'الخزان الأرضي' (إما تشققات في جدران وأرضية الخزان تهرب المياه للتربة، أو تلف العوامة والمضخة)، ويلي ذلك كسور الخط الرئيسي المدفون في الحوش أو تسربات كراسي الحمامات الإفرنجية.",
   },
@@ -479,7 +490,8 @@ const LEAK_FAQS: LeakFAQ[] = [
   },
   {
     category: "الضمان المعتمد",
-    question: "ما هي مدة الضمان التي أحصل عليها بعد إصلاح التسرب أو عزل الخزان؟",
+    question:
+      "ما هي مدة الضمان التي أحصل عليها بعد إصلاح التسرب أو عزل الخزان؟",
     answer:
       "نمنحك شهادة ضمان رسمية مكتوبة ومختومة؛ تبدأ من 5 سنوات على إصلاحات الشبكات والحمامات، وتصل إلى 10 سنوات كاملة على عزل الخزانات الأرضية وعزل الأسطح بالفوم والإيبوكسي، ويشمل الضمان المواد والمصنعية.",
   },
@@ -502,14 +514,17 @@ export default function WaterLeakDetectionPage() {
   const [activeHeroImage, setActiveHeroImage] = useState<number>(0);
   const [selectedDevice, setSelectedDevice] = useState<string>("aquaphon");
   const [selectedZone, setSelectedZone] = useState<string>("tanks");
-  const [selectedSymptoms, setSelectedSymptoms] = useState<string[]>(["s1", "s2"]);
+  const [selectedSymptoms, setSelectedSymptoms] = useState<string[]>([
+    "s1",
+    "s2",
+  ]);
   const [lightboxImage, setLightboxImage] = useState<GalleryImage | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   // Toggle symptom in diagnostic tool
   const toggleSymptom = (id: string) => {
     setSelectedSymptoms((prev) =>
-      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
     );
   };
 
@@ -519,7 +534,7 @@ export default function WaterLeakDetectionPage() {
     selectedSymptoms.reduce((acc, id) => {
       const sym = SYMPTOMS_CHECKLIST.find((s) => s.id === id);
       return acc + (sym ? sym.points : 0);
-    }, 0)
+    }, 0),
   );
 
   const estimatedDailyLiters = selectedSymptoms.reduce((acc, id) => {
@@ -527,7 +542,9 @@ export default function WaterLeakDetectionPage() {
     return acc + (sym ? sym.estimatedLossLitersPerDay : 0);
   }, 0);
 
-  const estimatedMonthlyCubicMeters = Math.round((estimatedDailyLiters * 30) / 1000);
+  const estimatedMonthlyCubicMeters = Math.round(
+    (estimatedDailyLiters * 30) / 1000,
+  );
 
   // Send Diagnostic Report via WhatsApp
   const sendDiagnosticToWhatsApp = () => {
@@ -547,18 +564,22 @@ export default function WaterLeakDetectionPage() {
 
     window.open(
       `https://wa.me/966501206816?text=${encodeURIComponent(message)}`,
-      "_blank"
+      "_blank",
     );
   };
 
   const currentDeviceObj =
-    DETECTION_DEVICES.find((d) => d.id === selectedDevice) || DETECTION_DEVICES[0];
+    DETECTION_DEVICES.find((d) => d.id === selectedDevice) ||
+    DETECTION_DEVICES[0];
 
   const currentZoneObj =
     LEAK_ZONES_DATA.find((z) => z.id === selectedZone) || LEAK_ZONES_DATA[0];
 
   return (
-    <div className="relative min-h-screen bg-transparent text-white overflow-hidden" dir="rtl">
+    <div
+      className="relative min-h-screen bg-transparent text-white overflow-hidden"
+      dir="rtl"
+    >
       <section className="relative pt-10 pb-20 lg:pt-16 lg:pb-28 border-b border-[#00BFFF]/20">
         {/* Glow Effects */}
         <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#00BFFF]/10 rounded-full blur-[130px] pointer-events-none"></div>
@@ -573,26 +594,35 @@ export default function WaterLeakDetectionPage() {
             <span className="text-[#D4AF37]">/</span>
             <span className="text-gray-300">خدماتنا الاحترافية</span>
             <span className="text-[#D4AF37]">/</span>
-            <span className="text-[#D4AF37] font-bold">كشف تسربات المياه بالخرج</span>
+            <span className="text-[#D4AF37] font-bold">
+              كشف تسربات المياه بالخرج
+            </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 bg-[#D4AF37]/15 border border-[#D4AF37] text-[#D4AF37] px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-[0_0_20px_rgba(212,175,55,0.25)]">
                 <Sparkles className="w-4 h-4" />
-                <span>الشركة المعتمدة الأولى في الخرج • فحص إلكتروني بدون تكسير</span>
+                <span>
+                  الشركة المعتمدة الأولى في الخرج • فحص إلكتروني بدون تكسير
+                </span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
                 كشف تسربات المياه بالخرج{" "}
-                <span className="text-[#00BFFF]">بدون تكسير</span> وبأحدث الأجهزة{" "}
-                <span className="text-[#D4AF37]">الألمانية</span>
+                <span className="text-[#00BFFF]">بدون تكسير</span> وبأحدث
+                الأجهزة <span className="text-[#D4AF37]">الألمانية</span>
               </h1>
 
               <p className="text-gray-300 text-base sm:text-xl leading-relaxed">
-                هل تعاني من ارتفاع مفاجئ في فاتورة المياه؟ أو ظهور رطوبة وتصدعات في الأسقف والجدران؟ في{" "}
-                <strong className="text-white">شركة أساس الأمن الخليجي </strong>خبرة فى فحص المنازل و كشف التسربات وعلاجها و عزل الاسطح  نضع حداً نهائياً لنزيف المياه الخفي باستخدام أجهزة الأكوافون والكاميرات الحرارية وغاز النيتروجين بدقة  {" "}
-                <strong className="text-[#D4AF37]">99.6%</strong>، مع إصدار تقارير فنية معتمدة وضمان رسمي يصل إلى{" "}
+                هل تعاني من ارتفاع مفاجئ في فاتورة المياه؟ أو ظهور رطوبة وتصدعات
+                في الأسقف والجدران؟ في{" "}
+                <strong className="text-white">شركة أساس الأمن الخليجي </strong>
+                خبرة فى فحص المنازل و كشف التسربات وعلاجها و عزل الاسطح نضع حداً
+                نهائياً لنزيف المياه الخفي باستخدام أجهزة الأكوافون والكاميرات
+                الحرارية وغاز النيتروجين بدقة{" "}
+                <strong className="text-[#D4AF37]">99.6%</strong>، مع إصدار
+                تقارير فنية معتمدة وضمان رسمي يصل إلى{" "}
                 <strong className="text-[#00BFFF]">10 سنوات</strong>.
               </p>
 
@@ -603,8 +633,12 @@ export default function WaterLeakDetectionPage() {
                     <Cpu className="w-5 h-5" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">كشف رقمي بدون تكسير</h2>
-                    <p className="text-xs text-gray-400">تحديد الخلل في نطاق بلاطة واحدة</p>
+                    <h2 className="font-bold text-white text-sm">
+                      كشف رقمي بدون تكسير
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      تحديد الخلل في نطاق بلاطة واحدة
+                    </p>
                   </div>
                 </div>
 
@@ -613,8 +647,12 @@ export default function WaterLeakDetectionPage() {
                     <FileText className="w-5 h-5" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">تقارير معتمدة للمياه</h2>
-                    <p className="text-xs text-gray-400">للاعتراض على الفواتير المرتفعة</p>
+                    <h2 className="font-bold text-white text-sm">
+                      تقارير معتمدة للمياه
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      للاعتراض على الفواتير المرتفعة
+                    </p>
                   </div>
                 </div>
 
@@ -623,8 +661,12 @@ export default function WaterLeakDetectionPage() {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">ضمان ذهبي 10 سنوات</h2>
-                    <p className="text-xs text-gray-400">عقد رسمي مختوم شامل المواد والعمل</p>
+                    <h2 className="font-bold text-white text-sm">
+                      ضمان ذهبي 10 سنوات
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      عقد رسمي مختوم شامل المواد والعمل
+                    </p>
                   </div>
                 </div>
 
@@ -633,8 +675,12 @@ export default function WaterLeakDetectionPage() {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">وصول خلال 30 دقيقة</h2>
-                    <p className="text-xs text-gray-400">طوارئ 24 ساعة في جميع أحياء الخرج</p>
+                    <h2 className="font-bold text-white text-sm">
+                      وصول خلال 30 دقيقة
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      طوارئ 24 ساعة في جميع أحياء الخرج
+                    </p>
                   </div>
                 </div>
               </div>
@@ -661,12 +707,82 @@ export default function WaterLeakDetectionPage() {
               </div>
             </div>
 
+            {/* Action Buttons */}
+            <div className="flex flex-wrap items-center gap-4 pt-4">
+              <Link
+                href="https://wa.me/966501206816"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="..."
+              >
+                اطلب فحص التسريبات عبر واتساب
+              </Link>
+            </div>
+
+            {/* Case Study Video Section */}
+            <section
+              dir="rtl"
+              aria-labelledby="case-study-video-heading"
+              className="mt-10 rounded-3xl border border-[#D4AF37]/30 bg-[#061124]/95 p-6 md:p-8 shadow-2xl"
+            >
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <div className="lg:col-span-5 space-y-4">
+                  <span className="inline-block rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/15 px-3.5 py-1 text-xs font-bold text-[#FACC15]">
+                    دراسة حالة موثقة • بدون تكسير
+                  </span>
+                  <h2
+                    id="case-study-video-heading"
+                    className="text-2xl md:text-3xl font-bold text-white leading-snug"
+                  >
+                    شاهد فيديو كشف تسربات المياه عمليًا
+                  </h2>
+                  <p className="text-sm text-gray-300 leading-relaxed">
+                    توثيق عملي لخطوات الفحص الإلكتروني وتحديد نقطة التسرب بدقة
+                    دون تكسير، مرتبط بتقرير دراسة الحالة الكاملة.
+                  </p>
+                  <div className="flex flex-wrap gap-3 pt-2">
+                    <Link
+                      href="/water-leak-detection-case-study"
+                      className="rounded-xl border border-white/25 px-4 py-2.5 text-sm font-semibold text-white hover:border-[#D4AF37] transition"
+                    >
+                      فتح صفحة دراسة الحالة
+                    </Link>
+                    <a
+                      href="https://wa.me/966501206816?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%81%D8%AD%D8%B5"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-xl bg-[#D4AF37] px-4 py-2.5 text-sm font-bold text-[#061124] hover:opacity-95 transition"
+                    >
+                      احجز فحص عبر واتساب
+                    </a>
+                  </div>
+                </div>
+
+                <div className="lg:col-span-7">
+                  <div className="relative aspect-video w-full overflow-hidden rounded-2xl border-2 border-[#D4AF37]/70 bg-black">
+                    <video
+                      controls
+                      preload="metadata"
+                      playsInline
+                      className="h-full w-full object-cover"
+                    >
+                      {/* تأكد من مسار الملف الفعلي داخل مجلد public */}
+                      <source src="/case-study.mp4" type="video/mp4" />
+                      متصفحك لا يدعم تشغيل الفيديو.
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </section>
+
             {/* Left Column: Interactive 4-Image Showcase */}
             <div className="lg:col-span-5">
               <div className="bg-[#061124]/95 border-2 border-[#D4AF37] rounded-3xl p-4 sm:p-5 shadow-[0_0_40px_rgba(212,175,55,0.25)]">
                 {/* Main Active Image */}
                 <div
-                  onClick={() => setLightboxImage(SERVICE_IMAGES[activeHeroImage])}
+                  onClick={() =>
+                    setLightboxImage(SERVICE_IMAGES[activeHeroImage])
+                  }
                   className="relative w-full h-[320px] sm:h-[380px] rounded-2xl overflow-hidden border border-[#00BFFF]/40 cursor-pointer group"
                 >
                   <Image
@@ -692,7 +808,8 @@ export default function WaterLeakDetectionPage() {
                   {/* Caption Overlay */}
                   <div className="absolute bottom-0 inset-x-0 p-5">
                     <span className="text-[#00BFFF] text-xs font-bold block mb-1">
-                      الجهاز المستخدم: {SERVICE_IMAGES[activeHeroImage].deviceUsed}
+                      الجهاز المستخدم:{" "}
+                      {SERVICE_IMAGES[activeHeroImage].deviceUsed}
                     </span>
                     <h3 className="text-white font-extrabold text-lg sm:text-xl">
                       {SERVICE_IMAGES[activeHeroImage].title}
@@ -743,10 +860,13 @@ export default function WaterLeakDetectionPage() {
                 أداة التشخيص الذكي التفاعلية من أساس الأمن الخليجي
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-white mb-3">
-                افحص علامات وجود التسرب في منزلك واحسب <span className="text-[#D4AF37]">حجم الهدر المائي</span>
+                افحص علامات وجود التسرب في منزلك واحسب{" "}
+                <span className="text-[#D4AF37]">حجم الهدر المائي</span>
               </h2>
               <p className="text-gray-300 text-sm sm:text-base">
-                قم بتحديد المشاكل أو العلامات التي تلاحظها في عقارك حالياً، وسيقوم النظام بتقدير درجة الخطورة وكمية المياه المفقودة شهرياً مع التوصية الهندسية المناسبة:
+                قم بتحديد المشاكل أو العلامات التي تلاحظها في عقارك حالياً،
+                وسيقوم النظام بتقدير درجة الخطورة وكمية المياه المفقودة شهرياً
+                مع التوصية الهندسية المناسبة:
               </p>
             </div>
 
@@ -755,7 +875,9 @@ export default function WaterLeakDetectionPage() {
               <div className="lg:col-span-7 space-y-3.5">
                 <h3 className="text-lg font-bold text-[#D4AF37] mb-4 flex items-center gap-2">
                   <Search className="w-5 h-5" />
-                  <span>اختر العلامات الظاهرة لديك (يمكنك اختيار أكثر من علامة):</span>
+                  <span>
+                    اختر العلامات الظاهرة لديك (يمكنك اختيار أكثر من علامة):
+                  </span>
                 </h3>
 
                 {SYMPTOMS_CHECKLIST.map((sym) => {
@@ -786,7 +908,8 @@ export default function WaterLeakDetectionPage() {
                             {sym.category}
                           </span>
                           <span className="text-xs text-gray-400">
-                            هدر محتمل: ~{sym.estimatedLossLitersPerDay} لتر/يومياً
+                            هدر محتمل: ~{sym.estimatedLossLitersPerDay}{" "}
+                            لتر/يومياً
                           </span>
                         </div>
                         <h4 className="font-bold text-white text-sm sm:text-base mb-1.5">
@@ -794,7 +917,8 @@ export default function WaterLeakDetectionPage() {
                         </h4>
                         {isChecked && (
                           <p className="text-xs text-[#D4AF37] bg-[#D4AF37]/10 p-2.5 rounded-xl border border-[#D4AF37]/30 mt-2">
-                            <strong>التوصية الهندسية:</strong> {sym.recommendation}
+                            <strong>التوصية الهندسية:</strong>{" "}
+                            {sym.recommendation}
                           </p>
                         )}
                       </div>
@@ -816,13 +940,15 @@ export default function WaterLeakDetectionPage() {
                           totalRiskScore >= 60
                             ? "text-red-500"
                             : totalRiskScore >= 30
-                            ? "text-[#D4AF37]"
-                            : "text-[#00BFFF]"
+                              ? "text-[#D4AF37]"
+                              : "text-[#00BFFF]"
                         }`}
                       >
                         {totalRiskScore}%
                       </span>
-                      <span className="text-xs text-gray-300 font-bold mt-1">مؤشر الخطورة</span>
+                      <span className="text-xs text-gray-300 font-bold mt-1">
+                        مؤشر الخطورة
+                      </span>
                     </div>
                   </div>
 
@@ -849,21 +975,27 @@ export default function WaterLeakDetectionPage() {
                 {/* Estimated Metrics */}
                 <div className="py-6 space-y-4 border-b border-gray-800">
                   <div className="flex items-center justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-xs sm:text-sm text-gray-300">كمية المياه المهدرة يومياً:</span>
+                    <span className="text-xs sm:text-sm text-gray-300">
+                      كمية المياه المهدرة يومياً:
+                    </span>
                     <span className="font-extrabold text-[#00BFFF] text-base">
                       {estimatedDailyLiters.toLocaleString()} لتر / يوم
                     </span>
                   </div>
 
                   <div className="flex items-center justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-xs sm:text-sm text-gray-300">الفقد الشهري المقدر بالمتر المكعب:</span>
+                    <span className="text-xs sm:text-sm text-gray-300">
+                      الفقد الشهري المقدر بالمتر المكعب:
+                    </span>
                     <span className="font-extrabold text-[#D4AF37] text-base">
                       ~ {estimatedMonthlyCubicMeters} م³ / شهرياً
                     </span>
                   </div>
 
                   <div className="flex items-center justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-xs sm:text-sm text-gray-300">طريقة الكشف المقترحة:</span>
+                    <span className="text-xs sm:text-sm text-gray-300">
+                      طريقة الكشف المقترحة:
+                    </span>
                     <span className="font-bold text-white text-xs sm:text-sm">
                       فحص إلكتروني بدون تكسير
                     </span>
@@ -899,12 +1031,19 @@ export default function WaterLeakDetectionPage() {
               توثيق ميداني من مواقع العمل
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              لماذا نحن أفضل شركة كشف تسربات المياه في الخرج <span className="text-[#00BFFF]"></span>             </h2>
+              لماذا نحن أفضل شركة كشف تسربات المياه في الخرج{" "}
+              <span className="text-[#00BFFF]"></span>{" "}
+            </h2>
             <p className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              تقنياتنا في <span className="text-[#00BFFF]">كشف ومعالجة التسربات هى الاحدث فى كشف وعلاج التسريب</span> عن قرب
+              تقنياتنا في{" "}
+              <span className="text-[#00BFFF]">
+                كشف ومعالجة التسربات هى الاحدث فى كشف وعلاج التسريب
+              </span>{" "}
+              عن قرب
             </p>
             <p className="text-gray-300 text-lg">
-              اضغط على أي صورة لتكبيرها واستعراض التفاصيل الهندسية للأجهزة وطرق المعالجة التي نطبقها في الخرج
+              اضغط على أي صورة لتكبيرها واستعراض التفاصيل الهندسية للأجهزة وطرق
+              المعالجة التي نطبقها في الخرج
             </p>
             <div className="w-24 h-1 bg-[#D4AF37] mx-auto mt-6 rounded-full"></div>
           </div>
@@ -944,14 +1083,18 @@ export default function WaterLeakDetectionPage() {
                     <h3 className="text-2xl font-extrabold text-white group-hover:text-[#D4AF37] transition-colors mb-2">
                       {item.title}
                     </h3>
-                    <p className="text-[#D4AF37] text-sm font-semibold mb-3">{item.subtitle}</p>
+                    <p className="text-[#D4AF37] text-sm font-semibold mb-3">
+                      {item.subtitle}
+                    </p>
                     <p className="text-gray-300 text-sm leading-relaxed">
                       {item.technicalDetails}
                     </p>
                   </div>
 
                   <div className="mt-6 pt-4 border-t border-gray-800 flex items-center justify-between">
-                    <span className="text-xs text-gray-400">شركة أساس الأمن الخليجي - الخرج</span>
+                    <span className="text-xs text-gray-400">
+                      شركة أساس الأمن الخليجي - الخرج
+                    </span>
                     <span className="text-xs font-bold text-[#D4AF37] group-hover:translate-x-[-4px] transition-transform">
                       عرض التفاصيل الكاملة ←
                     </span>
@@ -973,10 +1116,12 @@ export default function WaterLeakDetectionPage() {
               وداعاً للتخمين والتكسير العشوائي
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              الأجهزة الإلكترونية الأربعة التي <span className="text-[#D4AF37]">نفحص بها عقارك</span>
+              الأجهزة الإلكترونية الأربعة التي{" "}
+              <span className="text-[#D4AF37]">نفحص بها عقارك</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              نمتلك في شركة أساس الأمن الخليجي أحدث ترسانة من أجهزة كشف التسربات غير المدمرة (Non-Destructive)؛ اختر الجهاز لتتعرف على آلية عمله:
+              نمتلك في شركة أساس الأمن الخليجي أحدث ترسانة من أجهزة كشف التسربات
+              غير المدمرة (Non-Destructive)؛ اختر الجهاز لتتعرف على آلية عمله:
             </p>
           </div>
 
@@ -997,14 +1142,20 @@ export default function WaterLeakDetectionPage() {
                   <div className="flex items-center justify-between w-full mb-3">
                     <span
                       className={`text-xs font-extrabold px-2.5 py-1 rounded-md ${
-                        isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#00BFFF]/15 text-[#00BFFF]"
+                        isSelected
+                          ? "bg-[#030b1c] text-[#D4AF37]"
+                          : "bg-[#00BFFF]/15 text-[#00BFFF]"
                       }`}
                     >
                       دقة {dev.accuracy}
                     </span>
-                    <Cpu className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`} />
+                    <Cpu
+                      className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`}
+                    />
                   </div>
-                  <h3 className="font-extrabold text-base sm:text-lg leading-snug">{dev.name}</h3>
+                  <h3 className="font-extrabold text-base sm:text-lg leading-snug">
+                    {dev.name}
+                  </h3>
                   <span
                     className={`text-xs mt-1 block font-semibold ${
                       isSelected ? "text-[#030b1c]/80" : "text-gray-400"
@@ -1033,12 +1184,20 @@ export default function WaterLeakDetectionPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#030b1c] via-transparent to-transparent"></div>
                   <div className="absolute bottom-4 right-4 left-4 bg-[#030b1c]/90 backdrop-blur-md p-3.5 rounded-xl border border-[#D4AF37]/40 flex items-center justify-between">
                     <div>
-                      <span className="text-xs text-[#00BFFF] block">بلد الصنع والتقنية</span>
-                      <span className="text-sm font-extrabold text-white">{currentDeviceObj.origin}</span>
+                      <span className="text-xs text-[#00BFFF] block">
+                        بلد الصنع والتقنية
+                      </span>
+                      <span className="text-sm font-extrabold text-white">
+                        {currentDeviceObj.origin}
+                      </span>
                     </div>
                     <div className="text-left">
-                      <span className="text-xs text-gray-400 block">عمق الاختراق</span>
-                      <span className="text-sm font-bold text-[#D4AF37]">{currentDeviceObj.maxDepth}</span>
+                      <span className="text-xs text-gray-400 block">
+                        عمق الاختراق
+                      </span>
+                      <span className="text-sm font-bold text-[#D4AF37]">
+                        {currentDeviceObj.maxDepth}
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -1049,8 +1208,12 @@ export default function WaterLeakDetectionPage() {
                       key={i}
                       className="bg-[#030b1c] p-3.5 rounded-xl border border-[#00BFFF]/20 text-center"
                     >
-                      <span className="text-[11px] text-gray-400 block mb-1">{sp.label}</span>
-                      <span className="text-xs sm:text-sm font-extrabold text-[#00BFFF]">{sp.value}</span>
+                      <span className="text-[11px] text-gray-400 block mb-1">
+                        {sp.label}
+                      </span>
+                      <span className="text-xs sm:text-sm font-extrabold text-[#00BFFF]">
+                        {sp.value}
+                      </span>
                     </div>
                   ))}
                 </div>
@@ -1076,7 +1239,10 @@ export default function WaterLeakDetectionPage() {
                     <span>كيف يعمل الجهاز في موقع العميل؟</span>
                   </h4>
                   {currentDeviceObj.howItWorks.map((step, idx) => (
-                    <div key={idx} className="flex items-start gap-2.5 text-sm text-gray-300">
+                    <div
+                      key={idx}
+                      className="flex items-start gap-2.5 text-sm text-gray-300"
+                    >
                       <span className="w-5 h-5 rounded-full bg-[#D4AF37]/20 text-[#D4AF37] font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">
                         {idx + 1}
                       </span>
@@ -1086,7 +1252,9 @@ export default function WaterLeakDetectionPage() {
                 </div>
 
                 <div>
-                  <h4 className="font-bold text-white text-sm mb-3">مثالي للفحص في الحالات التالية:</h4>
+                  <h4 className="font-bold text-white text-sm mb-3">
+                    مثالي للفحص في الحالات التالية:
+                  </h4>
                   <div className="flex flex-wrap gap-2.5">
                     {currentDeviceObj.bestFor.map((useCase, idx) => (
                       <span
@@ -1115,10 +1283,12 @@ export default function WaterLeakDetectionPage() {
               تشريح هندسي شامل للعقار
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              أخطر مناطق <span className="text-[#00BFFF]">تسربات المياه</span> وكيف نعالجها جذرياً
+              أخطر مناطق <span className="text-[#00BFFF]">تسربات المياه</span>{" "}
+              وكيف نعالجها جذرياً
             </h2>
             <p className="text-gray-300 text-lg">
-              اضغط على المنطقة التي تشك بوجود تسرب فيها لتتعرف على الأسباب الخفية، المخاطر الإنشائية، وطريقة المعالجة المعتمدة لدينا:
+              اضغط على المنطقة التي تشك بوجود تسرب فيها لتتعرف على الأسباب
+              الخفية، المخاطر الإنشائية، وطريقة المعالجة المعتمدة لدينا:
             </p>
           </div>
 
@@ -1176,7 +1346,10 @@ export default function WaterLeakDetectionPage() {
                 </h4>
                 <ul className="space-y-3">
                   {currentZoneObj.commonCauses.map((cause, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-gray-300 leading-relaxed">
+                    <li
+                      key={i}
+                      className="flex items-start gap-2 text-sm text-gray-300 leading-relaxed"
+                    >
                       <span className="w-1.5 h-1.5 rounded-full bg-[#00BFFF] mt-2 flex-shrink-0"></span>
                       <span>{cause}</span>
                     </li>
@@ -1192,7 +1365,10 @@ export default function WaterLeakDetectionPage() {
                 </h4>
                 <ul className="space-y-3">
                   {currentZoneObj.visibleSigns.map((sign, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-gray-300 leading-relaxed">
+                    <li
+                      key={i}
+                      className="flex items-start gap-2 text-sm text-gray-300 leading-relaxed"
+                    >
                       <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-1 flex-shrink-0" />
                       <span>{sign}</span>
                     </li>
@@ -1208,7 +1384,10 @@ export default function WaterLeakDetectionPage() {
                 </h4>
                 <ul className="space-y-3">
                   {currentZoneObj.hiddenDamages.map((dmg, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-gray-300 leading-relaxed">
+                    <li
+                      key={i}
+                      className="flex items-start gap-2 text-sm text-gray-300 leading-relaxed"
+                    >
                       <X className="w-4 h-4 text-red-500 mt-1 flex-shrink-0" />
                       <span>{dmg}</span>
                     </li>
@@ -1227,7 +1406,8 @@ export default function WaterLeakDetectionPage() {
                   {currentZoneObj.ourSolution}
                 </p>
                 <p className="text-xs sm:text-sm text-[#00BFFF] pt-1">
-                  <strong>طريقة الفحص المعتمدة:</strong> {currentZoneObj.inspectionMethod}
+                  <strong>طريقة الفحص المعتمدة:</strong>{" "}
+                  {currentZoneObj.inspectionMethod}
                 </p>
               </div>
 
@@ -1259,20 +1439,34 @@ export default function WaterLeakDetectionPage() {
 
               <h2 className="text-3xl sm:text-5xl font-extrabold leading-tight">
                 كيف نساعدك في حل مشكلة{" "}
-                <span className="text-[#D4AF37]">ارتفاع فاتورة المياه</span> بالخرج؟
+                <span className="text-[#D4AF37]">ارتفاع فاتورة المياه</span>{" "}
+                بالخرج؟
               </h2>
 
               <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
-                عندما تصلك رسالة بارتفاع فاتورة المياه إلى مبالغ باهظة، فإن السبب الحقيقي هو وجود تسرب خفي يعمل على مدار 24 ساعة (غالباً في الخزان الأرضي أو العوامة أو الشبكة المدفونة). نحن لا نكتفي بإصلاح العطل، بل نزودك بـ{" "}
-                <strong className="text-white">تقرير فني هندسي معتمد</strong> يوثق حالة التسرب وإصلاحه لتقديمه للجهات المختصة.
+                عندما تصلك رسالة بارتفاع فاتورة المياه إلى مبالغ باهظة، فإن
+                السبب الحقيقي هو وجود تسرب خفي يعمل على مدار 24 ساعة (غالباً في
+                الخزان الأرضي أو العوامة أو الشبكة المدفونة). نحن لا نكتفي
+                بإصلاح العطل، بل نزودك بـ{" "}
+                <strong className="text-white">تقرير فني هندسي معتمد</strong>{" "}
+                يوثق حالة التسرب وإصلاحه لتقديمه للجهات المختصة.
               </p>
 
               <div className="bg-[#061124] border-r-4 border-[#00BFFF] p-5 rounded-2xl space-y-2">
-                <h3 className="font-bold text-[#00BFFF] text-base">ماذا يتضمن تقريرنا الفني؟</h3>
+                <h3 className="font-bold text-[#00BFFF] text-base">
+                  ماذا يتضمن تقريرنا الفني؟
+                </h3>
                 <ul className="space-y-1.5 text-xs sm:text-sm text-gray-300">
-                  <li>• قراءات أجهزة الفحص الرقمية ومعدل الفقد قبل وبعد الإصلاح.</li>
-                  <li>• توصيف دقيق لمكان الكسر أو الشرخ في الخزان أو الأنابيب.</li>
-                  <li>• بيان بالمواد المستخدمة في العزل والإصلاح مع ختم الشركة الرسمي.</li>
+                  <li>
+                    • قراءات أجهزة الفحص الرقمية ومعدل الفقد قبل وبعد الإصلاح.
+                  </li>
+                  <li>
+                    • توصيف دقيق لمكان الكسر أو الشرخ في الخزان أو الأنابيب.
+                  </li>
+                  <li>
+                    • بيان بالمواد المستخدمة في العزل والإصلاح مع ختم الشركة
+                    الرسمي.
+                  </li>
                 </ul>
               </div>
 
@@ -1298,9 +1492,13 @@ export default function WaterLeakDetectionPage() {
                       <span className="bg-[#D4AF37] text-[#030b1c] text-xs font-black px-3 py-1 rounded-lg">
                         {item.step}
                       </span>
-                      <span className="text-2xl font-black text-gray-700">0{idx + 1}</span>
+                      <span className="text-2xl font-black text-gray-700">
+                        0{idx + 1}
+                      </span>
                     </div>
-                    <h3 className="text-xl font-extrabold text-white mb-3">{item.title}</h3>
+                    <h3 className="text-xl font-extrabold text-white mb-3">
+                      {item.title}
+                    </h3>
                     <p className="text-gray-300 text-sm leading-relaxed mb-4">
                       {item.description}
                     </p>
@@ -1332,26 +1530,40 @@ export default function WaterLeakDetectionPage() {
                   كيف نصلح التسربات بأقل تدخل جراحي ودون تشويه سيراميك منزلك؟
                 </h2>
                 <p className="text-gray-300 text-base leading-relaxed">
-                  يخشى الكثير من العملاء أن يؤدي إصلاح التسرب إلى تدمير أرضيات وجدران الحمام أو الحوش بالكامل. في{" "}
-                  <strong className="text-[#D4AF37]">شركة أساس الأمن الخليجي</strong> نتبع منهجية دقيقة تنقسم إلى مسارين حسب نتيجة الفحص الإلكتروني:
+                  يخشى الكثير من العملاء أن يؤدي إصلاح التسرب إلى تدمير أرضيات
+                  وجدران الحمام أو الحوش بالكامل. في{" "}
+                  <strong className="text-[#D4AF37]">
+                    شركة أساس الأمن الخليجي
+                  </strong>{" "}
+                  نتبع منهجية دقيقة تنقسم إلى مسارين حسب نتيجة الفحص الإلكتروني:
                 </p>
 
                 <div className="space-y-4">
                   <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30">
                     <h3 className="text-lg font-extrabold text-[#00BFFF] mb-2">
-                      المسار الأول: إذا كان التسرب من فواصل البلاط والصفايات (إصلاح بدون أي تكسير 100%)
+                      المسار الأول: إذا كان التسرب من فواصل البلاط والصفايات
+                      (إصلاح بدون أي تكسير 100%)
                     </h3>
                     <p className="text-gray-300 text-sm leading-relaxed">
-                      نقوم بتفريغ الترويبة التالفة بالكامل بالصاروخ الدقيق، وتنظيف الفواصل، ثم حقنها بمادة الإيبوكسي العازل المائي (Epoxy Grout) المقاوم للأحماض والمنظفات، مع عزل رقبة الصفاية وكرسي الحمام بمواد بوليمرية مرنة تمنع نفاذ قطرة ماء واحدة تحت البلاط.
+                      نقوم بتفريغ الترويبة التالفة بالكامل بالصاروخ الدقيق،
+                      وتنظيف الفواصل، ثم حقنها بمادة الإيبوكسي العازل المائي
+                      (Epoxy Grout) المقاوم للأحماض والمنظفات، مع عزل رقبة
+                      الصفاية وكرسي الحمام بمواد بوليمرية مرنة تمنع نفاذ قطرة
+                      ماء واحدة تحت البلاط.
                     </p>
                   </div>
 
                   <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#D4AF37]/40">
                     <h3 className="text-lg font-extrabold text-[#D4AF37] mb-2">
-                      المسار الثاني: إذا كان التسرب كسراً في ماسورة التغذية (إصلاح في نطاق بلاطة واحدة)
+                      المسار الثاني: إذا كان التسرب كسراً في ماسورة التغذية
+                      (إصلاح في نطاق بلاطة واحدة)
                     </h3>
                     <p className="text-gray-300 text-sm leading-relaxed">
-                      يحدد جهاز الأكوافون نقطة الكسر بدقة السنتيمتر. يقوم الفني بخلع البلاطة التي تقع فوق الكسر مباشرة فقط، ثم قص الوصلة المتضررة ولحام وصلة حرارية ألمانية أصلية، واختبارها بالضغط العالي، ثم تطبيق عزل مائي وإعادة تركيب البلاطة بتشطيب نظيف.
+                      يحدد جهاز الأكوافون نقطة الكسر بدقة السنتيمتر. يقوم الفني
+                      بخلع البلاطة التي تقع فوق الكسر مباشرة فقط، ثم قص الوصلة
+                      المتضررة ولحام وصلة حرارية ألمانية أصلية، واختبارها بالضغط
+                      العالي، ثم تطبيق عزل مائي وإعادة تركيب البلاطة بتشطيب
+                      نظيف.
                     </p>
                   </div>
                 </div>
@@ -1390,10 +1602,12 @@ export default function WaterLeakDetectionPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              سيارات فحص التسربات جاهزة في <span className="text-[#D4AF37]">كافة أحياء الخرج</span>
+              سيارات فحص التسربات جاهزة في{" "}
+              <span className="text-[#D4AF37]">كافة أحياء الخرج</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              أينما كان موقعك في السيح أو المراكز التابعة للخرج، تصلك ورشة الفحص المتنقلة خلال دقائق
+              أينما كان موقعك في السيح أو المراكز التابعة للخرج، تصلك ورشة الفحص
+              المتنقلة خلال دقائق
             </p>
           </div>
 
@@ -1421,8 +1635,12 @@ export default function WaterLeakDetectionPage() {
               >
                 <MapPin className="w-5 h-5 text-[#D4AF37] flex-shrink-0" />
                 <div>
-                  <span className="font-bold text-white text-sm block">{hood}</span>
-                  <span className="text-[11px] text-[#00BFFF]">فحص فوري 24/7</span>
+                  <span className="font-bold text-white text-sm block">
+                    {hood}
+                  </span>
+                  <span className="text-[11px] text-[#00BFFF]">
+                    فحص فوري 24/7
+                  </span>
                 </div>
               </div>
             ))}
@@ -1440,10 +1658,12 @@ export default function WaterLeakDetectionPage() {
               موسوعة الأسئلة والأجوبة
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              الأسئلة الشائعة حول <span className="text-[#D4AF37]">كشف تسربات المياه</span>
+              الأسئلة الشائعة حول{" "}
+              <span className="text-[#D4AF37]">كشف تسربات المياه</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              إجابات هندسية ووافية على أكثر الاستفسارات التي يطرحها عملاؤنا في محافظة الخرج
+              إجابات هندسية ووافية على أكثر الاستفسارات التي يطرحها عملاؤنا في
+              محافظة الخرج
             </p>
           </div>
 
@@ -1515,11 +1735,17 @@ export default function WaterLeakDetectionPage() {
               </span>
 
               <h2 className="text-3xl sm:text-5xl font-extrabold text-white mb-6 leading-tight">
-                أوقف نزيف المياه مع شركة فحص منازل بالخرج واحمِ عقارك من التصدعات              </h2>
+                أوقف نزيف المياه مع شركة فحص منازل بالخرج واحمِ عقارك من
+                التصدعات{" "}
+              </h2>
 
               <p className="text-gray-300 text-lg sm:text-xl mb-10 leading-relaxed">
-                كل يوم يتأخر فيه كشف التسرب يعني المزيد من الهدر المائي وارتفاع الفاتورة وتضرر الخرسانة. تواصل الآن مع مهندسي{" "}
-                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> ليصلك فريق الفحص الإلكتروني فوراً.
+                كل يوم يتأخر فيه كشف التسرب يعني المزيد من الهدر المائي وارتفاع
+                الفاتورة وتضرر الخرسانة. تواصل الآن مع مهندسي{" "}
+                <span className="text-[#D4AF37] font-bold">
+                  شركة أساس الأمن الخليجي
+                </span>{" "}
+                ليصلك فريق الفحص الإلكتروني فوراً.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
@@ -1544,7 +1770,9 @@ export default function WaterLeakDetectionPage() {
 
               {/* Quick Links to Complementary Services */}
               <div className="mt-12 pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
-                <span className="text-gray-400 font-bold">خدمات مكملة قد تهمك:</span>
+                <span className="text-gray-400 font-bold">
+                  خدمات مكملة قد تهمك:
+                </span>
                 <Link
                   href="/services/roof-insulation"
                   className="text-[#00BFFF] hover:text-[#D4AF37] underline"
