@@ -206,17 +206,17 @@ export default function Header() {
               >
                 رقم سباك قريب من موقعك
               </Link>
-              <div className="relative group h-24 flex items-center">
+              <div className="relative group flex items-center shrink-0">
                 <button
                   type="button"
                   title="إثباتات من أعمالنا"
-                  className="text-white group-hover:text-[#D4AF37] font-bold text-lg transition-colors flex items-center gap-1"
+                  className="inline-flex items-center gap-1.5 whitespace-nowrap text-white group-hover:text-[#D4AF37] font-bold text-sm xl:text-base transition-colors py-2"
                 >
-                  إثباتات من أعمالنا
-                  <ChevronDown className="w-4 h-4 transition-transform group-hover:rotate-180" />
+                  <span>إثباتات من أعمالنا</span>
+                  <ChevronDown className="w-4 h-4 shrink-0 transition-transform group-hover:rotate-180" />
                 </button>
 
-                <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 absolute top-full right-0 w-72 bg-[#061124] border border-[#00BFFF]/30 rounded-xl p-2 shadow-2xl transition-all duration-200 z-50">
+                <div className="invisible opacity-0 group-hover:visible group-hover:opacity-100 absolute top-full right-0 mt-1 w-72 bg-[#061124] border border-[#00BFFF]/30 rounded-xl p-2 shadow-2xl transition-all duration-200 z-50">
                   {proofLinks.map((item) => (
                     <Link
                       key={item.slug}
