@@ -83,6 +83,30 @@ export default function WaterLeakLandingPage() {
         </div>
       </section>
 
+      {/* قسم فيديو إثبات العمل */}
+      <section className="py-12 px-4 max-w-4xl mx-auto">
+        <div className="text-center mb-6">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#07192d] mb-2">
+            فيديو توثيقي من موقع العمل
+          </h2>
+          <p className="text-slate-600 text-base md:text-lg">
+            شاهد خطوات فحص وتحديد مكان التسريب بدقة ومعالجته بدون تكسير عشوائي
+          </p>
+        </div>
+
+        <div className="rounded-2xl overflow-hidden border-2 border-[#0ea5e9]/30 shadow-xl bg-black">
+          <video
+            src="/case-study.mp4"
+            controls
+            playsInline
+            preload="metadata"
+            className="w-full max-h-[550px] object-contain mx-auto"
+          >
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+      </section>
+
       {/* قسم خطوات تنفيذ الكشف والمعالجة */}
       <section className="max-w-5xl mx-auto py-16 px-4">
         <div className="text-center max-w-2xl mx-auto mb-12">
