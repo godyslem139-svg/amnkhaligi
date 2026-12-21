@@ -9,35 +9,109 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const mainLinks = [
-    { name: "الرئيسية", slug: "/", title: "الصفحة الرئيسية لشركة أساس الأمن الخليجي" },
-    { name: "أعمالنا", slug: "/portfolio", title: "سابقة أعمالنا في العزل وكشف التسربات بالخرج" },
-    { name: "المقالات", slug: "/blog", title: "مقالات ومدونة شركة أساس الأمن الخليجي" },
-    { name: "من نحن", slug: "/about", title: "من نحن - تعرف على شركة أساس الأمن الخليجي" },
-    { name: "تواصل معنا", slug: "/contact", title: "تواصل مع شركة أساس الأمن الخليجي بالخرج" },
-    { name: "تعانى من ضعف المياه", slug: "/water-pressure-and-pipes", title: "علاج ضعف المياه من مواسير الخزان" },
-    { name: "رقم سباك قريب منك", slug: "/plumber-number-near-my-location", title: "رقم سباك قريب من موقعك في الخرج" },
-    { name: "إثباتات من أعمالنا", slug: "/water-leak-detection-case-study", title: "إثباتات من أعمالنا في كشف تسربات المياه بالخرج" }
+    {
+      name: "الرئيسية",
+      slug: "/",
+      title: "الصفحة الرئيسية لشركة أساس الأمن الخليجي",
+    },
+    {
+      name: "أعمالنا",
+      slug: "/portfolio",
+      title: "سابقة أعمالنا في العزل وكشف التسربات بالخرج",
+    },
+    {
+      name: "المقالات",
+      slug: "/blog",
+      title: "مقالات ومدونة شركة أساس الأمن الخليجي",
+    },
+    {
+      name: "من نحن",
+      slug: "/about",
+      title: "من نحن - تعرف على شركة أساس الأمن الخليجي",
+    },
+    {
+      name: "تواصل معنا",
+      slug: "/contact",
+      title: "تواصل مع شركة أساس الأمن الخليجي بالخرج",
+    },
+    {
+      name: "تعانى من ضعف المياه",
+      slug: "/water-pressure-and-pipes",
+      title: "علاج ضعف المياه من مواسير الخزان",
+    },
+    {
+      name: "رقم سباك قريب منك",
+      slug: "/plumber-number-near-my-location",
+      title: "رقم سباك قريب من موقعك في الخرج",
+    },
+    {
+      name: "إثباتات من أعمالنا",
+      slug: "/water-leak-detection-case-study",
+      title: "إثباتات من أعمالنا في كشف تسربات المياه بالخرج",
+    },
   ];
 
   const servicesLinks = [
-    { name: "كشف تسربات المياه", slug: "/services/water-leak-detection", title: "خدمة كشف تسربات المياه بالخرج بدون تكسير" },
-    { name: "ترميم وبناء", slug: "/services/restoration-and-construction", title: "خدمة ترميم وبناء وصيانة المباني بالخرج" },
-    { name: "تسليك مجاري", slug: "/services/sewage-clearing", title: "خدمة تسليك مجاري بالضغط في الخرج" },
-    { name: "عزل أسطح", slug: "/services/roof-insulation", title: "خدمة عزل أسطح مائي وحراري وفوم بالخرج" },
-    { name: "رش مبيدات", slug: "/services/pest-control", title: "خدمة رش مبيدات ومكافحة حشرات بالخرج" },
-    { name: "غسيل مكيفات", slug: "/services/ac-washing", title: "خدمة غسيل وصيانة مكيفات بالخرج" },
-    { name: "غسيل خزانات", slug: "/services/tank-cleaning", title: "خدمة غسيل وتعقيم وعزل خزانات بالخرج" },
-    { name: "غسيل سجاد ومجالس", slug: "/services/carpet-and-majlis-cleaning", title: "خدمة غسيل سجاد ومجالس وكنب بالبخار بالخرج" },
-    { name: "تنظيف أفران", slug: "/services/oven-cleaning", title: "خدمة تنظيف وصيانة أفران الغاز والكهرباء بالخرج" },
+    {
+      name: "كشف تسربات المياه",
+      slug: "/services/water-leak-detection",
+      title: "خدمة كشف تسربات المياه بالخرج بدون تكسير",
+    },
+    {
+      name: "ترميم وبناء",
+      slug: "/services/restoration-and-construction",
+      title: "خدمة ترميم وبناء وصيانة المباني بالخرج",
+    },
+    {
+      name: "تسليك مجاري",
+      slug: "/services/sewage-clearing",
+      title: "خدمة تسليك مجاري بالضغط في الخرج",
+    },
+    {
+      name: "عزل أسطح",
+      slug: "/services/roof-insulation",
+      title: "خدمة عزل أسطح مائي وحراري وفوم بالخرج",
+    },
+    {
+      name: "رش مبيدات",
+      slug: "/services/pest-control",
+      title: "خدمة رش مبيدات ومكافحة حشرات بالخرج",
+    },
+    {
+      name: "غسيل مكيفات",
+      slug: "/services/ac-washing",
+      title: "خدمة غسيل وصيانة مكيفات بالخرج",
+    },
+    {
+      name: "غسيل خزانات",
+      slug: "/services/tank-cleaning",
+      title: "خدمة غسيل وتعقيم وعزل خزانات بالخرج",
+    },
+    {
+      name: "غسيل سجاد ومجالس",
+      slug: "/services/carpet-and-majlis-cleaning",
+      title: "خدمة غسيل سجاد ومجالس وكنب بالبخار بالخرج",
+    },
+    {
+      name: "تنظيف أفران",
+      slug: "/services/oven-cleaning",
+      title: "خدمة تنظيف وصيانة أفران الغاز والكهرباء بالخرج",
+    },
   ];
 
   return (
-    <header className="bg-[#030b1c] border-b-2 border-[#00BFFF] sticky top-0 z-50 w-full" dir="rtl">
+    <header
+      className="bg-[#030b1c] border-b-2 border-[#00BFFF] sticky top-0 z-50 w-full"
+      dir="rtl"
+    >
       <div className="container mx-auto px-4 lg:px-8">
         <div className="flex items-center justify-between h-24 relative z-50 bg-[#030b1c]">
-          
           <div className="flex items-center gap-10">
-            <Link href="/" title="الصفحة الرئيسية لشركة أساس الأمن الخليجي" className="flex-shrink-0">
+            <Link
+              href="/"
+              title="الصفحة الرئيسية لشركة أساس الأمن الخليجي"
+              className="flex-shrink-0"
+            >
               <Image
                 src="/logo.png"
                 alt="شعار شركة أساس الأمن الخليجي"
@@ -50,14 +124,23 @@ export default function Header() {
             </Link>
 
             <nav className="hidden lg:flex items-center gap-8">
-              <Link href="/" title="الصفحة الرئيسية لشركة أساس الأمن الخليجي" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">الرئيسية</Link>
-              
+              <Link
+                href="/"
+                title="الصفحة الرئيسية لشركة أساس الأمن الخليجي"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                الرئيسية
+              </Link>
+
               <div className="relative group h-24 flex items-center">
-                <button title="قائمة خدماتنا الاحترافية" className="text-white group-hover:text-[#D4AF37] font-bold text-lg transition-colors flex items-center gap-1">
+                <button
+                  title="قائمة خدماتنا الاحترافية"
+                  className="text-white group-hover:text-[#D4AF37] font-bold text-lg transition-colors flex items-center gap-1"
+                >
                   خدماتنا
                   <ChevronDown className="w-4 h-4 transition-transform group-hover:rotate-180" />
                 </button>
-                
+
                 <div className="absolute top-full right-0 w-64 bg-[#061124] border border-[#00BFFF]/30 border-t-2 border-t-[#D4AF37] rounded-b-xl shadow-[0_15px_40px_rgba(0,0,0,0.8)] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col py-2 overflow-hidden">
                   {servicesLinks.map((service, index) => (
                     <Link
@@ -73,12 +156,55 @@ export default function Header() {
                 </div>
               </div>
 
-              <Link href="/portfolio" title="سابقة أعمالنا في العزل وكشف التسربات بالخرج" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">أعمالنا</Link>
-              <Link href="/blog" title="مقالات ومدونة شركة أساس الأمن الخليجي" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">المقالات</Link>
-              <Link href="/about" title="من نحن - تعرف على شركة أساس الأمن الخليجي" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">من نحن</Link>
-              <Link href="/contact" title="تواصل مع شركة أساس الأمن الخليجي بالخرج" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">تواصل معنا</Link>
-              <Link href="/water-pressure-and-pipes" title="علاج انسداد مواسير حاد واختبار السريان" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">معالجة ضعف دفع مياه الخزان</Link>
-              <Link href="/plumber-number-near-my-location" title="لتدخل الفوري" className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors">رقم سباك قريب من موقعك</Link>
+              <Link
+                href="/portfolio"
+                title="سابقة أعمالنا في العزل وكشف التسربات بالخرج"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                أعمالنا
+              </Link>
+              <Link
+                href="/blog"
+                title="مقالات ومدونة شركة أساس الأمن الخليجي"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                المقالات
+              </Link>
+              <Link
+                href="/about"
+                title="من نحن - تعرف على شركة أساس الأمن الخليجي"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                من نحن
+              </Link>
+              <Link
+                href="/contact"
+                title="تواصل مع شركة أساس الأمن الخليجي بالخرج"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                تواصل معنا
+              </Link>
+              <Link
+                href="/water-pressure-and-pipes"
+                title="علاج انسداد مواسير حاد واختبار السريان"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                معالجة ضعف دفع مياه الخزان
+              </Link>
+              <Link
+                href="/plumber-number-near-my-location"
+                title="لتدخل الفوري"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                رقم سباك قريب من موقعك
+              </Link>
+              <Link
+                href="/water-leak-detection-case-study"
+                title="إثباتات من أعمالنا في كشف تسربات المياه بالخرج"
+                className="text-white hover:text-[#D4AF37] font-bold text-lg transition-colors"
+              >
+                إثباتات من أعمالنا
+              </Link>
             </nav>
           </div>
 
@@ -111,13 +237,17 @@ export default function Header() {
               title={isMenuOpen ? "إغلاق القائمة" : "فتح القائمة"}
               className="lg:hidden flex items-center justify-center w-12 h-12 rounded-lg bg-[#00BFFF]/10 border border-[#00BFFF] text-[#00BFFF] hover:border-[#D4AF37] hover:text-[#D4AF37] transition-all duration-300"
             >
-              {isMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
+              {isMenuOpen ? (
+                <X className="w-7 h-7" />
+              ) : (
+                <Menu className="w-7 h-7" />
+              )}
             </button>
           </div>
         </div>
       </div>
 
-      <div 
+      <div
         className={`lg:hidden absolute top-full left-0 w-full bg-[#061124] border-b-4 border-[#D4AF37] shadow-[0_20px_40px_rgba(0,0,0,0.7)] transition-all duration-500 ease-in-out overflow-hidden z-40 ${
           isMenuOpen ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0"
         }`}
