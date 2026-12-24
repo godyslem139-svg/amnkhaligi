@@ -19,6 +19,25 @@ export const metadata: Metadata = {
     "شاهد كيف عالجنا سطح أبو عمار بعد تشقق العزل القديم بالكامل: إزالة، صنفرة، جروت، و3 وجوه عزل أسمنتي وأكرلك مطاطي بأعلى جودة. اتصل الآن: 0501206816",
 };
 
+const videoSchema = {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  name: "أبو عمار أنقذ سطحه قبل المطر! | عزل أسطح أسمنتي وأكرلك",
+  description:
+    "تم إزالة العزل الرول الأسود التالف بالكامل وتم التنظيف بالصنفرة عن طريق الصاروخ وغسيل السطح بضغط المياه وتسكير الفتحات والتشققات بمادة الجروت مخصصة للشقوق وعزل ثلاث وجوه عزل أسمنتي مع طبقة الشاش ووضع وجه أخير أكرلك مطاطي.",
+  thumbnailUrl: ["https://amnkhaligi.com/images/roof-video-poster.webp"],
+  uploadDate: "2026-12-24T00:00:00+03:00",
+  duration: "PT1M41S",
+  contentUrl: "https://amnkhaligi.com/abu-ammar-roof.mp4",
+  embedUrl: "https://amnkhaligi.com/proofs/abu-ammar-roof",
+  publisher: {
+    "@type": "Organization",
+    name: "شركة أساس الأمن الخليجي",
+    url: "https://amnkhaligi.com",
+    telephone: "+966501206816",
+  },
+};
+
 const executionSteps = [
   {
     id: 1,
@@ -98,6 +117,10 @@ export default function AbuAmmarRoofPage() {
       dir="rtl"
       className="min-h-screen bg-[#080d1a] text-white font-sans selection:bg-[#eab308] selection:text-[#080d1a]"
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }}
+      />
       {/* 1. Hero Section (Hook) */}
       <section className="relative overflow-hidden border-b border-cyan-500/20 pt-24 pb-16 lg:pt-32 lg:pb-24">
         {/* Glow background matching brand identity */}
