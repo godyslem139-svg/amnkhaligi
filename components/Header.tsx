@@ -57,6 +57,11 @@ export default function Header() {
       slug: "/tank-cleaning-epoxy-stages",
       title: "دراسة حالة تنظيف وعزل الخزان بالإيبوكسي بالخرج",
     },
+    {
+      name: "دراسة حالة عزل اسطح (إزالة وعزل أسمنتي وأكرلك)",
+      slug: "/proofs/abu-ammar-roof",
+      title: "أبو عمار أنقذ سطحه قبل المطر! | عزل أسطح أسمنتي وأكرلك",
+    },
   ];
 
   const servicesLinks = [
