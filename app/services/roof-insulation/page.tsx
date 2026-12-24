@@ -10,6 +10,8 @@ import {
   CheckCircle2,
   AlertTriangle,
   Wrench,
+  ArrowUpLeft,
+  PlayCircle,
   Layers,
   Compass,
   Clock,
@@ -51,7 +53,8 @@ interface InsulationSystem {
   name: string;
   scientificName: string;
   categoryBadge: string;
-  insulationFunction: "عزل مزدوج (مائي + حراري)" | "عزل مائي فائق" | "عزل حراري عاكس";
+  insulationFunction:
+    "عزل مزدوج (مائي + حراري)" | "عزل مائي فائق" | "عزل حراري عاكس";
   thermalConductivity: string;
   densityOrThickness: string;
   waterResistance: string;
@@ -68,7 +71,10 @@ interface RoofSurfaceType {
   id: string;
   title: string;
   structureType: string;
-  vulnerabilityLevel: "حرجة جداً للحرارة والأمطار" | "عالية لتسربات الفواصل" | "عالية للصدأ والحرارة";
+  vulnerabilityLevel:
+    | "حرجة جداً للحرارة والأمطار"
+    | "عالية لتسربات الفواصل"
+    | "عالية للصدأ والحرارة";
   vulnerabilityColor: string;
   commonDefects: string[];
   recommendedSystem: string;
@@ -159,7 +165,8 @@ const INSULATION_SYSTEMS_DB: InsulationSystem[] = [
   {
     id: "bitumen-membranes",
     name: "العزل المائي بالرولات البيتومينية والـ PVC المسلح",
-    scientificName: "APP / SBS Modified Bituminous & PVC Waterproofing Membranes",
+    scientificName:
+      "APP / SBS Modified Bituminous & PVC Waterproofing Membranes",
     categoryBadge: "العزل المائي الكلاسيكي المعتمد",
     insulationFunction: "عزل مائي فائق",
     thermalConductivity: "يُدمج مع ألواح الجفالي (Polystyrene) للعزل الحراري",
@@ -190,7 +197,8 @@ const INSULATION_SYSTEMS_DB: InsulationSystem[] = [
   {
     id: "acrylic-elastomeric",
     name: "العزل المطاطي الأكريليكي والإيبوكسي للأسطح المبلطة",
-    scientificName: "Elastomeric UV Reflective Acrylic & Polyurethane Liquid Membrane",
+    scientificName:
+      "Elastomeric UV Reflective Acrylic & Polyurethane Liquid Membrane",
     categoryBadge: "عزل الأسطح المبلطة بدون تكسير",
     insulationFunction: "عزل مائي فائق",
     thermalConductivity: "عاكس لأشعة الشمس بنسبة 85% (Solar Reflectance)",
@@ -263,7 +271,8 @@ const ROOF_SURFACE_DIAGNOSTICS: RoofSurfaceType[] = [
       "تشرب مياه الأمطار عبر الشروخ الشعرية ومسام الخرسانة ووصولها لحديد التسليح.",
       "تجمع برك مياه حول المزاريب بسبب عدم انتظام الميول.",
     ],
-    recommendedSystem: "عزل الفوم البولي يوريثان (كثافة 45 كجم) + طبقة حماية الأكريليك UV",
+    recommendedSystem:
+      "عزل الفوم البولي يوريثان (كثافة 45 كجم) + طبقة حماية الأكريليك UV",
     recommendedThickness: "سماكة 3 سم إلى 5 سم حسب اشتراط كود البناء",
     preparationSteps: [
       "كنس وغسيل السطح بالماء المضغوط وإزالة زوائد الخرسانة.",
@@ -284,14 +293,16 @@ const ROOF_SURFACE_DIAGNOSTICS: RoofSurfaceType[] = [
       "تسرب مياه الأمطار والغسيل إلى طبقة الرمل تحت البلاط واحتباسها لعدة أشهر.",
       "ظهور رطوبة وتقشر دهانات وتصدعات في سقف الدور الأسفل.",
     ],
-    recommendedSystem: "العزل الأكريليكي المطاطي المسلح بالفايبر جلاس (أو رش الفوم فوق البلاط)",
+    recommendedSystem:
+      "العزل الأكريليكي المطاطي المسلح بالفايبر جلاس (أو رش الفوم فوق البلاط)",
     recommendedThickness: "4 طبقات متعامدة مع شبك تسليح فايبر جلاس كامل",
     preparationSteps: [
       "تفريغ كافة فواصل البلاط بالصاروخ وتنظيفها بالشفط والهواء المضغوط.",
       "حقن الفواصل والشروخ بمعجون البولي يوريثان المرن وتثبيت البلاط المتخلخل.",
       "طلاء البرايمر الإيبوكسي ثم تطبيق طبقات العزل المطاطي وشبك التسليح.",
     ],
-    expectedEnergySaving: "إيقاف التسرب 100% بدون تكسير البلاط + خفض حرارة السطح بـ 12 درجة",
+    expectedEnergySaving:
+      "إيقاف التسرب 100% بدون تكسير البلاط + خفض حرارة السطح بـ 12 درجة",
     warranty: "8 إلى 10 سنوات ضمان رسمي",
   },
   {
@@ -305,14 +316,16 @@ const ROOF_SURFACE_DIAGNOSTICS: RoofSurfaceType[] = [
       "تسرب مياه الأمطار من مناطق مسامير التثبيت وفواصل تراكب ألواح الصاج.",
       "صدأ وتآكل ألواح الشنكو وإصدار أصوات مزعجة جداً مع الرياح والأمطار.",
     ],
-    recommendedSystem: "رش الفوم البولي يوريثان عالي الكثافة مباشرة فوق ألواح الشنكو",
+    recommendedSystem:
+      "رش الفوم البولي يوريثان عالي الكثافة مباشرة فوق ألواح الشنكو",
     recommendedThickness: "سماكة 3 سم إلى 4 سم مع تغليف كامل للمسامير والفواصل",
     preparationSteps: [
       "غسيل ألواح الشنكو وإزالة الأتربة والصدأ السطحي وتثبيت الألواح المرتخية.",
       "معالجة الفتحات الكبيرة والفواصل بين الألواح.",
       "رش طبقة الفوم البولي يوريثان التي تلتصق بالمعدن بقوة فائقة وتلغي الفواصل تماماً، ثم دهان الأكريليك.",
     ],
-    expectedEnergySaving: "عزل حراري ومائي وصوتي مذهل يخفض الحرارة بأكثر من 18 درجة مئوية",
+    expectedEnergySaving:
+      "عزل حراري ومائي وصوتي مذهل يخفض الحرارة بأكثر من 18 درجة مئوية",
     warranty: "10 سنوات ضمان ضد التسرب والتقشر",
   },
 ];
@@ -323,35 +336,46 @@ const ROOF_LAYERS_CROSS_SECTION: RoofLayerCrossSection[] = [
     title: "الطبقة التأسيسية: تنظيف ومعالجة البلاطة الخرسانية ورقبة الزجاجة",
     technicalSpec: "معالجة الشروخ + زاوية ميول 45° عند السترة",
     materialUsed: "مونة بوليمرية مسلحة + برايمر تأسيسي مانع للغبار",
-    engineeringFunction: "تهيئة سطح نظيف وجاف تماماً لضمان التصاق كيميائي وميكانيكي بنسبة 100%.",
-    qualityCheckNote: "يتم قياس رطوبة الخرسانة بجهاز Protimeter للتأكد من عدم حبس أي رطوبة.",
+    engineeringFunction:
+      "تهيئة سطح نظيف وجاف تماماً لضمان التصاق كيميائي وميكانيكي بنسبة 100%.",
+    qualityCheckNote:
+      "يتم قياس رطوبة الخرسانة بجهاز Protimeter للتأكد من عدم حبس أي رطوبة.",
     badgeColor: "border-gray-500 text-gray-300",
   },
   {
     layerOrder: 2,
-    title: "طبقة العزل المائي والحراري الرئيسية: الفوم البولي يوريثان (أو البيتومين)",
+    title:
+      "طبقة العزل المائي والحراري الرئيسية: الفوم البولي يوريثان (أو البيتومين)",
     technicalSpec: "كثافة 45 كجم/م³ | سماكة 3 إلى 5 سم بدون فواصل",
     materialUsed: "Closed-Cell Polyurethane Spray Foam (أمريكي/ألماني)",
-    engineeringFunction: "منع نفاذ قطرة ماء واحدة للداخل + قطع الجسر الحراري لأشعة الشمس الصيفية.",
-    qualityCheckNote: "يتم فحص سماكة الفوم وكثافته في كافة نقاط السطح للتأكد من التجانس وعدم وجود ثقوب.",
+    engineeringFunction:
+      "منع نفاذ قطرة ماء واحدة للداخل + قطع الجسر الحراري لأشعة الشمس الصيفية.",
+    qualityCheckNote:
+      "يتم فحص سماكة الفوم وكثافته في كافة نقاط السطح للتأكد من التجانس وعدم وجود ثقوب.",
     badgeColor: "border-[#D4AF37] text-[#D4AF37]",
   },
   {
     layerOrder: 3,
-    title: "طبقة الدرع الواقي: طلاء الأكريليك المطاطي المقاوم للأشعة (UV TopCoat)",
+    title:
+      "طبقة الدرع الواقي: طلاء الأكريليك المطاطي المقاوم للأشعة (UV TopCoat)",
     technicalSpec: "سماكة 400 - 600 ميكرون (وجهين متعامدين)",
     materialUsed: "Elastomeric UV Acrylic Coating",
-    engineeringFunction: "حماية طبقة الفوم من التآكل بفعل أشعة الشمس فوق البنفسجية وعكس الإشعاع الحراري.",
-    qualityCheckNote: "تُطبق بعد جفاف الفوم تماماً مع الصعود على جدار السترة بارتفاع 20-30 سم.",
+    engineeringFunction:
+      "حماية طبقة الفوم من التآكل بفعل أشعة الشمس فوق البنفسجية وعكس الإشعاع الحراري.",
+    qualityCheckNote:
+      "تُطبق بعد جفاف الفوم تماماً مع الصعود على جدار السترة بارتفاع 20-30 سم.",
     badgeColor: "border-[#00BFFF] text-[#00BFFF]",
   },
   {
     layerOrder: 4,
-    title: "طبقة الفلترة والحماية الميكانيكية (في الأسطح المعدة للتبليط أو الغمر)",
+    title:
+      "طبقة الفلترة والحماية الميكانيكية (في الأسطح المعدة للتبليط أو الغمر)",
     technicalSpec: "وزن 150 جم/م² + اختبار غمر مائي 48 ساعة",
     materialUsed: "لفائف الجيوتكستايل (Geotextile Felt) غير المنسوجة",
-    engineeringFunction: "حماية العزل أثناء اختبار الغمر بالماء أو عند وضع الدفان والبلاط فوقه.",
-    qualityCheckNote: "لا يتم تسليم السطح للعميل إلا بعد نجاح اختبار الغمر المائي لصفايات المطر.",
+    engineeringFunction:
+      "حماية العزل أثناء اختبار الغمر بالماء أو عند وضع الدفان والبلاط فوقه.",
+    qualityCheckNote:
+      "لا يتم تسليم السطح للعميل إلا بعد نجاح اختبار الغمر المائي لصفايات المطر.",
     badgeColor: "border-emerald-400 text-emerald-400",
   },
 ];
@@ -366,14 +390,16 @@ const SYSTEMS_COMPARISON_TABLE: ComparisonSystemRow[] = [
   },
   {
     criterion: "وجود فواصل أو لحامات",
-    polyurethaneFoam: "قطعة واحدة متصلة تماماً بدون أي فواصل أو لحامات (Seamless)",
+    polyurethaneFoam:
+      "قطعة واحدة متصلة تماماً بدون أي فواصل أو لحامات (Seamless)",
     bitumenRolls: "يحتوي على لحامات تراكب كل 1 متر تتطلب دقة عالية باللهب",
     cementitiousAcrylic: "غشاء متصل يغطي الفواصل مع شبك الفايبر جلاس",
     traditionalTiles: "مئات الفواصل الأسمنتية التي تتشقق مع الشمس",
   },
   {
     criterion: "التوفير في فاتورة الكهرباء",
-    polyurethaneFoam: "يوفر حتى 40% من استهلاك المكيفات (معتمد من شركة الكهرباء)",
+    polyurethaneFoam:
+      "يوفر حتى 40% من استهلاك المكيفات (معتمد من شركة الكهرباء)",
     bitumenRolls: "لا يوفر في الكهرباء إلا إذا أُضيفت له ألواح عزل حراري",
     cementitiousAcrylic: "يوفر حوالي 15% - 20% بفضل اللون الأبيض العاكس",
     traditionalTiles: "صفر% (يمتص الحرارة ويحبسها في السقف)",
@@ -401,7 +427,8 @@ const SEC_STANDARDS_LIST: SECRequirementItem[] = [
     standardValue: "أقل من 0.30 إلى 0.40 W/m²·K حسب كود البناء السعودي SBC 601",
     ourImplementation:
       "نرش الفوم البولي يوريثان بكثافة حقيقية لا تقل عن 40-45 كجم/م³ وبسماكة 3 إلى 5 سم لتحقيق عزل حراري يفوق المتطلبات القياسية.",
-    clientBenefit: "اجتياز فحص العزل الحراري لشركة الكهرباء وتقليل عمل كومبريسور المكيفات للنصف.",
+    clientBenefit:
+      "اجتياز فحص العزل الحراري لشركة الكهرباء وتقليل عمل كومبريسور المكيفات للنصف.",
   },
   {
     code: "اختبار الغمر المائي (Flood Test)",
@@ -409,12 +436,14 @@ const SEC_STANDARDS_LIST: SECRequirementItem[] = [
     standardValue: "غمر السطح بالماء بارتفاع 5 - 10 سم لمدة 48 ساعة متواصلة",
     ourImplementation:
       "نقوم بسد مزاريب الأمطار بسدادات اختبار خاصة، وملء السطح بالماء ومراقبة السقف السفلي ومستوى المياه للتأكد من العزل بنسبة 100%.",
-    clientBenefit: "استلام شهادة الضمان بعد رؤية نجاح العزل بعينك على أرض الواقع.",
+    clientBenefit:
+      "استلام شهادة الضمان بعد رؤية نجاح العزل بعينك على أرض الواقع.",
   },
   {
     code: "عزل الجسور الحرارية والوزرات",
     title: "تأمين نقاط التقاء السطح بجدران السترة ومواسير السطح",
-    standardValue: "رفع العزل على جدار السترة (Parapet) بارتفاع لا يقل عن 25 سم",
+    standardValue:
+      "رفع العزل على جدار السترة (Parapet) بارتفاع لا يقل عن 25 سم",
     ourImplementation:
       "لا نترك زوايا السطح مكشوفة؛ بل نصعد بالعزل على السترة ونغلف قواعد الخزانات والمكيفات ومخارج السباكة بإحكام تام.",
     clientBenefit: "منع تسرب مياه الأمطار الجانبية من خلف طبقة العزل نهائياً.",
@@ -424,14 +453,22 @@ const SEC_STANDARDS_LIST: SECRequirementItem[] = [
 const KHARJ_ROOF_SECTORS: KharjClimateSector[] = [
   {
     sectorName: "قطاع شمال الخرج (الفلل الجديدة والمباني تحت الإنشاء)",
-    summerPeakTemp: "48°C - 51°C في الظل (أكثر من 68°C على خرسانة السطح المكشوفة)",
+    summerPeakTemp:
+      "48°C - 51°C في الظل (أكثر من 68°C على خرسانة السطح المكشوفة)",
     buildingTypes: "فلل مودرن، دوبلكسات، وملاحق علوية حديثة",
     frequentRoofProblems: [
       "الحاجة لعزل مائي وحراري معتمد قبل التبليط أو كطبقة نهائية.",
       "ارتفاع حرارة غرف النوم في الدور الأول والملحق العلوي.",
       "عزل أسطح الملاحق ومزاريب تصريف السيول والأمطار.",
     ],
-    neighborhoods: ["حي الخزامى", "حي الورود", "حي النهضة", "حي الأندلس", "حي المصيف", "حي العالية"],
+    neighborhoods: [
+      "حي الخزامى",
+      "حي الورود",
+      "حي النهضة",
+      "حي الأندلس",
+      "حي المصيف",
+      "حي العالية",
+    ],
     insulatedRoofsCount: 1950,
   },
   {
@@ -443,7 +480,13 @@ const KHARJ_ROOF_SECTORS: KharjClimateSector[] = [
       "تلف وتقشر طبقات العزل القديمة وحاجتها للتجديد بدون تكسير.",
       "عزل المناطق المحيطة بالخزانات العلوية ووحدات التكييف.",
     ],
-    neighborhoods: ["حي المنتزه", "حي السلام", "حي الخالدية", "حي الفيصلية", "حي المحطة"],
+    neighborhoods: [
+      "حي المنتزه",
+      "حي السلام",
+      "حي الخالدية",
+      "حي الفيصلية",
+      "حي المحطة",
+    ],
     insulatedRoofsCount: 1720,
   },
   {
@@ -455,7 +498,15 @@ const KHARJ_ROOF_SECTORS: KharjClimateSector[] = [
       "حماية أسطح المستودعات والمصانع من الصدأ والتآكل.",
       "عزل مجالس الاستراحات والملاحق الخارجية.",
     ],
-    neighborhoods: ["حي الريان", "حي السعادة", "حي اليرموك", "حي مشرف", "الدلم", "الهياثم", "اليمامة"],
+    neighborhoods: [
+      "حي الريان",
+      "حي السعادة",
+      "حي اليرموك",
+      "حي مشرف",
+      "الدلم",
+      "الهياثم",
+      "اليمامة",
+    ],
     insulatedRoofsCount: 1480,
   },
 ];
@@ -464,21 +515,24 @@ const ROOF_FAQS: RoofFAQ[] = [
   {
     id: 1,
     category: "عزل الفوم البولي يوريثان",
-    question: "لماذا يُعتبر عزل الفوم (البولي يوريثان) أفضل نوع لعزل الأسطح في جو الخرج؟",
+    question:
+      "لماذا يُعتبر عزل الفوم (البولي يوريثان) أفضل نوع لعزل الأسطح في جو الخرج؟",
     answer:
       "لأن جو الخرج يجمع بين حرارة الصيف الحارقة التي تتجاوز 48 مئوية وبين أمطار الشتاء الغزيرة. الفوم البولي يوريثان هو النظام الوحيد الذي يوفر 'عزلاً مزدوجاً' (مائي 100% + حراري فائق) في خطوة واحدة، كما أنه يُرش كطبقة واحدة متصلة بدون أي فواصل أو لحامات، ويغلف المواسير والزوايا، ويوفر حتى 40% من فاتورة الكهرباء.",
   },
   {
     id: 2,
     category: "عزل الأسطح المبلطة",
-    question: "سطح منزلي مبلط ويتسرب منه ماء المطر للدور العلوي، هل يمكن عزله بدون تكسير البلاط؟",
+    question:
+      "سطح منزلي مبلط ويتسرب منه ماء المطر للدور العلوي، هل يمكن عزله بدون تكسير البلاط؟",
     answer:
       "نعم بكل تأكيد؛ لا داعي إطلاقاً لتحمل تكاليف وفوضى تكسير البلاط. نقوم في شركة أساس الأمن الخليجي إما بتطبيق منظومة 'العزل الأكريليكي المطاطي المسلح بشبك الفايبر جلاس' فوق البلاط بعد تفريغ الفواصل وحقنها بالبولي يوريثان، أو برش طبقة الفوم فوق البلاط مباشرة مع طبقة الأكريليك الواقية، وكلا الحلين يوقف التسرب 100% بضمان 10 سنوات.",
   },
   {
     id: 3,
     category: "الكثافة والسماكة",
-    question: "ما هي سماكة وكثافة عزل الفوم المعتمدة التي تنفذونها؟ وكيف أتأكد منها؟",
+    question:
+      "ما هي سماكة وكثافة عزل الفوم المعتمدة التي تنفذونها؟ وكيف أتأكد منها؟",
     answer:
       "المواصفة الهندسية القياسية المعتمدة لدى شركة الكهرباء وكود البناء السعودي هي كثافة تتراوح بين (40 إلى 45 كجم/م³) وبسماكة تبدأ من 3 سم وتصل إلى 5 سم حسب طلب العميل. مهندسنا المشرف يقوم بقياس السماكة أمامك في عدة نقاط من السطح بعد الرش، وتُسجل الكثافة والسماكة رسمياً داخل عقد الضمان.",
   },
@@ -492,7 +546,8 @@ const ROOF_FAQS: RoofFAQ[] = [
   {
     id: 5,
     category: "عزل الشنكو والهناجر",
-    question: "لدي ملحق أو مستودع سقفه 'شنكو' (صاج حديد) حار جداً ويسرب المطر، ما هو الحل؟",
+    question:
+      "لدي ملحق أو مستودع سقفه 'شنكو' (صاج حديد) حار جداً ويسرب المطر، ما هو الحل؟",
     answer:
       "أفضل وأنجح حل لأسقف الشنكو هو رش الفوم البولي يوريثان بسماكة 3 إلى 4 سم مباشرة فوق الصاج. الفوم يلتصق بالمعدن بقوة هائلة، ويغلق كافة فتحات المسامير والفواصل بين الألواح فيمنع تسرب المطر نهائياً، ويحمي الحديد من الصدأ، ويخفض درجة الحرارة داخل المكان بأكثر من 15 إلى 18 درجة مئوية، كما يمنع صوت طقطقة المطر والرياح.",
   },
@@ -511,24 +566,31 @@ const ROOF_FAQS: RoofFAQ[] = [
 
 export default function RoofInsulationPage() {
   // Interactive States
-  const [selectedSystemId, setSelectedSystemId] = useState<string>("polyurethane-foam");
-  const [selectedRoofTypeId, setSelectedRoofTypeId] = useState<string>("concrete-new");
+  const [selectedSystemId, setSelectedSystemId] =
+    useState<string>("polyurethane-foam");
+  const [selectedRoofTypeId, setSelectedRoofTypeId] =
+    useState<string>("concrete-new");
   const [activeLayerOrder, setActiveLayerOrder] = useState<number>(2);
   const [openFaqId, setOpenFaqId] = useState<number | null>(1);
 
   // Interactive Roof Insulation & Energy Savings Calculator States
   const [calcRoofArea, setCalcRoofArea] = useState<number>(180);
-  const [calcCurrentSurface, setCalcCurrentSurface] = useState<string>("سطح خرساني غير مبلط");
+  const [calcCurrentSurface, setCalcCurrentSurface] = useState<string>(
+    "سطح خرساني غير مبلط",
+  );
   const [calcInsulationType, setCalcInsulationType] = useState<string>(
-    "عزل فوم بولي يوريثان (مائي + حراري)"
+    "عزل فوم بولي يوريثان (مائي + حراري)",
   );
   const [calcThicknessCm, setCalcThicknessCm] = useState<number>(3);
-  const [calcMonthlySummerBill, setCalcMonthlySummerBill] = useState<number>(1200);
-  const [calcNeighborhood, setCalcNeighborhood] = useState<string>("حي الخزامى");
+  const [calcMonthlySummerBill, setCalcMonthlySummerBill] =
+    useState<number>(1200);
+  const [calcNeighborhood, setCalcNeighborhood] =
+    useState<string>("حي الخزامى");
 
   // Current Selected Data Objects
   const currentSystem =
-    INSULATION_SYSTEMS_DB.find((s) => s.id === selectedSystemId) || INSULATION_SYSTEMS_DB[0];
+    INSULATION_SYSTEMS_DB.find((s) => s.id === selectedSystemId) ||
+    INSULATION_SYSTEMS_DB[0];
 
   const currentRoofSurface =
     ROOF_SURFACE_DIAGNOSTICS.find((r) => r.id === selectedRoofTypeId) ||
@@ -541,7 +603,9 @@ export default function RoofInsulationPage() {
       : 0.35
     : 0.2;
 
-  const estimatedMonthlySavingSAR = Math.round(calcMonthlySummerBill * savingPercentage);
+  const estimatedMonthlySavingSAR = Math.round(
+    calcMonthlySummerBill * savingPercentage,
+  );
   const estimatedAnnualSavingSAR = estimatedMonthlySavingSAR * 7; // 7 hot months in Al-Kharj
   const estimatedTenYearSavingSAR = estimatedAnnualSavingSAR * 10;
   const executionDays = calcRoofArea <= 250 ? "يوم عمل واحد" : "يومان عمل";
@@ -561,13 +625,15 @@ export default function RoofInsulationPage() {
 
     window.open(
       `https://wa.me/966501206816?text=${encodeURIComponent(message)}`,
-      "_blank"
+      "_blank",
     );
   };
 
   return (
-    <div className="relative min-h-screen bg-transparent text-white overflow-hidden" dir="rtl">
-      
+    <div
+      className="relative min-h-screen bg-transparent text-white overflow-hidden"
+      dir="rtl"
+    >
       {/* =====================================================================
           SECTION 1: THERMAL & WATERPROOFING HERO SECTION (بدون صور)
       ===================================================================== */}
@@ -589,7 +655,9 @@ export default function RoofInsulationPage() {
             <span className="text-[#D4AF37]">/</span>
             <span className="text-gray-300">أنظمة العزل المعتمدة</span>
             <span className="text-[#D4AF37]">/</span>
-            <span className="text-[#D4AF37] font-bold">شركة عزل أسطح بالخرج (فوم ومائي وحراري)</span>
+            <span className="text-[#D4AF37] font-bold">
+              شركة عزل أسطح بالخرج (فوم ومائي وحراري)
+            </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -597,22 +665,29 @@ export default function RoofInsulationPage() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 bg-[#D4AF37]/15 border border-[#D4AF37] text-[#D4AF37] px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold shadow-[0_0_20px_rgba(212,175,55,0.25)]">
                 <ThermometerSnowflake className="w-4 h-4" />
-                <span>عزل معتمد لدى شركة الكهرباء وكود البناء السعودي • ضمان 10 سنوات</span>
+                <span>
+                  عزل معتمد لدى شركة الكهرباء وكود البناء السعودي • ضمان 10
+                  سنوات
+                </span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
-                شركة <span className="text-[#00BFFF]">عزل أسطح</span> بالخرج.. حماية مزدوجة من الأمطار وحرارة الصيف الحارقة
+                شركة <span className="text-[#00BFFF]">عزل أسطح</span> بالخرج..
+                حماية مزدوجة من الأمطار وحرارة الصيف الحارقة
               </h1>
 
               <p className="text-gray-300 text-base sm:text-xl leading-relaxed">
-                احمِ سقف منزلك من تسربات مياه الأمطار وتآكل الحديد، واخفض فاتورة الكهرباء بنسبة تصل إلى{" "}
+                احمِ سقف منزلك من تسربات مياه الأمطار وتآكل الحديد، واخفض فاتورة
+                الكهرباء بنسبة تصل إلى{" "}
                 <strong className="text-[#D4AF37]">40%</strong>. في{" "}
-                <strong className="text-white">شركة أساس الأمن الخليجي</strong> ننفذ أحدث أنظمة{" "}
+                <strong className="text-white">شركة أساس الأمن الخليجي</strong>{" "}
+                ننفذ أحدث أنظمة{" "}
                 <strong className="text-[#00BFFF]">
-                  عزل الفوم البولي يوريثان، الرولات البيتومينية، والعزل المطاطي الأكريليكي للأسطح المبلطة والخرسانية والشنكو
+                  عزل الفوم البولي يوريثان، الرولات البيتومينية، والعزل المطاطي
+                  الأكريليكي للأسطح المبلطة والخرسانية والشنكو
                 </strong>{" "}
-                بمواد ألمانية وأمريكية أصلية مع اختبار الغمر المائي وشهادة ضمان رسمية لمدة{" "}
-                <strong className="text-[#D4AF37]">10 سنوات</strong>.
+                بمواد ألمانية وأمريكية أصلية مع اختبار الغمر المائي وشهادة ضمان
+                رسمية لمدة <strong className="text-[#D4AF37]">10 سنوات</strong>.
               </p>
 
               {/* 4 Core Benefits Grid */}
@@ -622,8 +697,12 @@ export default function RoofInsulationPage() {
                     <Sun className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">عزل حراري يوفر 40% بالكهرباء</h2>
-                    <p className="text-xs text-gray-400">منع انتقال حرارة الشمس للدور العلوي</p>
+                    <h2 className="font-bold text-white text-sm">
+                      عزل حراري يوفر 40% بالكهرباء
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      منع انتقال حرارة الشمس للدور العلوي
+                    </p>
                   </div>
                 </div>
 
@@ -632,8 +711,12 @@ export default function RoofInsulationPage() {
                     <CloudRain className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">عزل مائي 100% بدون فواصل</h2>
-                    <p className="text-xs text-gray-400">حماية مطلقة من سيول وأمطار الشتاء</p>
+                    <h2 className="font-bold text-white text-sm">
+                      عزل مائي 100% بدون فواصل
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      حماية مطلقة من سيول وأمطار الشتاء
+                    </p>
                   </div>
                 </div>
 
@@ -642,8 +725,12 @@ export default function RoofInsulationPage() {
                     <Layers className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">عزل فوق البلاط والشنكو والخرسانة</h2>
-                    <p className="text-xs text-gray-400">حلول مخصصة لكل سطح بدون تكسير</p>
+                    <h2 className="font-bold text-white text-sm">
+                      عزل فوق البلاط والشنكو والخرسانة
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      حلول مخصصة لكل سطح بدون تكسير
+                    </p>
                   </div>
                 </div>
 
@@ -652,8 +739,12 @@ export default function RoofInsulationPage() {
                     <Award className="w-6 h-6" />
                   </div>
                   <div>
-                    <h2 className="font-bold text-white text-sm">ضمان رسمي مختوم 10 سنوات</h2>
-                    <p className="text-xs text-gray-400">شامل المواد والمصنعية والصيانة</p>
+                    <h2 className="font-bold text-white text-sm">
+                      ضمان رسمي مختوم 10 سنوات
+                    </h2>
+                    <p className="text-xs text-gray-400">
+                      شامل المواد والمصنعية والصيانة
+                    </p>
                   </div>
                 </div>
               </div>
@@ -707,8 +798,13 @@ export default function RoofInsulationPage() {
                 {/* Before vs After Temperature Comparison */}
                 <div className="grid grid-cols-2 gap-4 mb-6">
                   <div className="bg-red-950/30 p-4 rounded-2xl border border-red-500/40 text-center">
-                    <span className="text-xs text-gray-300 block mb-1">حرارة خرسانة السطح بدون عزل</span>
-                    <span className="text-3xl font-black text-red-400" dir="ltr">
+                    <span className="text-xs text-gray-300 block mb-1">
+                      حرارة خرسانة السطح بدون عزل
+                    </span>
+                    <span
+                      className="text-3xl font-black text-red-400"
+                      dir="ltr"
+                    >
                       68°C
                     </span>
                     <span className="text-[11px] text-red-300 block mt-1">
@@ -717,8 +813,13 @@ export default function RoofInsulationPage() {
                   </div>
 
                   <div className="bg-emerald-950/30 p-4 rounded-2xl border border-emerald-500/40 text-center">
-                    <span className="text-xs text-gray-300 block mb-1">حرارة السقف بعد عزل الفوم</span>
-                    <span className="text-3xl font-black text-[#00BFFF]" dir="ltr">
+                    <span className="text-xs text-gray-300 block mb-1">
+                      حرارة السقف بعد عزل الفوم
+                    </span>
+                    <span
+                      className="text-3xl font-black text-[#00BFFF]"
+                      dir="ltr"
+                    >
                       26°C
                     </span>
                     <span className="text-[11px] text-emerald-400 block mt-1">
@@ -731,29 +832,117 @@ export default function RoofInsulationPage() {
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-gray-800 space-y-3.5 mb-6 text-xs">
                   <div className="flex items-center justify-between">
                     <span className="text-gray-400">كثافة الفوم القياسية:</span>
-                    <span className="text-[#D4AF37] font-extrabold">40 - 45 كجم / م³ (معتمد)</span>
+                    <span className="text-[#D4AF37] font-extrabold">
+                      40 - 45 كجم / م³ (معتمد)
+                    </span>
                   </div>
                   <div className="flex items-center justify-between border-t border-gray-800 pt-2.5">
-                    <span className="text-gray-400">معامل التوصيل الحراري:</span>
+                    <span className="text-gray-400">
+                      معامل التوصيل الحراري:
+                    </span>
                     <span className="text-[#00BFFF] font-extrabold" dir="ltr">
                       0.022 W/m·K
                     </span>
                   </div>
                   <div className="flex items-center justify-between border-t border-gray-800 pt-2.5">
-                    <span className="text-gray-400">نسبة الخلايا المغلقة (منع الماء):</span>
-                    <span className="text-emerald-400 font-extrabold">&gt; 96% Closed-Cell</span>
+                    <span className="text-gray-400">
+                      نسبة الخلايا المغلقة (منع الماء):
+                    </span>
+                    <span className="text-emerald-400 font-extrabold">
+                      &gt; 96% Closed-Cell
+                    </span>
                   </div>
                   <div className="flex items-center justify-between border-t border-gray-800 pt-2.5">
                     <span className="text-gray-400">طبقة الحماية العلوية:</span>
-                    <span className="text-white font-bold">أكريليك مطاطي مقاوم للـ UV</span>
+                    <span className="text-white font-bold">
+                      أكريليك مطاطي مقاوم للـ UV
+                    </span>
                   </div>
                 </div>
 
                 <div className="text-center">
                   <span className="text-xs text-gray-400">
-                    يتم التنفيذ بأحدث ماكينات الرش الهيدروليكية الأمريكية Graco Reactor
+                    يتم التنفيذ بأحدث ماكينات الرش الهيدروليكية الأمريكية Graco
+                    Reactor
                   </span>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* سكشن إثبات عمل سطح أبو عمار */}
+      <section
+        dir="rtl"
+        aria-labelledby="abu-ammar-proof-heading"
+        className="relative overflow-hidden border-y border-cyan-500/20 bg-[#080d1a] py-16 text-white lg:py-20"
+      >
+        <div className="pointer-events-none absolute -top-20 right-10 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 left-10 h-72 w-72 rounded-full bg-[#eab308]/10 blur-3xl" />
+
+        <div className="container relative mx-auto max-w-6xl px-4">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            {/* العمود الأيمن: الهوك + الوصف + التاب */}
+            <div className="space-y-6 lg:col-span-7">
+              <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/35 bg-cyan-500/10 px-4 py-1.5 text-sm font-medium text-cyan-300">
+                <ShieldCheck className="h-4 w-4" />
+                <span>إثبات عملي من أرض الواقع</span>
+              </div>
+
+              <h2
+                id="abu-ammar-proof-heading"
+                className="text-2xl font-extrabold leading-snug text-white sm:text-4xl"
+              >
+                أبو عمار كلمنا إن العزل القديم اتشقق...{" "}
+                <span className="text-[#eab308]">
+                  وشفنا بعينّا كيف عالجناه من الجذور
+                </span>
+              </h2>
+
+              <div className="rounded-2xl border border-[#eab308]/30 bg-[#0f172a]/90 p-5 shadow-lg">
+                <p className="text-base leading-8 text-gray-100 sm:text-lg">
+                  تم إزالة العزل الرول الأسود التالف بالكامل وتم التنظيف
+                  بالصنفرة عن طريق الصاروخ وغسيل السطح بضغط المياه وتسكير
+                  الفتحات والتشققات بمادة الجروت المخصصة للشقوق وعزل ثلاث وجوه
+                  عزل أسمنتي مع طبقة الشاش ووضع وجه أخير أكرلك مطاطي.
+                </p>
+              </div>
+
+              {/* تاب الانتقال إلى اللاندينج بيدج */}
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <Link
+                  href="/proofs/abu-ammar-roof"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#eab308] px-6 py-3.5 text-base font-bold text-[#080d1a] shadow-lg shadow-yellow-500/20 transition hover:bg-yellow-400"
+                >
+                  <span>فتح صفحة الحالة الكاملة (الخطوات ورأي العميل)</span>
+                  <ArrowUpLeft className="h-5 w-5" />
+                </Link>
+
+                <span className="inline-flex items-center gap-1.5 rounded-xl border border-cyan-400/30 bg-cyan-500/10 px-4 py-3 text-sm font-medium text-cyan-200">
+                  <CheckCircle2 className="h-4 w-4 text-[#eab308]" />
+                  <span>3 وجوه أسمنتي + شاش + أكرلك</span>
+                </span>
+              </div>
+            </div>
+
+            {/* العمود الأيسر: الفيديو الطولي 9:16 */}
+            <div className="flex flex-col items-center lg:col-span-5">
+              <div className="mb-3 inline-flex items-center gap-2 text-sm font-semibold text-cyan-300">
+                <PlayCircle className="h-4 w-4 text-[#eab308]" />
+                <span>فيديو توثيق التنفيذ (9:16)</span>
+              </div>
+
+              <div className="relative aspect-[9/16] w-full max-w-[340px] overflow-hidden rounded-2xl border-2 border-cyan-500/40 bg-[#0f172a] shadow-2xl shadow-cyan-500/15">
+                <video
+                  className="h-full w-full object-cover"
+                  controls
+                  playsInline
+                  preload="metadata"
+                >
+                  <source src="/abu-ammar-roof.mp4" type="video/mp4" />
+                  متصفحك لا يدعم تشغيل الفيديو.
+                </video>
               </div>
             </div>
           </div>
@@ -771,10 +960,12 @@ export default function RoofInsulationPage() {
               تقنيات عزل عالمية معتمدة
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              أنظمة <span className="text-[#D4AF37]">عزل الأسطح</span> الأربعة في شركة أساس الأمن الخليجي
+              أنظمة <span className="text-[#D4AF37]">عزل الأسطح</span> الأربعة
+              في شركة أساس الأمن الخليجي
             </h2>
             <p className="text-gray-300 text-lg">
-              نوفر كافة أنظمة العزل المائي والحراري المعتمدة في المملكة؛ اختر النظام لاستعراض مواصفاته الفنية وخطوات تطبيقه:
+              نوفر كافة أنظمة العزل المائي والحراري المعتمدة في المملكة؛ اختر
+              النظام لاستعراض مواصفاته الفنية وخطوات تطبيقه:
             </p>
           </div>
 
@@ -796,7 +987,9 @@ export default function RoofInsulationPage() {
                   <div className="flex items-center justify-between w-full mb-3">
                     <span
                       className={`text-[11px] font-black px-2.5 py-1 rounded-md ${
-                        isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#030b1c] text-[#00BFFF]"
+                        isSelected
+                          ? "bg-[#030b1c] text-[#D4AF37]"
+                          : "bg-[#030b1c] text-[#00BFFF]"
                       }`}
                     >
                       ضمان {sys.warrantyYears} سنوات
@@ -805,7 +998,9 @@ export default function RoofInsulationPage() {
                       className={`w-5 h-5 ${isSelected ? "text-[#030b1c]" : "text-[#D4AF37]"}`}
                     />
                   </div>
-                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">{sys.name}</h3>
+                  <h3 className="font-extrabold text-sm sm:text-base leading-snug">
+                    {sys.name}
+                  </h3>
                 </button>
               );
             })}
@@ -858,19 +1053,27 @@ export default function RoofInsulationPage() {
                 <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30 space-y-3 text-xs sm:text-sm">
                   <div className="flex justify-between border-b border-gray-800 pb-2.5">
                     <span className="text-gray-400">الكثافة والسماكة:</span>
-                    <span className="font-bold text-[#D4AF37]">{currentSystem.densityOrThickness}</span>
+                    <span className="font-bold text-[#D4AF37]">
+                      {currentSystem.densityOrThickness}
+                    </span>
                   </div>
                   <div className="flex justify-between border-b border-gray-800 pb-2.5">
                     <span className="text-gray-400">العزل الحراري:</span>
-                    <span className="font-bold text-[#00BFFF]">{currentSystem.thermalConductivity}</span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {currentSystem.thermalConductivity}
+                    </span>
                   </div>
                   <div className="flex justify-between border-b border-gray-800 pb-2.5">
                     <span className="text-gray-400">مقاومة نفاذ المياه:</span>
-                    <span className="font-bold text-emerald-400">{currentSystem.waterResistance}</span>
+                    <span className="font-bold text-emerald-400">
+                      {currentSystem.waterResistance}
+                    </span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-gray-400">العمر الافتراضي:</span>
-                    <span className="font-bold text-white">{currentSystem.lifespanYears}</span>
+                    <span className="font-bold text-white">
+                      {currentSystem.lifespanYears}
+                    </span>
                   </div>
                 </div>
 
@@ -880,7 +1083,10 @@ export default function RoofInsulationPage() {
                   </h4>
                   <ul className="space-y-2">
                     {currentSystem.suitableRoofs.map((rf, i) => (
-                      <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-gray-300">
+                      <li
+                        key={i}
+                        className="flex items-start gap-2 text-xs sm:text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-0.5 flex-shrink-0" />
                         <span>{rf}</span>
                       </li>
@@ -919,7 +1125,10 @@ export default function RoofInsulationPage() {
                   </h4>
                   <div className="grid grid-cols-1 gap-2.5">
                     {currentSystem.pros.map((pro, idx) => (
-                      <div key={idx} className="flex items-start gap-2 text-sm text-gray-200">
+                      <div
+                        key={idx}
+                        className="flex items-start gap-2 text-sm text-gray-200"
+                      >
                         <Check className="w-5 h-5 text-emerald-400 mt-0.5 flex-shrink-0" />
                         <span>{pro}</span>
                       </div>
@@ -942,10 +1151,13 @@ export default function RoofInsulationPage() {
               حلول مخصصة لكل نوع سقف
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              اختر طبيعة <span className="text-[#00BFFF]">سطح مبناك الحالي</span> واعرف الطريقة الصحيحة لعزله
+              اختر طبيعة{" "}
+              <span className="text-[#00BFFF]">سطح مبناك الحالي</span> واعرف
+              الطريقة الصحيحة لعزله
             </h2>
             <p className="text-gray-300 text-lg">
-              سواء كان سطحك خرسانياً جديداً، أو مبلطاً قديماً يسرب المطر، أو سقف هنجر وملحق شنكو؛ لدينا الحل الهندسي المخصص له:
+              سواء كان سطحك خرسانياً جديداً، أو مبلطاً قديماً يسرب المطر، أو سقف
+              هنجر وملحق شنكو؛ لدينا الحل الهندسي المخصص له:
             </p>
           </div>
 
@@ -966,12 +1178,16 @@ export default function RoofInsulationPage() {
                 >
                   <span
                     className={`text-xs font-extrabold px-2.5 py-1 rounded-md block w-fit mb-2 ${
-                      isSelected ? "bg-[#030b1c] text-[#D4AF37]" : "bg-[#D4AF37]/15 text-[#D4AF37]"
+                      isSelected
+                        ? "bg-[#030b1c] text-[#D4AF37]"
+                        : "bg-[#D4AF37]/15 text-[#D4AF37]"
                     }`}
                   >
                     {surf.warranty}
                   </span>
-                  <h3 className="font-extrabold text-base sm:text-lg">{surf.title}</h3>
+                  <h3 className="font-extrabold text-base sm:text-lg">
+                    {surf.title}
+                  </h3>
                 </button>
               );
             })}
@@ -995,7 +1211,9 @@ export default function RoofInsulationPage() {
               </div>
 
               <div className="bg-[#030b1c] p-4 rounded-2xl border border-[#D4AF37]/40 text-right">
-                <span className="text-xs text-[#00BFFF] font-bold block">العائد المباشر للعميل:</span>
+                <span className="text-xs text-[#00BFFF] font-bold block">
+                  العائد المباشر للعميل:
+                </span>
                 <span className="text-sm sm:text-base font-extrabold text-[#D4AF37]">
                   {currentRoofSurface.expectedEnergySaving}
                 </span>
@@ -1011,7 +1229,10 @@ export default function RoofInsulationPage() {
                 </h4>
                 <ul className="space-y-3">
                   {currentRoofSurface.commonDefects.map((def, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                    <li
+                      key={i}
+                      className="flex items-start gap-2 text-sm text-gray-300"
+                    >
                       <X className="w-4 h-4 text-red-500 mt-1 flex-shrink-0" />
                       <span>{def}</span>
                     </li>
@@ -1027,7 +1248,10 @@ export default function RoofInsulationPage() {
                 </h4>
                 <ul className="space-y-3">
                   {currentRoofSurface.preparationSteps.map((prep, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-gray-300">
+                    <li
+                      key={i}
+                      className="flex items-start gap-2 text-sm text-gray-300"
+                    >
                       <CheckCircle2 className="w-4 h-4 text-[#00BFFF] mt-1 flex-shrink-0" />
                       <span>{prep}</span>
                     </li>
@@ -1039,13 +1263,17 @@ export default function RoofInsulationPage() {
               <div className="bg-[#030b1c] p-6 rounded-2xl border border-[#D4AF37]/50 flex flex-col justify-between">
                 <div className="space-y-4">
                   <div>
-                    <span className="text-xs text-gray-400 block mb-1">النظام الهندسي الموصى به:</span>
+                    <span className="text-xs text-gray-400 block mb-1">
+                      النظام الهندسي الموصى به:
+                    </span>
                     <p className="text-base font-extrabold text-[#D4AF37]">
                       {currentRoofSurface.recommendedSystem}
                     </p>
                   </div>
                   <div>
-                    <span className="text-xs text-gray-400 block mb-1">السماكة والمواصفة القياسية:</span>
+                    <span className="text-xs text-gray-400 block mb-1">
+                      السماكة والمواصفة القياسية:
+                    </span>
                     <p className="text-sm font-bold text-white">
                       {currentRoofSurface.recommendedThickness}
                     </p>
@@ -1077,10 +1305,12 @@ export default function RoofInsulationPage() {
               التشريح الهندسي لطبقات عزل السطح
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              المخطط الطبقي الرباعي <span className="text-[#D4AF37]">لعزل الأسطح القياسي</span>
+              المخطط الطبقي الرباعي{" "}
+              <span className="text-[#D4AF37]">لعزل الأسطح القياسي</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              اضغط على أي طبقة من الطبقات الأربع لتتعرف على المواد المكونة لها وكيف نختبر جودتها قبل التسليم:
+              اضغط على أي طبقة من الطبقات الأربع لتتعرف على المواد المكونة لها
+              وكيف نختبر جودتها قبل التسليم:
             </p>
           </div>
 
@@ -1126,45 +1356,52 @@ export default function RoofInsulationPage() {
             </div>
 
             <div className="lg:col-span-6">
-              {ROOF_LAYERS_CROSS_SECTION.filter((l) => l.layerOrder === activeLayerOrder).map(
-                (activeLyr) => (
-                  <div
-                    key={activeLyr.layerOrder}
-                    className="bg-[#061124]/95 border-2 border-[#D4AF37] rounded-3xl p-8 sm:p-10 shadow-[0_0_40px_rgba(212,175,55,0.2)] space-y-6"
-                  >
-                    <div className="flex items-center justify-between border-b border-gray-800 pb-4">
-                      <span className="bg-[#D4AF37] text-[#030b1c] font-black text-xs px-3.5 py-1.5 rounded-lg">
-                        الطبقة رقم {activeLyr.layerOrder} من 4
-                      </span>
-                      <span className={`text-xs font-bold px-3 py-1 rounded border ${activeLyr.badgeColor}`}>
-                        {activeLyr.technicalSpec}
-                      </span>
-                    </div>
-
-                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
-                      {activeLyr.title}
-                    </h3>
-
-                    <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30">
-                      <span className="text-xs text-gray-400 block mb-1">المادة المعتمدة:</span>
-                      <span className="text-base sm:text-lg font-extrabold text-[#D4AF37]">
-                        {activeLyr.materialUsed}
-                      </span>
-                    </div>
-
-                    <div>
-                      <h4 className="text-sm font-bold text-[#00BFFF] mb-2">الوظيفة الهندسية:</h4>
-                      <p className="text-gray-200 text-base leading-relaxed">
-                        {activeLyr.engineeringFunction}
-                      </p>
-                    </div>
-
-                    <div className="bg-emerald-950/30 border border-emerald-500/40 p-4 rounded-xl text-xs sm:text-sm text-emerald-300">
-                      <strong>معيار ضبط الجودة:</strong> {activeLyr.qualityCheckNote}
-                    </div>
+              {ROOF_LAYERS_CROSS_SECTION.filter(
+                (l) => l.layerOrder === activeLayerOrder,
+              ).map((activeLyr) => (
+                <div
+                  key={activeLyr.layerOrder}
+                  className="bg-[#061124]/95 border-2 border-[#D4AF37] rounded-3xl p-8 sm:p-10 shadow-[0_0_40px_rgba(212,175,55,0.2)] space-y-6"
+                >
+                  <div className="flex items-center justify-between border-b border-gray-800 pb-4">
+                    <span className="bg-[#D4AF37] text-[#030b1c] font-black text-xs px-3.5 py-1.5 rounded-lg">
+                      الطبقة رقم {activeLyr.layerOrder} من 4
+                    </span>
+                    <span
+                      className={`text-xs font-bold px-3 py-1 rounded border ${activeLyr.badgeColor}`}
+                    >
+                      {activeLyr.technicalSpec}
+                    </span>
                   </div>
-                )
-              )}
+
+                  <h3 className="text-2xl sm:text-3xl font-extrabold text-white">
+                    {activeLyr.title}
+                  </h3>
+
+                  <div className="bg-[#030b1c] p-5 rounded-2xl border border-[#00BFFF]/30">
+                    <span className="text-xs text-gray-400 block mb-1">
+                      المادة المعتمدة:
+                    </span>
+                    <span className="text-base sm:text-lg font-extrabold text-[#D4AF37]">
+                      {activeLyr.materialUsed}
+                    </span>
+                  </div>
+
+                  <div>
+                    <h4 className="text-sm font-bold text-[#00BFFF] mb-2">
+                      الوظيفة الهندسية:
+                    </h4>
+                    <p className="text-gray-200 text-base leading-relaxed">
+                      {activeLyr.engineeringFunction}
+                    </p>
+                  </div>
+
+                  <div className="bg-emerald-950/30 border border-emerald-500/40 p-4 rounded-xl text-xs sm:text-sm text-emerald-300">
+                    <strong>معيار ضبط الجودة:</strong>{" "}
+                    {activeLyr.qualityCheckNote}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>
@@ -1182,10 +1419,15 @@ export default function RoofInsulationPage() {
                 حاسبة عزل الأسطح وتوفير فاتورة الكهرباء
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-white mb-3">
-                احسب <span className="text-[#D4AF37]">توفيرك المالي في الكهرباء</span> واطلب تسعير سطحك الآن
+                احسب{" "}
+                <span className="text-[#D4AF37]">
+                  توفيرك المالي في الكهرباء
+                </span>{" "}
+                واطلب تسعير سطحك الآن
               </h2>
               <p className="text-gray-300 text-sm sm:text-base">
-                عزل الفوم يسترد تكلفته بالكامل من خلال خفض استهلاك المكيفات في صيف الخرج؛ جرب الحاسبة التفاعلية:
+                عزل الفوم يسترد تكلفته بالكامل من خلال خفض استهلاك المكيفات في
+                صيف الخرج؛ جرب الحاسبة التفاعلية:
               </p>
             </div>
 
@@ -1202,9 +1444,15 @@ export default function RoofInsulationPage() {
                       onChange={(e) => setCalcCurrentSurface(e.target.value)}
                       className="w-full bg-[#030b1c] border border-gray-700 focus:border-[#D4AF37] rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none"
                     >
-                      <option value="سطح خرساني غير مبلط">سطح خرساني غير مبلط (جديد/مكشوف)</option>
-                      <option value="سطح مبلط قديم يسرب المطر">سطح مبلط قديم يسرب المطر</option>
-                      <option value="سطح شنكو / هنجر / ملحق معدني">سطح شنكو / هنجر / ملحق معدني</option>
+                      <option value="سطح خرساني غير مبلط">
+                        سطح خرساني غير مبلط (جديد/مكشوف)
+                      </option>
+                      <option value="سطح مبلط قديم يسرب المطر">
+                        سطح مبلط قديم يسرب المطر
+                      </option>
+                      <option value="سطح شنكو / هنجر / ملحق معدني">
+                        سطح شنكو / هنجر / ملحق معدني
+                      </option>
                     </select>
                   </div>
 
@@ -1293,7 +1541,9 @@ export default function RoofInsulationPage() {
                       max={10000}
                       step={100}
                       value={calcMonthlySummerBill}
-                      onChange={(e) => setCalcMonthlySummerBill(Number(e.target.value))}
+                      onChange={(e) =>
+                        setCalcMonthlySummerBill(Number(e.target.value))
+                      }
                       className="w-full bg-[#030b1c] border border-gray-700 focus:border-[#00BFFF] rounded-xl px-4 py-3 text-white text-sm focus:outline-none"
                     />
                   </div>
@@ -1307,34 +1557,46 @@ export default function RoofInsulationPage() {
                     <span className="text-xs text-[#00BFFF] font-bold block">
                       دراسة الجدوى الهندسية لسطحك
                     </span>
-                    <h3 className="text-xl font-extrabold text-white">مساحة {calcRoofArea} متر مربع</h3>
+                    <h3 className="text-xl font-extrabold text-white">
+                      مساحة {calcRoofArea} متر مربع
+                    </h3>
                   </div>
                   <TrendingDown className="w-7 h-7 text-emerald-400" />
                 </div>
 
                 <div className="space-y-3 text-sm">
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">الوفر الشهري المتوقع بالكهرباء:</span>
+                    <span className="text-gray-400">
+                      الوفر الشهري المتوقع بالكهرباء:
+                    </span>
                     <span className="font-black text-emerald-400 text-base">
                       ~ {estimatedMonthlySavingSAR} ريال / شهرياً
                     </span>
                   </div>
 
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">إجمالي التوفير خلال 10 سنوات:</span>
+                    <span className="text-gray-400">
+                      إجمالي التوفير خلال 10 سنوات:
+                    </span>
                     <span className="font-black text-[#D4AF37] text-base">
                       + {estimatedTenYearSavingSAR.toLocaleString()} ريال
                     </span>
                   </div>
 
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
-                    <span className="text-gray-400">مدة التنفيذ في الموقع:</span>
-                    <span className="font-bold text-[#00BFFF]">{executionDays}</span>
+                    <span className="text-gray-400">
+                      مدة التنفيذ في الموقع:
+                    </span>
+                    <span className="font-bold text-[#00BFFF]">
+                      {executionDays}
+                    </span>
                   </div>
 
                   <div className="flex justify-between bg-[#061124] p-3.5 rounded-xl border border-gray-800">
                     <span className="text-gray-400">الضمان الرسمي المرفق:</span>
-                    <span className="font-bold text-white">10 سنوات شهادة مختومة</span>
+                    <span className="font-bold text-white">
+                      10 سنوات شهادة مختومة
+                    </span>
                   </div>
                 </div>
 
@@ -1359,10 +1621,12 @@ export default function RoofInsulationPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              مقارنة شاملة بين <span className="text-[#00BFFF]">أنظمة عزل الأسطح</span> المختلفة
+              مقارنة شاملة بين{" "}
+              <span className="text-[#00BFFF]">أنظمة عزل الأسطح</span> المختلفة
             </h2>
             <p className="text-gray-300 text-lg">
-              جدول هندسي يوضح الفروقات الدقيقة بين الفوم البولي يوريثان، الرولات البيتومينية، العزل الأكريليكي، والبلاط التقليدي:
+              جدول هندسي يوضح الفروقات الدقيقة بين الفوم البولي يوريثان، الرولات
+              البيتومينية، العزل الأكريليكي، والبلاط التقليدي:
             </p>
           </div>
 
@@ -1370,7 +1634,9 @@ export default function RoofInsulationPage() {
             <table className="w-full text-right border-collapse min-w-[850px]">
               <thead>
                 <tr className="bg-[#030b1c] border-b-2 border-[#D4AF37]">
-                  <th className="p-5 text-white font-extrabold text-sm sm:text-base">وجه المقارنة</th>
+                  <th className="p-5 text-white font-extrabold text-sm sm:text-base">
+                    وجه المقارنة
+                  </th>
                   <th className="p-5 text-[#D4AF37] font-extrabold text-sm sm:text-base bg-[#D4AF37]/10 border-x border-[#D4AF37]/30">
                     عزل الفوم البولي يوريثان (الأفضل)
                   </th>
@@ -1387,8 +1653,13 @@ export default function RoofInsulationPage() {
               </thead>
               <tbody className="divide-y divide-gray-800 text-xs sm:text-sm">
                 {SYSTEMS_COMPARISON_TABLE.map((row, idx) => (
-                  <tr key={idx} className="hover:bg-[#030b1c]/60 transition-colors">
-                    <td className="p-5 font-bold text-white">{row.criterion}</td>
+                  <tr
+                    key={idx}
+                    className="hover:bg-[#030b1c]/60 transition-colors"
+                  >
+                    <td className="p-5 font-bold text-white">
+                      {row.criterion}
+                    </td>
                     <td className="p-5 bg-[#D4AF37]/5 border-x border-[#D4AF37]/20 text-white font-semibold">
                       {row.polyurethaneFoam}
                     </td>
@@ -1396,7 +1667,9 @@ export default function RoofInsulationPage() {
                     <td className="p-5 border-x border-gray-800 text-gray-200">
                       {row.cementitiousAcrylic}
                     </td>
-                    <td className="p-5 text-gray-400">{row.traditionalTiles}</td>
+                    <td className="p-5 text-gray-400">
+                      {row.traditionalTiles}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -1414,7 +1687,9 @@ export default function RoofInsulationPage() {
                   <span className="inline-block bg-[#00BFFF]/15 text-[#00BFFF] text-xs font-extrabold px-3 py-1 rounded-lg mb-3">
                     {sec.code}
                   </span>
-                  <h3 className="text-xl font-extrabold text-white mb-2">{sec.title}</h3>
+                  <h3 className="text-xl font-extrabold text-white mb-2">
+                    {sec.title}
+                  </h3>
                   <p className="text-xs text-[#D4AF37] font-bold mb-4">
                     المعيار القياسي: {sec.standardValue}
                   </p>
@@ -1438,10 +1713,12 @@ export default function RoofInsulationPage() {
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-3xl md:text-5xl font-extrabold mb-4">
-              تغطية ميدانية شاملة لعزل الأسطح في <span className="text-[#D4AF37]">كافة أحياء الخرج</span>
+              تغطية ميدانية شاملة لعزل الأسطح في{" "}
+              <span className="text-[#D4AF37]">كافة أحياء الخرج</span>
             </h2>
             <p className="text-gray-300 text-lg">
-              أسطول سيارات رش الفوم والعزل المائي يغطي جميع الأحياء السكنية والمناطق الصناعية والمزارع بالخرج:
+              أسطول سيارات رش الفوم والعزل المائي يغطي جميع الأحياء السكنية
+              والمناطق الصناعية والمزارع بالخرج:
             </p>
           </div>
 
@@ -1461,12 +1738,19 @@ export default function RoofInsulationPage() {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-extrabold text-white mb-3">{sec.sectorName}</h3>
-                  <p className="text-xs text-[#00BFFF] font-semibold mb-4">{sec.buildingTypes}</p>
+                  <h3 className="text-xl font-extrabold text-white mb-3">
+                    {sec.sectorName}
+                  </h3>
+                  <p className="text-xs text-[#00BFFF] font-semibold mb-4">
+                    {sec.buildingTypes}
+                  </p>
 
                   <div className="space-y-2 mb-6">
                     {sec.frequentRoofProblems.map((prb, i) => (
-                      <div key={i} className="flex items-start gap-2 text-xs sm:text-sm text-gray-300">
+                      <div
+                        key={i}
+                        className="flex items-start gap-2 text-xs sm:text-sm text-gray-300"
+                      >
                         <CheckCircle2 className="w-4 h-4 text-[#D4AF37] mt-0.5 flex-shrink-0" />
                         <span>{prb}</span>
                       </div>
@@ -1500,7 +1784,8 @@ export default function RoofInsulationPage() {
               موسوعة الأسئلة الشائعة
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold mt-4 mb-4">
-              كل ما تود معرفته عن <span className="text-[#D4AF37]">عزل الأسطح والفوم بالخرج</span>
+              كل ما تود معرفته عن{" "}
+              <span className="text-[#D4AF37]">عزل الأسطح والفوم بالخرج</span>
             </h2>
           </div>
 
@@ -1578,7 +1863,10 @@ export default function RoofInsulationPage() {
 
               <p className="text-gray-300 text-lg sm:text-xl mb-10 leading-relaxed">
                 تواصل الآن مع قسم العزل المائي والحراري في{" "}
-                <span className="text-[#D4AF37] font-bold">شركة أساس الأمن الخليجي</span> بالخرج للحصول على أفضل سعر للمتر المربع بأجود المواد المعتمدة.
+                <span className="text-[#D4AF37] font-bold">
+                  شركة أساس الأمن الخليجي
+                </span>{" "}
+                بالخرج للحصول على أفضل سعر للمتر المربع بأجود المواد المعتمدة.
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
@@ -1605,7 +1893,9 @@ export default function RoofInsulationPage() {
 
               {/* Internal Links with Explicit Title Attributes to Prevent SEO Warning */}
               <div className="mt-12 pt-8 border-t border-gray-800 flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm">
-                <span className="text-gray-400 font-bold">تصفح خدماتنا المتكاملة بالخرج:</span>
+                <span className="text-gray-400 font-bold">
+                  تصفح خدماتنا المتكاملة بالخرج:
+                </span>
                 <Link
                   href="/services/water-leak-detection"
                   title="خدمة كشف تسربات المياه بالخرج بدون تكسير"
